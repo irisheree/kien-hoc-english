@@ -324,9 +324,11 @@ const late=()=>{const m=dates(),t=today();return ordered(m).filter(id=>!isDone(i
 
 /* ========== hôm nay ========== */
 const tick=(act,id,on,t,s)=>`<button class="tick" data-act="${act}" data-id="${id}" aria-pressed="${!!on}"><i>${CHECK}</i><span><b>${t}</b><span>${s}</span></span></button>`;
-/* một trạm: bấm vào số thứ tự hoặc nút Xong để đánh dấu; chưa xong trạm trước vẫn mở được trạm sau */
+/* một trạm: bấm vào số thứ tự hoặc nút Xong ở bất kỳ trạm nào bất cứ lúc nào */
 function tram(v,i,cur){ const ds=`data-act="${v.act}" ${v.id?`data-id="${v.id}"`:''} ${v.k?`data-k="${v.k}"`:''}`;
-  return `<li class="tram${v.on?' xong':i===cur?' dang':''}">${v.act?`<button class="moc" ${ds} aria-pressed="${!!v.on}" aria-label="${esc(v.t)}, ${v.on?'bỏ đánh dấu':'đánh dấu xong'}">${v.on?CHECK:i+1}</button>`:`<span class="moc">${v.on?CHECK:'+'}</span>`}<div class="the"><div><b>${esc(v.t)}</b><small>${v.s}</small></div>${v.go||(v.act&&!v.on&&i===cur?`<button class="btn main" ${ds}>Xong</button>`:'')}</div></li>` }
+  const actBtn=v.act?`<button class="btn${v.on?'':' main'}" ${ds}>${v.on?'Đã xong':'Xong'}</button>`:'';
+  const btns=[v.go,actBtn].filter(Boolean).join('');
+  return `<li class="tram${v.on?' xong':i===cur?' dang':''}">${v.act?`<button class="moc" ${ds} aria-pressed="${!!v.on}" aria-label="${esc(v.t)}, ${v.on?'bỏ đánh dấu':'đánh dấu xong'}">${v.on?CHECK:i+1}</button>`:`<span class="moc">${v.on?CHECK:'+'}</span>`}<div class="the"><div><b>${esc(v.t)}</b><small>${v.s}</small></div>${btns?`<div class="row">${btns}</div>`:''}</div></li>` }
 const numNext=()=>{const n=doc('numbers');for(let i=0;i<STEPS.length;i++)if(!(n['s'+i]?.best>=8))return i;return -1};
 function vToday(){
   const m=dates(), t=today(), all=ordered(m), ids=all.filter(id=>m[id]===t), end=lastDay(m), L=late(), o=offOn(t), log=doc('log')['d'+t]||{}, gn=nextG(), gt=gToday(), gp=gPlan();
@@ -341,11 +343,13 @@ function vToday(){
   else if(vids){ cls='r'; so='<small>Chặng</small><b>5</b>'; nhan='Chặng cuối'; big='IELTS'; what='Bạn đã xong video và ngữ pháp.' }
   else { so=t<START?`<small>Bắt đầu</small><b class="w1">${dm(START)}</b>`:'<small>Lịch</small><b class="w1">trống</b>'; nhan='Chưa có bài'; big=t<START?'Sắp bắt đầu':'Trống lịch'; what=nxt?`Bài tiếp theo: ${nm(nxt)}, ${wdm(m[nxt])}.`:'Các bài chưa học đều đã qua ngày, bạn dời lịch ở bên dưới.' }
   if(gt) v.push({act:'gday',k:gt.m.k,on:gt.on,t:'Ngữ pháp: '+gt.m.t,s:[GR[gt.m.c][0],part(gt),esc(gt.m.v)].filter(Boolean).join(' · ')});
+  const spOn=log.sp!==undefined?!!log.sp:(log.talk>=15);
+  if(!o) v.push({act:'spday',on:spOn,t:'Luyện nói một đề',s:log.talk?`Hôm nay đã nói ${mmss(log.talk)}`:'Bắt buộc · Quay một đề và nói khoảng 1 phút',go:'<button class="btn" data-go="luyen-noi">Luyện nói</button>'});
   const cur=v.findIndex(x=>!x.on), done=v.filter(x=>x.on).length, ni=numNext();
-  const ex=[ni>=0?{t:'Đếm số: '+STEPS[ni].t,on:log.num,s:log.num?`Hôm nay đã làm ${log.num} vòng`:`Chặng số ${ni+1} trên ${STEPS.length}, một vòng 10 câu`,go:`<button class="btn" data-act="numgo" data-i="${ni}">Luyện số</button>`}:null,{t:'Nói một đề',on:log.talk,s:log.talk?`Hôm nay đã nói ${mmss(log.talk)}`:'Quay một đề, nói khoảng 1 phút',go:'<button class="btn" data-go="luyen-noi">Luyện nói</button>'}].filter(Boolean);
+  const ex=[ni>=0?{t:'Đếm số: '+STEPS[ni].t,on:log.num,s:log.num?`Hôm nay đã làm ${log.num} vòng`:`Chặng số ${ni+1} trên ${STEPS.length}, một vòng 10 câu`,go:`<button class="btn" data-act="numgo" data-i="${ni}">Luyện số</button>`}:null].filter(Boolean);
   const tot=S5.reduce((a,s)=>a+(s.ielts?0:s.n),0), dn=S5.reduce((a,s)=>a+(s.ielts?0:s.done),0), b=gEnd(8,gp);
   let h=`<div class="band"><div class="w lt"><div><section class="man"><div class="mh ${cls}"><div class="mr"><div class="so">${so}</div><div><p class="sm">${wdm(t)}. ${nhan}</p><h2 class="big">${big}</h2></div>${v.length?`<div class="vong ${done===v.length?'full':''}"><b>${done}/${v.length}</b>trạm</div>`:'<span></span>'}</div><p class="what">${what}</p></div>
-  <ol class="trams">${v.map((x,i)=>tram(x,i,cur)).join('')}${v.length?`<li class="tram dich"><span class="moc">${FLAG}</span><div class="the"><div><b>${cur<0?'Xong hôm nay rồi':'Về đích'}</b><small>${cur<0?'Nghỉ ngơi nhé, mai mình học tiếp.':`Còn ${v.length-done} trạm nữa.`}</small></div></div></li>`:''}<li class="sep">Thêm nếu còn sức</li>${ex.map((x,i)=>tram(x,i,-1)).join('')}</ol></section></div>
+  <ol class="trams">${v.map((x,i)=>tram(x,i,cur)).join('')}${v.length?`<li class="tram dich"><span class="moc">${FLAG}</span><div class="the"><div><b>${cur<0?'Xong hôm nay rồi':'Về đích'}</b><small>${cur<0?'Nghỉ ngơi nhé, mai mình học tiếp.':`Còn ${v.length-done} trạm nữa.`}</small></div></div></li>`:''}${ex.length?`<li class="sep">Thêm nếu còn sức</li>${ex.map((x,i)=>tram(x,i,-1)).join('')}`:''}</ol></section></div>
   <aside class="side">${stageBar(S5,here)}<div class="box"><span class="soft sm">Đã đi</span><br><b>${dn} / ${tot} bước</b><div class="bar"><i style="width:${dn/tot*100}%"></i></div></div><div class="box"><span class="soft sm">Học đều thì xong video</span><br><b>${wdm(end)}</b></div><div class="box"><span class="soft sm">Ngữ pháp (${gDpm()} ngày/mô-đun) xong</span><br>${b?`<b>${wdm(b)}/${b.slice(0,4)}</b>`:'<b>Đã xong</b>'}</div>${nxt?`<button class="box btn" style="display:block;text-align:left" data-act="open" data-id="${nxt}"><span class="soft sm">Màn tiếp theo, ${wdm(m[nxt])}</span><br>${nm(nxt)}</button>`:''}</aside></div></div>`;
   if(L.length) h+=`<div class="band tint"><div class="w"><div class="head"><div><h2>${L.length} video trước hôm nay chưa đánh dấu</h2><p class="soft">Học rồi thì đánh dấu. Chưa học thì học bù Chủ nhật, hoặc dời cả lộ trình.</p></div></div>
   <ul class="late">${L.slice(0,8).map(id=>`<li><div><span class="chip ${crs(id)}">${nm(id)}</span> <span class="soft sm">${wdm(m[id])}</span></div><button class="btn" data-act="done" data-id="${id}">Đã học</button><button class="btn" data-act="sun" data-id="${id}">${nextSun()===t?'Học bù hôm nay':'Bù Chủ nhật '+dm(nextSun())}</button></li>`).join('')}</ul>${L.length>8?`<p class="soft">Còn ${L.length-8} video nữa trong phần Lộ trình.</p>`:''}
@@ -628,6 +632,7 @@ const ACT={
   numgo(b){soTab='chang';ls.set('sotab',soTab);step=+b.dataset.i;ls.set('step',step);dr=null;go('dem-so',true);vDrill()},
   gopen(b){const x=GM.find(m=>m.k===b.dataset.k);go('ngu-phap',true);const d=$('khoa-'+x.c);if(d){d.open=true;d.scrollIntoView()}},
   gday(b){const t=today(),g=doc('grammar'),k=b.dataset.k,on=!g['d'+t],m=GM.find(x=>x.k===k); if(on){ const full=gDid(k)+1>=gNeed(m); patch('grammar',{['d'+t]:k,...(full?{[k]:t}:{})}); if(full) toast(`Xong phần ${m.t}.`) } else patch('grammar',{['d'+t]:null,...(g[k]===t?{[k]:null}:{})}) },
+  spday(){const t=today(),f='d'+t,o=doc('log')[f]||{},cur=o.sp!==undefined?!!o.sp:(o.talk>=15);patch('log',{[f]:{...o,sp:!cur}})},
   say:b=>speak(b.dataset.say,b), slow(){slow=!slow;ls.set('slow',slow);render()},
   step(b){step=+b.dataset.i;ls.set('step',step);dr=null;render();vDrill();if(b.closest('#drill'))$('numtop').scrollIntoView()}, kind(b){kind=b.dataset.k;ls.set('kind',kind);vDrill()},
   dstart(){dr={i:0,ok:0,miss:[],log:[],used:new Set(),kind};newQ()}, dsay:()=>{speak(dr.q.say)}, dshow(){dr.shown=true;vDrill()},
