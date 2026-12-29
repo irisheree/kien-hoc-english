@@ -30,24 +30,13 @@ nav .w{display:flex;align-items:center;gap:8px;padding-block:0}
 nav h1{font-size:20px;font-weight:800;margin-right:auto;white-space:nowrap}
 nav button{min-height:52px;border:0;border-bottom:4px solid transparent;background:none;padding:4px 12px;font:700 17px/1.2 "Baloo 2",sans-serif;color:var(--soft);white-space:nowrap}
 nav button[aria-current=page]{color:var(--ink);border-color:var(--gold)}
-.save{font-size:14px;padding-block:8px;color:var(--soft)}
-.save.bad{color:var(--t);font-weight:600}
-/* biểu ngữ hôm nay */
-.hero{color:#fff;background:#14598f}
-.hero .w{display:flex;flex-wrap:wrap;gap:28px 48px;padding-block:clamp(22px,4vw,44px)}
-.hero .l{flex:1 1 330px}.hero .r2{flex:1.25 1 380px}
-.hero .day{font-weight:600}
-.hero .big{font-size:clamp(46px,9vw,76px);font-weight:800;margin:4px 0 2px}
-.hero .what{font-size:18px;font-weight:500;max-width:34em}
-.hero a{color:inherit}
-.tick{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;margin-top:12px;padding:10px 16px;border:2px solid #ffffff66;border-radius:18px;background:#ffffff1f;color:inherit;text-align:left}
+.tick{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;margin-top:12px;padding:10px 16px;border:2px solid var(--rule);border-radius:18px;background:none;color:inherit;text-align:left}
 .tick i{flex:none;width:32px;height:32px;border-radius:50%;border:3px solid currentColor;display:grid;place-items:center}
 .tick svg{width:18px;height:18px;visibility:hidden}
-.tick[aria-pressed=true]{background:#fff;color:#1b1510;border-color:#fff}
+.tick[aria-pressed=true]{background:var(--gpale);color:var(--ink);border-color:var(--gold)}
 .tick[aria-pressed=true] i{background:#1f7a4d;border-color:#1f7a4d;color:#fff}
 .tick[aria-pressed=true] svg{visibility:visible}
 .tick b{display:block;font-size:17px}.tick span span{font-size:14px}
-.go2{margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 20px}
 /* hôm nay: một màn gồm nhiều trạm */
 .lt{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:22px;align-items:start}
 .man{background:var(--card);border:2px solid var(--rule);border-radius:26px;overflow:hidden}
@@ -111,7 +100,6 @@ nav button[aria-current=page]{color:var(--ink);border-color:var(--gold)}
 .band{padding-block:clamp(26px,4vw,48px)}
 .band+.band{border-top:2px solid var(--rule)}
 .tint{background:var(--panel)}
-.cols{display:flex;flex-wrap:wrap;gap:32px 48px}.cols>*{flex:1 1 330px}
 .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:8px 20px;margin-bottom:14px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border:2px solid var(--rule);border-radius:14px;background:var(--card);font-weight:600;font-size:15px;line-height:1.25;text-decoration:none;color:var(--ink)}
 .btn.main{background:#c93c19;border-color:#c93c19;color:#fff}
@@ -119,24 +107,13 @@ nav button[aria-current=page]{color:var(--ink);border-color:var(--gold)}
 .btn:disabled{opacity:.55;cursor:default}
 .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 textarea,input:not([type=checkbox]){width:100%;min-height:48px;border:2px solid var(--rule);border-radius:14px;background:var(--card);padding:10px 14px;font-size:16px}
-textarea{min-height:132px;resize:vertical;display:block}
+textarea{min-height:110px;resize:vertical;display:block}
 label{font-weight:600;font-size:15px;display:block;margin-bottom:6px}
 .late{list-style:none;margin:14px 0;padding:0}
 .late li{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--rule)}
 .late li>div{flex:1 1 180px}
 .chip{display:inline-block;border-radius:9px;padding:2px 10px;font-weight:700;font-size:15px;background:var(--npale);color:var(--n);white-space:nowrap}
 .chip.t{background:var(--tpale);color:var(--t)}
-/* lịch */
-.cal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 40px}
-.mon{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:8px}
-.mon .h{font-size:13px;font-weight:600;color:var(--soft);text-align:center}
-.mon .c{min-height:54px;border:2px solid transparent;border-radius:11px;padding:3px 2px;display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:none;font-size:13px;line-height:1.3;color:var(--soft)}
-.mon .c b{font:700 17px/1.2 "Baloo 2",sans-serif}
-.mon .n{background:var(--npale);color:var(--n)}.mon .t{background:var(--tpale);color:var(--t)}
-.mon .s{background:var(--gpale);color:var(--ink)}.mon .o{background:var(--off);color:var(--offink)}
-.mon .n.d{background:#14598f;color:#fff}.mon .t.d{background:#b23415;color:#fff}
-.mon .now{border-color:var(--ink)}
-.key{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:16px;font-size:14px}
 /* danh sách */
 .list{list-style:none;margin:14px 0 0;padding:0}
 .list button{display:grid;grid-template-columns:104px minmax(0,1fr) auto;gap:4px 12px;align-items:center;width:100%;min-height:56px;padding:9px 4px;border:0;border-top:1px solid var(--rule);background:none;text-align:left}
@@ -147,22 +124,9 @@ summary{min-height:52px;display:flex;align-items:center;justify-content:space-be
 summary::-webkit-details-marker{display:none}
 summary::after{content:"Mở";font-size:14px;color:var(--n)}details[open]>summary::after{content:"Đóng"}
 details>div{padding-bottom:16px}
-/* ngữ pháp */
-.hero.g{background:#0f635b}
-.segs{list-style:none;margin:12px 0 0;padding:0}
-.segs li{display:grid;grid-template-columns:minmax(0,1fr) 116px;gap:4px 14px;align-items:center;padding:7px 0;border-top:1px solid #ffffff40}
-.segs .s{display:flex;gap:4px}.segs i{flex:1;height:14px;border-radius:5px;border:2px solid #ffffff8c}.segs .y{background:#f2b33d;border-color:#f2b33d}
-.segs h3{margin-top:6px}
-.mods{list-style:none;margin:0;padding:0}
-.mods button{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:2px 14px;align-items:center;width:100%;min-height:60px;padding:9px 0;border:0;border-top:1px solid var(--rule);background:none;text-align:left}
-.mods i{width:30px;height:30px;border-radius:50%;border:3px solid var(--soft);display:grid;place-items:center;color:transparent}
-.mods i svg{width:16px;height:16px}
-.mods [aria-pressed=true] i{background:#1f7a4d;border-color:#1f7a4d;color:#fff}
-.mods b{display:block;font-weight:600}
+/* ngữ pháp dialog & điều khiển */
 .three{display:flex;flex-wrap:wrap;gap:14px}.three>*{flex:1 1 170px}
 select{width:100%;min-height:48px;border:2px solid var(--rule);border-radius:14px;background:var(--card);padding:10px 14px;font-size:16px}
-.skills{margin:18px 0 0}.skills div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--rule)}
-.skills dt{font-weight:700}.skills dd{margin:0}
 dialog{width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:0;border-radius:24px;background:var(--card);color:var(--ink);padding:20px}
 dialog::backdrop{background:#140e0899}
 dialog .f{margin-top:14px}
@@ -181,16 +145,12 @@ nav .dong-bo .db-nut.doi::after{content:"";position:absolute;right:2px;top:2px;w
 .db-hop p{font-size:14px;color:var(--soft);margin:0 0 10px}
 .db-btns{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
 .db-btns .btn{flex:1 1 120px;min-height:42px;padding:6px 10px;font-size:14px}
-.db-cfg{border-top:1px solid var(--rule);padding-top:10px;display:grid;gap:8px}
-.db-cfg label{font-size:13px;font-weight:600;color:var(--soft)}
-.db-cfg input{min-height:40px;padding:6px 10px;font-size:14px}
-.db-cfg .btn{min-height:40px;padding:6px 12px;font-size:14px}
 .db-xac{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--gpale);border:1.5px solid var(--gold)}
 .db-tb{margin-top:10px!important;font-weight:600;color:var(--ink)!important}
 .db-bao{background:var(--gpale);border-bottom:2px solid var(--gold);padding:12px 0}
 .db-bao-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;font-size:14.5px}
 @media(max-width:940px){.lt{grid-template-columns:minmax(0,1fr)}.chs{display:flex;overflow-x:auto;padding-bottom:4px}.chs button{flex:none;max-width:230px}}
-@media(max-width:760px){.mh{padding:16px}.mr{gap:12px}.so{width:62px;height:62px;border-radius:18px}.so b{font-size:27px}.vong{width:62px;height:62px;border-width:5px}.trams{padding:10px 12px 14px}.trams::before{left:31px}.tram{gap:10px}.moc{width:42px;height:42px}.sign{padding:12px 14px}nav .w{padding-inline:4px;gap:0}nav h1{display:none}nav button[data-go]{flex:1 1 auto;padding:4px 1px;font-size:clamp(13px,3.6vw,16px)}.list button{grid-template-columns:96px minmax(0,1fr)}.list .dt{grid-column:2;text-align:left}}
+@media(max-width:760px){.mh{padding:16px}.mr{gap:12px}.so{width:62px;height:62px;border-radius:18px}.so b{font-size:27px}.vong{width:62px;height:62px;border-width:5px}.trams{padding:10px 12px 14px}.trams::before{left:31px}.tram{gap:10px}.moc{width:42px;height:42px}.sign{padding:12px 14px}nav .w{padding-inline:4px;gap:0}nav h1{display:none}nav button[data-go]{flex:1 1 auto;padding:4px 1px;font-size:clamp(14px,3.8vw,16px)}.list button{grid-template-columns:96px minmax(0,1fr)}.list .dt{grid-column:2;text-align:left}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
@@ -198,12 +158,11 @@ nav .dong-bo .db-nut.doi::after{content:"";position:absolute;right:2px;top:2px;w
 <script src="/kien-hoc-tap/kht-nav.js?v=3"></script>
 <nav aria-label="Các phần"><div class="w">
 <h1>Kiến Học English</h1>
-<button data-go="hom-nay">Hôm nay</button><button data-go="lo-trinh">Lộ trình</button><button data-go="ngu-phap">Ngữ pháp</button><button data-go="dem-so">Học số</button><button data-go="luyen-noi">Luyện nói</button>
+<button data-go="hom-nay">Hôm nay</button><button data-go="lo-trinh">Lộ trình</button><button data-go="dem-so">Học số</button><button data-go="luyen-noi">Luyện nói</button>
 </div></nav>
 <main>
 <section id="v-hom-nay"><p class="w band soft">Đang mở kế hoạch…</p></section>
 <section id="v-lo-trinh" hidden></section>
-<section id="v-ngu-phap" hidden></section>
 <section id="v-dem-so" hidden><div id="tool-so"></div></section>
 <section id="v-luyen-noi" hidden><div id="tool-noi"></div></section>
 </main>
@@ -285,16 +244,15 @@ function vToday(){
   else if(vids&&gn){ cls='g'; so=`<small>Mô-đun</small><b>${gList().indexOf(gn)+1}</b>`; nhan='Chặng '+(gn.c<4?3:4)+', ngữ pháp'; big='Ngữ pháp'; what=`Bạn đã xong cả ${SEQ.length} video.` }
   else if(vids){ cls='r'; so='<small>Chặng</small><b>5</b>'; nhan='Chặng cuối'; big='IELTS'; what='Bạn đã xong video và ngữ pháp.' }
   else { so=t<START?`<small>Bắt đầu</small><b class="w1">${dm(START)}</b>`:'<small>Lịch</small><b class="w1">trống</b>'; nhan='Chưa có bài'; big=t<START?'Sắp bắt đầu':'Trống lịch'; what=nxt?`Bài tiếp theo: ${nm(nxt)}, ${wdm(m[nxt])}.`:'Các bài chưa học đều đã qua ngày, bạn dời lịch ở bên dưới.' }
-  if(gt) v.push({act:'gday',k:gt.m.k,on:gt.on,t:'Ngữ pháp: '+gt.m.t,s:[GR[gt.m.c][0],part(gt),esc(gt.m.v)].filter(Boolean).join(' · ')});
+  if(gt) v.push({act:'gday',k:gt.m.k,on:gt.on,t:'Ngữ pháp: '+gt.m.t,s:[GR[gt.m.c][0],part(gt),esc(gt.m.v)].filter(Boolean).join(' · '),go:`<a class="btn" href="${SPEC[gt.m.c<4?0:1][1]}" target="_blank" rel="noopener">Mở Coursera</a>`});
   const spOn=log.sp!==undefined?!!log.sp:(log.talk>=15);
   if(!o) v.push({act:'spday',on:spOn,t:'Luyện nói một đề',s:log.talk?`Hôm nay đã nói ${mmss(log.talk)}`:'Bắt buộc · Quay một đề và nói khoảng 1 phút',go:'<button class="btn" data-go="luyen-noi">Luyện nói</button>'});
   const cur=v.findIndex(x=>!x.on), done=v.filter(x=>x.on).length;
   const ex=[{t:'Học số',on:log.num,s:log.num?`Hôm nay đã luyện ${log.num} lượt`:'Học số đếm tiếng Anh & chơi game phản xạ',go:'<button class="btn" data-go="dem-so">Học số</button>'}];
   const tot=S5.reduce((a,s)=>a+(s.ielts?0:s.n),0), dn=S5.reduce((a,s)=>a+(s.ielts?0:s.done),0), b=gEnd(8,gp);
-  ls.set('hub',{doneSteps:dn,totalSteps:tot,doneVideos:S5[0].done+S5[1].done,totalVideos:S5[0].n+S5[1].n,doneGrammar:S5[2].done+S5[3].done,totalGrammar:S5[2].n+S5[3].n,pct:tot?Math.round(dn/tot*100):0,todayDate:t,todayDone:done,todayTotal:v.length,ts:Date.now()});
   let h=`<div class="band"><div class="w lt"><div><section class="man"><div class="mh ${cls}"><div class="mr"><div class="so">${so}</div><div><p class="sm">${wdm(t)}. ${nhan}</p><h2 class="big">${big}</h2></div>${v.length?`<div class="vong ${done===v.length?'full':''}"><b>${done}/${v.length}</b>trạm</div>`:'<span></span>'}</div><p class="what">${what}</p></div>
   <ol class="trams">${v.map((x,i)=>tram(x,i,cur)).join('')}${v.length?`<li class="tram dich"><span class="moc">${FLAG}</span><div class="the"><div><b>${cur<0?'Xong hôm nay rồi':'Về đích'}</b><small>${cur<0?'Nghỉ ngơi nhé, mai mình học tiếp.':`Còn ${v.length-done} trạm nữa.`}</small></div></div></li>`:''}<li class="sep">Thêm nếu còn sức</li>${ex.map((x,i)=>tram(x,i,-1)).join('')}</ol></section></div>
-  <aside class="side">${stageBar(S5,here)}<div class="box"><span class="soft sm">Đã đi</span><br><b>${dn} / ${tot} bước</b><div class="bar"><i style="width:${dn/tot*100}%"></i></div></div><div class="box"><span class="soft sm">Học đều thì xong video</span><br><b>${wdm(end)}</b></div><div class="box"><span class="soft sm">Ngữ pháp (${gDpm()} ngày/mô-đun) xong</span><br>${b?`<b>${wdm(b)}/${b.slice(0,4)}</b>`:'<b>Đã xong</b>'}</div>${nxt?`<button class="box btn" style="display:block;text-align:left" data-act="open" data-id="${nxt}"><span class="soft sm">Màn tiếp theo, ${wdm(m[nxt])}</span><br>${nm(nxt)}</button>`:''}</aside></div></div>`;
+  <aside class="side">${stageBar(S5,here)}<div class="box"><span class="soft sm">Đã đi</span><br><b>${dn} / ${tot} bước</b><div class="bar"><i style="width:${dn/tot*100}%"></i></div></div><div class="box"><span class="soft sm">Dự kiến xong</span><br><span class="sm">Video: <b>${wdm(end)}</b></span><br><span class="sm">Ngữ pháp (${gDpm()}n/mô-đun): <b>${b?`${wdm(b)}/${b.slice(0,4)}`:'Đã xong'}</b></span></div>${nxt?`<button class="box btn" style="display:block;text-align:left" data-act="open" data-id="${nxt}"><span class="soft sm">Màn tiếp theo, ${wdm(m[nxt])}</span><br>${nm(nxt)}</button>`:''}</aside></div></div>`;
   if(L.length) h+=`<div class="band tint"><div class="w"><div class="head"><div><h2>${L.length} video trước hôm nay chưa đánh dấu</h2><p class="soft">Học rồi thì đánh dấu. Chưa học thì học bù Chủ nhật, hoặc dời cả lộ trình.</p></div></div>
   <ul class="late">${L.slice(0,8).map(id=>`<li><div><span class="chip ${crs(id)}">${nm(id)}</span> <span class="soft sm">${wdm(m[id])}</span></div><button class="btn" data-act="done" data-id="${id}">Đã học</button><button class="btn" data-act="sun" data-id="${id}">${nextSun()===t?'Học bù hôm nay':'Bù Chủ nhật '+dm(nextSun())}</button></li>`).join('')}</ul>${L.length>8?`<p class="soft">Còn ${L.length-8} video nữa trong phần Lộ trình.</p>`:''}
   <div class="row"><button class="btn main" data-act="shift">Dời lịch từ hôm nay</button><button class="btn" data-act="alldone">Đánh dấu đã học hết ${L.length} video</button></div></div></div>`;
@@ -307,22 +265,10 @@ const FLAG='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4" stroke
 const STG=[['Ngọng và Thiểu xen kẽ','40 video, mỗi ngày một video: hôm nghe nói, hôm viết. Ngọng từ bài 3 đến 22, Thiểu từ bài 1 đến 20. Chủ nhật để ôn.','#14598f'],['Thiểu, phần viết còn lại','17 video viết cuối, từ Thiểu 21 đến Thiểu 37.','#b23415'],['Ngữ pháp Intermediate','Thì hoàn thành, modals, mệnh đề tính từ, các lỗi hay nhầm (mặc định 2 ngày/mô-đun).','#0f635b'],['Ngữ pháp Advanced','Mười hai thì, bị động, liên từ, mệnh đề danh từ, câu điều kiện, dấu câu (2 ngày/mô-đun).','#3d5a1e'],['IELTS','Luyện đủ bốn kỹ năng. Điểm mục tiêu và ngày thi do bạn chọn.','#8a5a00']];
 function stages(){ const a=ordered(), c=(x,f)=>x.filter(f).length, gl=gList(), g1=gl.filter(m=>m.c<4), g2=gl.filter(m=>m.c>3); return [{n:MIX,done:c(a.slice(0,MIX),isDone)},{n:a.length-MIX,done:c(a.slice(MIX),isDone)},{n:g1.length,done:c(g1,gd)},{n:g2.length,done:c(g2,gd)},{n:1,done:0,ielts:true}] }
 const stageBar=(S5,h)=>`<div class="chs">${S5.map((s,i)=>`<button data-act="stage" data-i="${i}" class="${s.done===s.n?'xong':i===h?'dang':''}"><i>${s.done===s.n?'✓':i+1}</i><span>${STG[i][0]}</span><span class="soft sm">${s.ielts?'':s.done+'/'+s.n}</span></button>`).join('')}</div>`;
-const mats=id=>{const own=doc('l-'+id).link;return (own&&/^https:\/\//.test(own)?`<a href="${esc(own)}" target="_blank" rel="noopener">Mở link của bạn</a>`:'')+`Tài liệu mục S${num(id)}`};
+const mats=id=>{const own=doc('l-'+id).link;return (own&&/^https:\/\//.test(own)?`<a href="${esc(own)}" target="_blank" rel="noopener">Mở link của bạn</a> · `:'')+`Tài liệu mục S${num(id)}`};
 
 /* ========== lộ trình ========== */
-const F={c:'all',q:'',v:ls.get('see','duong')};
-function calendar(){
-  const m=dates(), by={}, t=today(); for(const id of SEQ)(by[m[id]]??=[]).push(id);
-  const a=D(START), z=D(lastDay(m)); let h='';
-  for(let y=a.getFullYear(),k=a.getMonth();y<z.getFullYear()||(y===z.getFullYear()&&k<=z.getMonth());k===11?(k=0,y++):k++){
-    const wk=d=>(d.getDay()+6)%7, one=y===a.getFullYear()&&k===a.getMonth()?Math.max(1,a.getDate()-wk(a)):1, end=new Date(y,k+1,0).getDate(), n=y===z.getFullYear()&&k===z.getMonth()?Math.min(end,z.getDate()+6-wk(z)):end, lead=wk(new Date(y,k,one));
-    h+=`<div><h3>Tháng ${k+1}, ${y}</h3><div class="mon">${['Hai','Ba','Tư','Năm','Sáu','Bảy','CN'].map(x=>`<span class="h">${x}</span>`).join('')}${'<span></span>'.repeat(lead)}`;
-    for(let i=one;i<=n;i++){ const s=S(new Date(y,k,i,12)), ids=by[s]||[], id=ids[0], now=s===t?' now':'';
-      h+=id?`<button class="c ${crs(id)}${ids.every(isDone)?' d':''}${now}" data-act="open" data-id="${id}" aria-label="${wdm(s)}, ${ids.map(nm).join(', ')}${isDone(id)?', đã học':''}">${i}<b>${ids.length>1?ids.length+' bài':(crs(id)==='n'?'N':'T')+num(id)}</b></button>`
-        :`<span class="c${now}${s<START||s>S(z)?'':offOn(s)?' o':sunday(s)?' s':''}">${i}<span>${s<START||s>S(z)?'':offOn(s)?'nghỉ':sunday(s)?'ôn':''}</span></span>` }
-    h+='</div></div>' }
-  return h;
-}
+const F={c:'all',q:'',v:ls.get('see','duong')==='ds'?'ds':'duong'};
 function listing(){
   const m=dates(), q=F.q.trim().toLowerCase();
   const r=ordered(m).filter(id=>(F.c==='all'||F.c===crs(id)||(F.c==='todo'&&!isDone(id))||(F.c==='done'&&isDone(id)))&&(!q||[nm(id),topic(id),doc('l-'+id).note,dm(m[id])].join(' ').toLowerCase().includes(q)));
@@ -360,16 +306,15 @@ function planLine(){
 function vRoute(){
   const m=dates(), e=lastDay(m), d=gap(lastDay(BASE),e), g=doc('grammar'), x=doc('ielts'), S5=stages(), du=[`${dm(START)} đến khoảng ${dm(m[ordered(m)[MIX-1]])}`,`đến ${dm(e)}/${e.slice(0,4)}`,'','','sau ngữ pháp'];
   const gp=gPlan(), sp=(f,z)=>{ const q=gp.filter(y=>y.m.c>=f&&y.m.c<z); return q.length?`${dm(q[0].d)} đến ${dm(q[q.length-1].d)}/${q[q.length-1].d.slice(0,4)}`:'đã xong' };
-  du[2]=sp(0,4)+', học song song với video'; du[3]=sp(4,8);
-  put('v-lo-trinh',`<div class="band tint"><div class="w"><h2>Lộ trình tiếng Anh tới IELTS</h2><p class="soft">Năm chặng. Ngữ pháp học song song mỗi ngày theo nhịp <b>${gDpm()} ngày / 1 mô-đun</b> (ví dụ khóa 5 mô-đun xong trong ${5*gDpm()} buổi học).</p>
-  <ol class="gd">${STG.map((s,i)=>`<li style="--k:${s[2]}"><b><button class="lk" data-act="stage" data-i="${i}">${s[0]}</button></b><small>${du[i]}</small><small>${s[1]}</small>${S5[i].ielts?'':`<div class="bar" role="img" aria-label="${S5[i].done} trên ${S5[i].n}"><i style="width:${S5[i].done/S5[i].n*100}%"></i></div>`}</li>`).join('')}</ol>
+  du[2]=sp(0,4)+', song song video'; du[3]=sp(4,8);
+  put('v-lo-trinh',`<div class="band tint"><div class="w"><h2>Lộ trình tiếng Anh</h2><p class="soft">Ngữ pháp học song song mỗi ngày theo nhịp <b>${gDpm()} ngày / 1 mô-đun</b> (mỗi khóa cốt lõi 4 mô-đun chính xong trong ${4*gDpm()} buổi, Welcome gộp 0 ngày).</p>
+  <ol class="gd">${STG.map((s,i)=>`<li style="--k:${s[2]}"><b><button class="lk" data-act="stage" data-i="${i}">${s[0]}</button></b><small>${du[i]}</small>${S5[i].ielts?'':`<div class="bar" role="img" aria-label="${S5[i].done} trên ${S5[i].n}"><i style="width:${S5[i].done/S5[i].n*100}%"></i></div>`}</li>`).join('')}</ol>
   <div class="three"><div><label for="g-start">Ngày bắt đầu ngữ pháp</label><input id="g-start" data-g="start" type="date" value="${isDay(g.start)?g.start:START}"></div><div><label for="g-dpm">Nhịp học ngữ pháp</label><select id="g-dpm" data-g="dpm">${[[1,'1 ngày / mô-đun (siêu tốc)'],[2,'2 ngày / mô-đun (mặc định)'],[3,'3 ngày / mô-đun (chậm chắc)']].map(([k,v])=>`<option value="${k}" ${k===gDpm()?'selected':''}>${v}</option>`).join('')}</select></div><div><label for="g-proj">2 khóa Project (Capstone)</label><select id="g-proj" data-g="proj"><option value="0" ${!gProj()?'selected':''}>Bỏ qua (6 khóa cốt lõi · nhanh nhất)</option><option value="1" ${gProj()?'selected':''}>Gồm đủ 8 khóa (lấy chứng chỉ)</option></select></div><div><label for="i-date">Ngày thi IELTS dự kiến</label><input id="i-date" data-i="date" type="date" value="${isDay(x.date)?x.date:''}"></div></div>
-  <p style="margin-top:12px" id="planline">${planLine()}</p></div></div>
+  <p style="margin-top:12px" id="planline">${planLine()}</p><div class="row" style="margin-top:10px">${SPEC.map(s=>`<a class="btn" href="${s[1]}" target="_blank" rel="noopener">Coursera: ${s[0]}</a>`).join('')}</div></div></div>
   <div class="band"><div class="w"><div class="head"><div><h2>${SEQ.length} video, xong ${wdm(e)}</h2><p class="soft">${d>0?`Trễ ${d} ngày so với lịch gốc.`:d<0?`Sớm ${-d} ngày so với lịch gốc.`:'Mỗi ngày một video, Chủ nhật để ôn.'} Bấm vào một trạm để mở bài.</p></div>
   <div class="row"><button class="btn main" data-act="shift">Dời lịch</button><button class="btn" data-act="offs">Ngày nghỉ</button>${moved()?'<button class="btn" data-act="reset">Về lịch gốc</button>':''}</div></div>
-  <div class="row">${[['duong','Con đường'],['lich','Lịch tháng'],['ds','Danh sách']].map(([k,v])=>`<button class="btn" data-act="see" data-k="${k}" aria-pressed="${F.v===k}">${v}</button>`).join('')}${F.v==='duong'?'<button class="btn main" data-act="hereat">Tới chỗ đang học</button>':''}</div>
-  ${F.v==='lich'?`<div class="cal" style="margin-top:20px">${calendar()}</div><p class="key"><span class="chip">N3</span> Ngọng 3 <span class="chip t">T3</span> Thiểu 3 <span class="soft">Ô đậm là bài đã học.</span></p>`
-   :F.v==='ds'?`<div class="row" style="margin:20px 0 14px">${[['all','Tất cả'],['n','Ngọng'],['t','Thiểu'],['todo','Chưa học'],['done','Đã học']].map(([k,v])=>`<button class="btn" data-act="filt" data-k="${k}" aria-pressed="${F.c===k}">${v}</button>`).join('')}</div><label for="find">Tìm theo chủ đề hoặc ghi chú</label><input id="find" type="search" value="${esc(F.q)}" autocomplete="off"><ul class="list" id="list">${listing()}</ul>`
+  <div class="row">${[['duong','Con đường'],['ds','Danh sách']].map(([k,v])=>`<button class="btn" data-act="see" data-k="${k}" aria-pressed="${F.v===k}">${v}</button>`).join('')}${F.v==='duong'?'<button class="btn main" data-act="hereat">Tới chỗ đang học</button>':''}</div>
+  ${F.v==='ds'?`<div class="row" style="margin:20px 0 14px">${[['all','Tất cả'],['n','Ngọng'],['t','Thiểu'],['todo','Chưa học'],['done','Đã học']].map(([k,v])=>`<button class="btn" data-act="filt" data-k="${k}" aria-pressed="${F.c===k}">${v}</button>`).join('')}</div><label for="find">Tìm theo chủ đề hoặc ghi chú</label><input id="find" type="search" value="${esc(F.q)}" autocomplete="off"><ul class="list" id="list">${listing()}</ul>`
    :road()}</div></div>`);
 }
 
@@ -380,12 +325,14 @@ function shut(){ open1=null; if($('dlg').open) $('dlg').close() }
 function lesson(id){
   open1=id; const x=doc('l-'+id), m=dates();
   dlg(`<div class="head"><h2 id="dlgt"><span class="chip ${crs(id)}" style="font-size:24px">${nm(id)}</span></h2><button class="btn" data-act="shut">Đóng</button></div>
-  <p class="soft">${wdm(m[id])}</p><p>${esc(topic(id))}</p>
+  <p class="soft">${wdm(m[id])}${topic(id)?' · '+esc(topic(id)):''}</p>
   ${tick('done',id,x.done,'Đã xem video',x.on?'Đánh dấu '+dm(x.on):'Bấm khi học xong')}${tick('hw',id,x.hw,'Đã làm bài tập, ôn từ vựng','Bấm khi làm xong')}
   <div class="f"><label for="d-note">Ghi chú</label><textarea id="d-note" data-note="${id}">${esc(x.note)}</textarea></div>
-  <div class="f"><label for="d-title">Chủ đề</label><input id="d-title" data-title="${id}" value="${esc(topic(id))}" autocomplete="off"></div>
-  <div class="f"><label for="d-link">Link video của bạn</label><input id="d-link" data-link="${id}" type="url" inputmode="url" placeholder="https://" value="${esc(x.link)}" autocomplete="off"></div>
-  <div class="f"><label for="d-date">Ngày học</label><input id="d-date" data-date="${id}" type="date" value="${m[id]}"><p class="soft sm" id="d-warn"></p></div>
+  <details class="f"><summary>Sửa chủ đề, link &amp; ngày học</summary><div>
+    <div class="f"><label for="d-title">Chủ đề</label><input id="d-title" data-title="${id}" value="${esc(topic(id))}" autocomplete="off"></div>
+    <div class="f"><label for="d-link">Link video của bạn</label><input id="d-link" data-link="${id}" type="url" inputmode="url" placeholder="https://" value="${esc(x.link)}" autocomplete="off"></div>
+    <div class="f"><label for="d-date">Ngày học</label><input id="d-date" data-date="${id}" type="date" value="${m[id]}"><p class="soft sm" id="d-warn"></p></div>
+  </div></details>
   <div class="f row sm">${mats(id)}</div>`);
 }
 function shiftDlg(from){
@@ -435,38 +382,32 @@ const GR=[
  ['Noun Clauses and Conditionals',21,[['Noun Clauses',6,'Mệnh đề danh từ với từ để hỏi, if, whether, that'],['More Noun Clauses',5,'Câu tường thuật, rút gọn mệnh đề danh từ'],['"Ever" Words and Conditionals',6,'whatever, whoever, câu điều kiện có thật, wish'],['More Conditionals',6,'Điều kiện không có thật, điều kiện hỗn hợp, bỏ if']]],
  ['Advanced Grammar & Punctuation Project',20,[['Introduction',2,'Ôn lại, vẽ sơ đồ kiến thức'],['Start the Project',4,'Lên ý, viết kịch bản thứ nhất'],['Keep Writing',4,'Viết kịch bản thứ hai, chuẩn bị quay'],['Practice and Start Recording',3,'Quay video thứ nhất'],['Finish Recording Your Videos',null,'Quay nốt video thứ hai'],['Finish Your Videos and Submit',null,'Hoàn thiện và nộp']]]];
 const GM=GR.flatMap((c,i)=>{const kn=c[2].reduce((a,m)=>a+(m[1]||0),0),un=c[2].filter(m=>m[1]===null).length,g=un?(c[1]-kn)/un:0,k=un?1:c[1]/kn;return c[2].map((m,j)=>({k:'m'+(i+1)+'_'+(j+1),c:i,t:m[0],h:m[1],v:m[2],w:(m[1]??g)*k}))});
-const GH=GR.reduce((a,c)=>a+c[1],0);
 const isProj=c=>c===3||c===7, isWelcome=m=>m.t==='Welcome';
 const gDpm=()=>Math.max(1,+doc('grammar').dpm||2), gProj=()=>!!doc('grammar').proj;
 const gList=()=>GM.filter(m=>!isWelcome(m)&&(gProj()||!isProj(m.c)));
 const gd=m=>!!doc('grammar')[m.k], nextG=()=>gList().find(m=>!gd(m));
-const hrs=h=>h===null?'':h<1?'20 phút':h+' giờ', cap=s=>s[0].toLowerCase()+s.slice(1);
 /* mỗi mô-đun chính học trong gDpm() ngày (mặc định 2 ngày/mô-đun); các mục Welcome được gộp, không tốn ngày riêng. */
-const dur=m=>m<60?m+' phút':(m/60|0)+' giờ'+(m%60?' '+m%60+' phút':'');
 const gNeed=m=>isWelcome(m)?0:gDpm(), gDid=k=>Object.entries(doc('grammar')).filter(([a,v])=>a[0]==='d'&&v===k).length;
 function gPlan(){ const g=doc('grammar'), t=today(), o=off(), out=[]; let d=isDay(g.start)?g.start:START; if(d<t) d=t; if(g['d'+t]&&d===t) d=add(t,1);
   for(const m of gList()){ if(gd(m)) continue; const did=gDid(m.k), n=Math.max(gNeed(m),did+1); for(let i=did+1;i<=n;i++){ while(!free(d,o)) d=add(d,1); out.push({d,m,i,n}); d=add(d,1) } } return out }
 const gEnd=(to,p=gPlan())=>p.filter(x=>x.m.c<to).pop()?.d;
 const part=x=>x.n>1?`ngày ${x.i}/${x.n}`:'1 ngày';
 function gToday(){ const t=today(), k=doc('grammar')['d'+t]; if(k){ const m=GM.find(x=>x.k===k), i=gDid(k); return {d:t,m,i,n:Math.max(gNeed(m),i),on:true} } return gPlan().find(x=>x.d===t) }
-function vGram(){
-  const g=doc('grammar'), gl=gList(), n=nextG(), x=doc('ielts'), dn=gl.filter(gd).length;
-  put('v-ngu-phap',`<div class="hero g"><div class="w"><div class="l"><p class="day">${dn} trên ${gl.length} mô-đun (${gDpm()} ngày/mô-đun · gộp Welcome)</p><p class="big">Ngữ pháp</p>${n?`<p class="what">Mô-đun tiếp theo: ${esc(n.t)}. ${esc(n.v)}.</p><button class="tick" data-act="gmod" data-k="${n.k}" aria-pressed="false"><i>${CHECK}</i><span><b>Đã học xong mô-đun này</b><span>${esc(GR[n.c][0])} · ${gDpm()} ngày</span></span></button>`:'<p class="what">Bạn đã xong toàn bộ ngữ pháp theo lộ trình. Chặng tiếp theo là IELTS.</p>'}<div class="go2">${SPEC.map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">Mở ${s[0]} trên Coursera</a>`).join('')}</div></div>
-  <div class="r2">${SPEC.map(([t,,f,z])=>`<ul class="segs"><li style="border:0;display:block"><h3>${t}</h3></li>${GR.slice(f,z).map((c,i)=>{const ci=f+i, ms=GM.filter(m=>m.c===ci&&!isWelcome(m)), opt=!gProj()&&isProj(ci);return`<li style="${opt?'opacity:.55':''}"><span>${esc(c[0])}${opt?' (tùy chọn)':''}</span><span class="s" role="img" aria-label="${ms.filter(gd).length} trên ${ms.length} mô-đun">${ms.map(m=>`<i class="${gd(m)?'y':''}"></i>`).join('')}</span></li>`}).join('')}</ul>`).join('')}</div></div></div>
-  <div class="band"><div class="w"><h2>Nhịp học: ${gDpm()} ngày / 1 mô-đun</h2><p style="max-width:46em;margin:6px 0 14px">${gToday()?`Hôm nay: <b>${esc(gToday().m.t)}</b> (${part(gToday())}). `:''}${planLine()} Các mục Welcome được gộp (0 ngày riêng); Chủ nhật và ngày nghỉ không xếp bài mới.</p><button class="btn" data-go="lo-trinh">Đổi nhịp học / bật Project ở Lộ trình</button></div></div>
-  <div class="band tint"><div class="w"><h2 style="margin-bottom:12px">Tám khóa Coursera (${gProj()?'đủ 8 khóa':'6 khóa cốt lõi + 2 khóa dự án tùy chọn'})</h2>${GR.map((c,i)=>{const allMs=GM.filter(m=>m.c===i), coreMs=allMs.filter(m=>!isWelcome(m)), k=coreMs.filter(gd).length, opt=!gProj()&&isProj(i);return`<details id="khoa-${i}" ${n&&n.c===i?'open':''}><summary><span>${esc(c[0])} <span class="soft sm" style="font-weight:500">${k===coreMs.length?'đã xong':`${k}/${coreMs.length} mô-đun · ${coreMs.length*gDpm()} ngày${opt?' · tùy chọn':''}`}</span></span></summary><div><ul class="mods">${allMs.map((m,j)=>`<li style="${isWelcome(m)?'opacity:.72':''}"><button data-act="gmod" data-k="${m.k}" aria-pressed="${gd(m)}"><i>${CHECK}</i><span><b>Mô-đun ${j+1}: ${esc(m.t)}</b><span class="soft sm">${esc(m.v)}</span></span><span class="soft sm">${isWelcome(m)?'Gộp · 0 ngày':gDpm()+' ngày'}</span></button></li>`).join('')}</ul><label for="gn-${i}" style="margin-top:10px">Ghi chú</label><textarea id="gn-${i}" data-gn="${i+1}" style="min-height:96px">${esc(g['n'+(i+1)])}</textarea></div></details>`}).join('')}</div></div>
-  <div class="band"><div class="w"><h2>Chặng sau: IELTS</h2><p class="soft" style="max-width:46em">Để sẵn cho lúc bạn học xong ngữ pháp. Ngữ pháp là một trong bốn tiêu chí chấm của cả Writing và Speaking, nên phần đang học sẽ dùng lại được.</p>
-  <div class="three" style="margin-top:14px"><div><label for="i-band">Điểm mục tiêu</label><select id="i-band" data-i="band"><option value="">Chưa chọn</option>${['5.0','5.5','6.0','6.5','7.0','7.5','8.0','8.5','9.0'].map(v=>`<option ${x.band===v?'selected':''}>${v}</option>`).join('')}</select></div></div>
-  <dl class="skills"><div><dt>Listening</dt><dd>Khóa Ngọng.</dd></div><div><dt>Speaking</dt><dd>Khóa Ngọng, và đề IELTS Part 1, 2, 3 ở phần <a href="#luyen-noi">Luyện nói</a>.</dd></div><div><dt>Writing</dt><dd>Khóa Thiểu và ngữ pháp ở trên.</dd></div><div><dt>Reading</dt><dd>Chưa có tài liệu nào trong kế hoạch này.</dd></div></dl>
-  <label for="i-note" style="margin-top:14px">Ghi chú cho IELTS</label><textarea id="i-note" data-i="note" style="min-height:96px">${esc(x.note)}</textarea></div></div>`);
+function gModal(k){
+  const m=GM.find(x=>x.k===k); if(!m) return;
+  const on=gd(m), sp=SPEC[m.c<4?0:1];
+  dlg(`<div class="head"><h2 id="dlgt">${esc(m.t)}</h2><button class="btn" data-act="shut">Đóng</button></div>
+  <p class="soft">${esc(GR[m.c][0])} · ${gDpm()} ngày/mô-đun</p><p style="margin-top:6px">${esc(m.v)}</p>
+  <button class="tick" data-act="gmod" data-k="${m.k}" aria-pressed="${on}"><i>${CHECK}</i><span><b>${on?'Đã học xong mô-đun này':'Đánh dấu đã học xong'}</b><span>Bấm để đổi trạng thái</span></span></button>
+  <div class="f row"><a class="btn main" href="${sp[1]}" target="_blank" rel="noopener">Mở ${sp[0]} trên Coursera</a></div>`);
 }
 
 /* ========== điều khiển ========== */
-const VIEW=['hom-nay','lo-trinh','ngu-phap','dem-so','luyen-noi']; let view='hom-nay', dirty=false;
+const VIEW=['hom-nay','lo-trinh','dem-so','luyen-noi']; let view='hom-nay', dirty=false;
 /* không vẽ lại ô đang gõ dở */
 function put(id,h){ const e=$(id), a=document.activeElement; if(e.contains(a)&&/^(TEXTAREA|INPUT)$/.test(a.tagName)){dirty=true;return} if(e._h!==h){ const o=[...e.querySelectorAll('details')].map(d=>d.open), f=a&&e.contains(a)?[a.dataset.act,a.dataset.id,a.dataset.i,a.dataset.k]:null; e.innerHTML=e._h=h; if(o.length)[...e.querySelectorAll('details')].forEach((d,i)=>{d.open=!!o[i]}); if(f&&f[0]) [...e.querySelectorAll('[data-act]')].find(x=>x.dataset.act===f[0]&&x.dataset.id===f[1]&&x.dataset.i===f[2]&&x.dataset.k===f[3])?.focus({preventScroll:true}) } }
 function syncHub(){ const S5=stages(), tot=S5.reduce((a,s)=>a+(s.ielts?0:s.n),0), dn=S5.reduce((a,s)=>a+(s.ielts?0:s.done),0), m=dates(), t=today(), all=ordered(m), ids=all.filter(id=>m[id]===t), o=offOn(t), log=doc('log')['d'+t]||{}, gt=gToday(), v=[]; if(ids.length) for(const id of ids){ const x=doc('l-'+id); v.push(!!x.done,!!x.hw) } else if(!o&&sunday(t)){ const wk=all.filter(id=>m[id]>=add(t,-6)&&m[id]<t); wk.forEach(id=>v.push(!!doc('l-'+id).rv)) } if(gt) v.push(!!gt.on); if(!o) v.push(log.sp!==undefined?!!log.sp:(log.talk>=15)); ls.set('hub',{doneSteps:dn,totalSteps:tot,doneVideos:S5[0].done+S5[1].done,totalVideos:S5[0].n+S5[1].n,doneGrammar:S5[2].done+S5[3].done,totalGrammar:S5[2].n+S5[3].n,pct:tot?Math.round(dn/tot*100):0,todayDate:t,todayDone:v.filter(Boolean).length,todayTotal:v.length,ts:Date.now()}); }
-function render(){ dirty=false; ({'hom-nay':vToday,'lo-trinh':vRoute,'ngu-phap':vGram,'dem-so':vSo,'luyen-noi':vNoi})[view](); syncHub() }
+function render(){ dirty=false; ({'hom-nay':vToday,'lo-trinh':vRoute,'dem-so':vSo,'luyen-noi':vNoi})[view](); syncHub() }
 function go(v,push){ view=VIEW.includes(v)?v:'hom-nay'; if(view!=='luyen-noi') TOOL.noi.on?.leave(); if(view!=='dem-so') TOOL.so.on?.leave(); VIEW.forEach(x=>{$('v-'+x).hidden=x!==view}); document.querySelectorAll('nav [data-go]').forEach(b=>b.dataset.go===view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')); if(push){ if(location.hash!=='#'+view) location.hash=view; scrollTo(0,0) } render() }
 let wW=W(); addEventListener('resize',()=>{if(W()!==wW){wW=W();if(view==='lo-trinh')render()}});
 const toggle=(id,k)=>{const x=doc('l-'+id), on=!x[k]; patch('l-'+id,k==='done'?{done:on,on:on?today():null}:{[k]:on}); if(open1) lesson(open1)};
@@ -479,11 +420,11 @@ const ACT={
   offadd(){const a=$('o-a').value,b=$('o-b').value||a; if(!isDay(a)||!isDay(b)) return offDlg('Bạn chọn ngày bắt đầu nghỉ nhé.'); if(b<a) return offDlg('Ngày kết thúc đang trước ngày bắt đầu.'); if(gap(a,b)>120) return offDlg('Kỳ nghỉ dài quá 120 ngày, bạn xem lại ngày nhé.'); const o=[...off(),{a,b,t:$('o-t').value.trim().slice(0,60)||'Bận'}].sort((x,y)=>x.a<y.a?-1:1), m=relay(a,a,o); shut(); setPlan(m,o,`Đã thêm ngày nghỉ, học xong ${wdm(lastDay(m))}.`)},
   offdel(b){const x=off()[+b.dataset.i], o=off().filter((_,i)=>i!==+b.dataset.i), f=x.a>today()?x.a:today(), m=relay(f,f,o); shut(); setPlan(m,o,`Đã bỏ ngày nghỉ, học xong ${wdm(lastDay(m))}.`)},
   filt(b){F.c=b.dataset.k;render()},
-  gmod(b){const k=b.dataset.k,on=!doc('grammar')[k];patch('grammar',{[k]:on?today():null});if(on&&!b.closest('.mods'))toast('Đã đánh dấu xong.',()=>patch('grammar',{[k]:null}))},
+  gmod(b){const t=today(),g=doc('grammar'),k=b.dataset.k,on=!g[k];patch('grammar',{[k]:on?t:null,...(!on&&g['d'+t]===k?{['d'+t]:null}:{})});if($('dlg').open) gModal(k)},
   rv(b){const id=b.dataset.id,x=doc('l-'+id);patch('l-'+id,{rv:x.rv?null:today()})}, see(b){F.v=b.dataset.k;ls.set('see',F.v);render()},
   stage(b){const i=+b.dataset.i;if(F.v!=='duong'){F.v='duong';ls.set('see','duong')}go('lo-trinh',true);$('chang-'+(i+1))?.scrollIntoView()},
   hereat(){const e=document.querySelector('.nd.here')||$('chang-5');e.scrollIntoView({block:'center'});e.focus?.({preventScroll:true})},
-  gopen(b){const x=GM.find(m=>m.k===b.dataset.k);go('ngu-phap',true);const d=$('khoa-'+x.c);if(d){d.open=true;d.scrollIntoView()}},
+  gopen(b){gModal(b.dataset.k)},
   gday(b){const t=today(),g=doc('grammar'),k=b.dataset.k,on=!g['d'+t],m=GM.find(x=>x.k===k); if(on){ const full=gDid(k)+1>=gNeed(m); patch('grammar',{['d'+t]:k,...(full?{[k]:t}:{})}); if(full) toast(`Xong phần ${m.t}.`) } else patch('grammar',{['d'+t]:null,...(g[k]===t?{[k]:null}:{})}) },
   spday(){const t=today(),f='d'+t,o=doc('log')[f]||{},cur=o.sp!==undefined?!!o.sp:(o.talk>=15);patch('log',{[f]:{...o,sp:!cur}})},
   tool:b=>tool(b.dataset.k)};
