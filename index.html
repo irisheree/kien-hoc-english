@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiến Học English — Luyện Nói &amp; Phản Xạ Số Đếm Tiếng Anh</title>
+  <meta name="description" content="Website học tiếng Anh độc lập thuộc hệ sinh thái Kiến Học: Quay là nói tiếng Anh (Đời thường &amp; IELTS Speaking) và Học Đếm Số &amp; Game Phản Xạ siêu tốc." />
+  <link rel="icon" href="assets/logo-kien.jpg" type="image/jpeg" />
+  <link rel="apple-touch-icon" href="assets/logo-kien.jpg" />
+  <meta property="og:title" content="Kiến Học English" />
+  <meta property="og:description" content="Luyện nói tiếng Anh với vòng quay đề ngẫu nhiên và luyện phản xạ số đếm siêu tốc." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fffcf5;
+      --g1: #fdeee3;
+      --g2: #e5f3fa;
+      --card: #ffffff;
+      --panel: #faf5ea;
+      --ink: #241c15;
+      --soft: #64564a;
+      --rule: #ecdfcb;
+      --ocean: #1666a5;
+      --ocean-deep: #0f4c81;
+      --ocean-pale: #e7f2fa;
+      --teal: #0f8b8d;
+      --teal-pale: #e6f6f6;
+      --coral: #d8431f;
+      --coral-2: #ea5a32;
+      --coral-pale: #fdece7;
+      --gold: #f2b33d;
+      --gold-pale: #fef6e4;
+      --shadow: rgba(90, 60, 20, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171411;
+        --g1: #241a14;
+        --g2: #12202a;
+        --card: #221d18;
+        --panel: #2c251f;
+        --ink: #f6efe6;
+        --soft: #c5b8aa;
+        --rule: #42382e;
+        --ocean: #7bc0f2;
+        --ocean-deep: #9ad2f8;
+        --ocean-pale: #1b2f40;
+        --teal: #57c7c9;
+        --teal-pale: #173031;
+        --coral: #ff8c69;
+        --coral-2: #ff6f47;
+        --coral-pale: #382019;
+        --gold: #f2b33d;
+        --gold-pale: #332a17;
+        --shadow: rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      min-width: 0;
+    }
+
+    html, body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 12% 8%, var(--g1), transparent 42%),
+        radial-gradient(circle at 88% 12%, var(--g2), transparent 46%),
+        var(--bg);
+      color: var(--ink);
+      font: 16px/1.6 "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+      overflow-x: clip;
+    }
+
+    h1, h2, h3, .display {
+      font-family: "Baloo 2", "Be Vietnam Pro", system-ui, sans-serif;
+      line-height: 1.18;
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+    }
+
+    a:focus-visible, button:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 2px;
+    }
+
+    /* Header */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--card) 92%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 2px solid var(--rule);
+    }
+
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding-inline: max(16px, 4vw);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-block: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+    }
+
+    .brand img {
+      width: 50px;
+      height: 50px;
+      border-radius: 16px;
+      border: 2px solid var(--gold);
+      background: #fff;
+      object-fit: contain;
+      padding: 2px;
+      flex: none;
+    }
+
+    .brand-title {
+      font: 800 23px/1.05 "Baloo 2", sans-serif;
+      color: var(--ocean);
+      letter-spacing: 0.2px;
+    }
+
+    .brand-title span {
+      color: var(--coral);
+    }
+
+    .brand-sub {
+      margin: 2px 0 0;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--soft);
+    }
+
+    .lang-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--ocean-pale);
+      border: 2px solid color-mix(in srgb, var(--ocean) 28%, transparent);
+      color: var(--ocean);
+      font-weight: 700;
+      font-size: 14px;
+      white-space: nowrap;
+    }
+
+    /* Main */
+    main {
+      padding-top: 26px;
+      padding-bottom: 48px;
+    }
+
+    /* Hero */
+    .hero {
+      background: var(--card);
+      border: 2px solid var(--rule);
+      border-radius: 30px;
+      padding: clamp(20px, 4vw, 32px);
+      box-shadow: 0 10px 28px var(--shadow);
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr;
+      gap: 24px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      right: -70px;
+      top: -90px;
+      border-radius: 50%;
+      background: radial-gradient(circle, color-mix(in srgb, var(--gold) 24%, transparent), transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 13px;
+      border-radius: 999px;
+      background: var(--coral-pale);
+      color: var(--coral);
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      font-size: clamp(28px, 4.8vw, 40px);
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--ocean);
+    }
+
+    .hero p {
+      margin: 0 0 18px;
+      color: var(--soft);
+      font-size: 15.5px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-primary, .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font: 700 15.5px/1.1 "Be Vietnam Pro", sans-serif;
+      text-decoration: none;
+      transition: transform 0.14s ease, box-shadow 0.14s ease, border-color 0.14s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(100deg, var(--coral), var(--coral-2));
+      color: #fff;
+      box-shadow: 0 5px 0 #a62f10, 0 10px 18px rgba(216, 67, 31, 0.25);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary:active {
+      transform: translateY(3px);
+      box-shadow: 0 1px 0 #a62f10;
+    }
+
+    .btn-secondary {
+      background: var(--ocean-pale);
+      color: var(--ocean);
+      border: 2px solid color-mix(in srgb, var(--ocean) 30%, transparent);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ocean);
+      transform: translateY(-1px);
+    }
+
+    /* Progress summary widget inside Hero */
+    .stats-panel {
+      background: var(--panel);
+      border: 2px solid var(--rule);
+      border-radius: 24px;
+      padding: 18px;
+      display: grid;
+      gap: 12px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .stats-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .stats-head img {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      border: 2px solid var(--gold);
+      background: #fff;
+      object-fit: contain;
+    }
+
+    .stats-head h2 {
+      font-size: 18px;
+      color: var(--ink);
+    }
+
+    .stats-head span {
+      display: block;
+      font-size: 12.5px;
+      color: var(--soft);
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .stat-box {
+      background: var(--card);
+      border: 1.5px solid var(--rule);
+      border-radius: 16px;
+      padding: 10px 8px;
+      text-align: center;
+    }
+
+    .stat-num {
+      display: block;
+      font: 800 24px/1.1 "Baloo 2", sans-serif;
+      color: var(--ocean);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-box.coral .stat-num {
+      color: var(--coral);
+    }
+
+    .stat-box.teal .stat-num {
+      color: var(--teal);
+    }
+
+    .stat-label {
+      display: block;
+      margin-top: 2px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--soft);
+      line-height: 1.25;
+    }
+
+    /* Modules section */
+    .section-head {
+      margin: 30px 0 14px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .section-head h2 {
+      font-size: 24px;
+      color: var(--ink);
+    }
+
+    .section-head p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--soft);
+    }
+
+    .modules {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .mod-card {
+      background: var(--card);
+      border: 2px solid var(--rule);
+      border-radius: 28px;
+      padding: 22px;
+      box-shadow: 0 8px 22px var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .mod-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--gold);
+      box-shadow: 0 14px 30px var(--shadow);
+    }
+
+    .mod-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .mod-icon {
+      width: 56px;
+      height: 56px;
+      border-radius: 18px;
+      display: grid;
+      place-items: center;
+      font-size: 28px;
+      flex: none;
+    }
+
+    .mod-card.speaking .mod-icon {
+      background: var(--coral-pale);
+      border: 2px solid color-mix(in srgb, var(--coral) 25%, transparent);
+    }
+
+    .mod-card.numbers .mod-icon {
+      background: var(--teal-pale);
+      border: 2px solid color-mix(in srgb, var(--teal) 25%, transparent);
+    }
+
+    .mod-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12.5px;
+      font-weight: 700;
+      background: var(--panel);
+      color: var(--soft);
+      border: 1.5px solid var(--rule);
+    }
+
+    .mod-card h3 {
+      font-size: 24px;
+      color: var(--ink);
+    }
+
+    .mod-desc {
+      margin: 0;
+      font-size: 15px;
+      color: var(--soft);
+    }
+
+    .mod-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .mod-chips li {
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: var(--panel);
+      color: var(--ink);
+      border: 1.5px solid var(--rule);
+    }
+
+    .mod-footer {
+      margin-top: auto;
+      padding-top: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .mod-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      width: 100%;
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+
+    .mod-card.speaking .mod-cta {
+      background: linear-gradient(100deg, var(--coral), var(--coral-2));
+      color: #fff;
+      box-shadow: 0 4px 0 #a62f10;
+    }
+
+    .mod-card.numbers .mod-cta {
+      background: linear-gradient(100deg, var(--ocean), var(--teal));
+      color: #fff;
+      box-shadow: 0 4px 0 #0c446e;
+    }
+
+    .mod-cta:hover {
+      filter: brightness(1.04);
+      transform: translateY(-1px);
+    }
+
+    .mod-cta:active {
+      transform: translateY(2px);
+    }
+
+    /* Tips strip */
+    .tips {
+      margin-top: 24px;
+      background: var(--card);
+      border: 2px solid var(--rule);
+      border-radius: 24px;
+      padding: 18px 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .tip {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+    .tip-ico {
+      font-size: 20px;
+      line-height: 1.2;
+      flex: none;
+    }
+
+    .tip b {
+      display: block;
+      font-size: 14.5px;
+      margin-bottom: 2px;
+    }
+
+    .tip span {
+      display: block;
+      font-size: 13.5px;
+      color: var(--soft);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 2px solid var(--rule);
+      padding: 24px 0 36px;
+      color: var(--soft);
+      font-size: 14px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .footer-brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      border: 1.5px solid var(--rule);
+      background: #fff;
+      object-fit: contain;
+    }
+
+    @media (max-width: 820px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .modules {
+        grid-template-columns: 1fr;
+      }
+      .tips {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .brand-title {
+        font-size: 20px;
+      }
+      .lang-pill {
+        padding: 6px 10px;
+        font-size: 13px;
+      }
+      .hero-actions a {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="./">
+        <img src="assets/logo-kien.jpg" alt="Logo Kiến Học English" width="50" height="50" />
+        <div>
+          <div class="brand-title"><span>KIẾN</span> HỌC ENGLISH</div>
+          <p class="brand-sub">Luyện nói &amp; phản xạ tiếng Anh mỗi ngày</p>
+        </div>
+      </a>
+      <span class="lang-pill" aria-label="Chuyên trang Tiếng Anh">🇬🇧 Tiếng Anh</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-label="Giới thiệu Kiến Học English">
+      <div>
+        <span class="hero-badge">✨ Chuyên trang Tiếng Anh độc lập</span>
+        <h1>Luyện nói tự tin &amp; <em>phản xạ số siêu tốc</em> cùng Bạn Kiến</h1>
+        <p>
+          Mở là luyện ngay — không cần đăng nhập, lưu tiến độ trực tiếp trên máy của bạn.
+          Chọn vòng quay luyện nói theo chủ đề đời thường / IELTS Speaking, hoặc vào đấu trường phản xạ số đếm tiếng Anh.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="./quay-la-noi/">🎙️ Quay là nói ngay</a>
+          <a class="btn-secondary" href="./dem-so/">🔢 Vào luyện đếm số</a>
+        </div>
+      </div>
+
+      <aside class="stats-panel" aria-label="Tiến độ học trên thiết bị này">
+        <div class="stats-head">
+          <img src="assets/logo-kien.jpg" alt="Bạn Kiến" width="48" height="48" />
+          <div>
+            <h2>Tiến độ trên máy này</h2>
+            <span>Tự động cập nhật từ các bài bạn đã luyện</span>
+          </div>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-box coral">
+            <span class="stat-num" id="statSpoken">0</span>
+            <span class="stat-label">Đề đã nói</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" id="statStreak">0</span>
+            <span class="stat-label">Chuỗi ngày</span>
+          </div>
+          <div class="stat-box teal">
+            <span class="stat-num" id="statBest">0</span>
+            <span class="stat-label">Kỷ lục số</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <div class="section-head">
+      <h2>🎯 Chọn khu vực luyện tập</h2>
+      <p>Hai công cụ chuyên sâu, gọn nhẹ và dùng tốt trên cả điện thoại lẫn máy tính</p>
+    </div>
+
+    <section class="modules" aria-label="Danh sách công cụ luyện tiếng Anh">
+      <article class="mod-card speaking">
+        <div class="mod-top">
+          <div class="mod-icon" aria-hidden="true">🎙️</div>
+          <span class="mod-tag">Speaking · IELTS &amp; Đời thường</span>
+        </div>
+        <h3>Quay là nói tiếng Anh</h3>
+        <p class="mod-desc">
+          Quay đề ngẫu nhiên, bấm giờ chuẩn bị và ghi âm giọng nói của bạn. Có sẵn bài mẫu chuẩn giọng Mỹ, phiên âm, gợi ý ý tưởng, cách trả lời và sổ lịch sử đề đã luyện.
+        </p>
+        <ul class="mod-chips">
+          <li>🎡 Quay đề ngẫu nhiên</li>
+          <li>🗣️ Đời thường (Sơ · Trung · Cao)</li>
+          <li>🎓 IELTS Speaking P1 · P2 · P3</li>
+          <li>🎧 Ghi âm &amp; bài mẫu</li>
+        </ul>
+        <div class="mod-footer">
+          <a class="mod-cta" href="./quay-la-noi/">Bắt đầu Quay là nói →</a>
+        </div>
+      </article>
+
+      <article class="mod-card numbers">
+        <div class="mod-top">
+          <div class="mod-icon" aria-hidden="true">🔢</div>
+          <span class="mod-tag">Numbers · 6 Game Phản Xạ</span>
+        </div>
+        <h3>Học Đếm Số &amp; Game Phản Xạ</h3>
+        <p class="mod-desc">
+          Nắm chắc cách đọc số tiếng Anh từ 0 đến 99 tỷ, số âm, độ, thập phân, phân số, %, giá tiền, ngày giờ, bẫy phát âm <em>-teen / -ty</em> và luyện phản xạ qua 6 chế độ chơi.
+        </p>
+        <ul class="mod-chips">
+          <li>📖 Số cốt lõi 0 → 99 tỷ</li>
+          <li>📐 Toán học &amp; đời sống</li>
+          <li>⚠️ Bẫy phát âm</li>
+          <li>🎮 6 chế độ đấu trường</li>
+        </ul>
+        <div class="mod-footer">
+          <a class="mod-cta" href="./dem-so/">Vào Học Đếm Số →</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="tips" aria-label="Lưu ý nhanh">
+      <div class="tip">
+        <span class="tip-ico" aria-hidden="true">🎤</span>
+        <div>
+          <b>Ghi âm mượt trên Safari / Chrome</b>
+          <span>Nếu mở từ Zalo hoặc Facebook mà không bật được micro, hãy mở liên kết bằng Safari hoặc Chrome.</span>
+        </div>
+      </div>
+      <div class="tip">
+        <span class="tip-ico" aria-hidden="true">🔊</span>
+        <div>
+          <b>Giọng đọc trực tiếp trên máy</b>
+          <span>Âm thanh đọc tiếng Anh dùng giọng có sẵn trên thiết bị — cài thêm giọng English (US/UK) trong máy để nghe rõ nhất.</span>
+        </div>
+      </div>
+      <div class="tip">
+        <span class="tip-ico" aria-hidden="true">💾</span>
+        <div>
+          <b>Dữ liệu riêng tư trên trình duyệt</b>
+          <span>Lịch sử luyện nói, ghi chú và điểm kỷ lục được lưu riêng cho Kiến Học English ngay trên máy của bạn.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.jpg" alt="Kiến Học English" width="40" height="40" />
+        <span><strong>Kiến Học English</strong> — Luyện nói tiếng Anh &amp; phản xạ số đếm siêu tốc</span>
+      </div>
+      <span>Tách bạch hoàn toàn cho lộ trình học Tiếng Anh</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      function safeJson(key, fallback) {
+        try {
+          var raw = localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : fallback;
+        } catch (e) {
+          return fallback;
+        }
+      }
+
+      // 1. Quay là nói tiếng Anh: đếm số đề đã luyện & chuỗi ngày (giờ VN)
+      var hist = safeJson("qln-en-hist", {});
+      var spokenCount = 0;
+      var daySet = {};
+      Object.keys(hist).forEach(function (id) {
+        var item = hist[id];
+        if (!item) return;
+        if (item.at && item.at > 0) spokenCount += 1;
+        if (Array.isArray(item.runs)) {
+          item.runs.forEach(function (r) {
+            if (r && r.ok && r.at) {
+              var vn = new Date(r.at + 7 * 3600 * 1000);
+              var key = vn.toISOString().slice(0, 10);
+              daySet[key] = true;
+            }
+          });
+        }
+      });
+
+      var streak = 0;
+      var nowVn = new Date(Date.now() + 7 * 3600 * 1000);
+      var todayKey = nowVn.toISOString().slice(0, 10);
+      var cursor = new Date(Date.UTC(nowVn.getUTCFullYear(), nowVn.getUTCMonth(), nowVn.getUTCDate()));
+      if (!daySet[todayKey]) {
+        cursor.setUTCDate(cursor.getUTCDate() - 1);
+      }
+      while (daySet[cursor.toISOString().slice(0, 10)]) {
+        streak += 1;
+        cursor.setUTCDate(cursor.getUTCDate() - 1);
+      }
+
+      // 2. Học đếm số tiếng Anh: kỷ lục điểm cao nhất
+      var scores = safeJson("kien_en_highscores", {});
+      var best = 0;
+      Object.keys(scores).forEach(function (k) {
+        var v = Number(scores[k]) || 0;
+        if (v > best) best = v;
+      });
+
+      document.getElementById("statSpoken").textContent = spokenCount;
+      document.getElementById("statStreak").textContent = streak;
+      document.getElementById("statBest").textContent = best;
+    })();
+  </script>
+</body>
+</html>
