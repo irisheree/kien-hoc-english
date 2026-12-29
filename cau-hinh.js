@@ -1,3 +1,2 @@
-// Dán đường dẫn Web App của Google Apps Script (kết thúc bằng /exec) vào bên dưới
-// để mọi thiết bị tự động kết nối kho đồng bộ tiến độ Kiến Học English.
-window.KHE_SHEET_URL = "";
+// Dùng chung kho đồng bộ Google Apps Script của hệ sinh thái Kiến Học (irisheree.github.io)
+window.KHE_SHEET_URL = "https://script.google.com/macros/s/AKfycby9hWUcb8_nu5NGMP-eUPSuAPNsTsRSYKBT8gTN5KK42ONPUQ2XKeP5fEXTdz2gg4sH_Q/exec";
