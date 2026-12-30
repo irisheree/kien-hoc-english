@@ -6,7 +6,7 @@
 (function () {
   var URL_SHEET = (window.KHE_SHEET_URL || window.KHT_SHEET_URL || '').trim();
   var KHOA = 'kht_dong_bo';
-  var BO_QUA = ['kht_dong_bo', 'khe_dong_bo', 'khe_sheet_url'];
+  var BO_QUA = ['kht_dong_bo', 'khe_dong_bo', 'khe_sheet_url', 'kht_unlock_v1'];
   var GIOI_HAN = 2e6; // Bỏ qua mục > 2MB (ví dụ bản ghi âm lớn)
 
   var $ = function (id) { return document.getElementById(id); };
