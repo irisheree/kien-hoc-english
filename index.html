@@ -128,10 +128,24 @@ details>div{padding-bottom:16px}
 .three{display:flex;flex-wrap:wrap;gap:14px}.three>*{flex:1 1 170px}
 select{width:100%;min-height:48px;border:2px solid var(--rule);border-radius:14px;background:var(--card);padding:10px 14px;font-size:16px}
 dialog{width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;border:0;border-radius:24px;background:var(--card);color:var(--ink);padding:20px}
+dialog.wide{width:min(760px,calc(100vw - 20px))}
 dialog::backdrop{background:#140e0899}
 dialog .f{margin-top:14px}
 dialog .tick{border-color:var(--rule);background:none}
 dialog .tick[aria-pressed=true]{background:var(--gpale);color:var(--ink);border-color:var(--gold)}
+.iv-bar{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.iv-bar .btn{min-height:36px;padding:4px 11px;font-size:13.5px}
+.iv-tbl{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+.iv-tbl th{position:sticky;top:0;background:var(--panel);text-align:left;padding:8px 6px;font-size:13px;color:var(--soft);border-bottom:2px solid var(--rule)}
+.iv-tbl td{padding:8px 6px;border-bottom:1px solid var(--rule);vertical-align:middle}
+.iv-tbl tr:hover td{background:var(--panel)}
+.iv-v1{font-weight:700;color:var(--n)}
+.iv-vi{color:var(--soft);font-size:14px}
+.iv-hide td.iv-q{cursor:pointer}
+.iv-hide tr:not(.rev) td.iv-q span{background:var(--panel);color:transparent;border-radius:6px;padding:2px 6px;user-select:none}
+.iv-ic{width:34px;height:34px;border:0;border-radius:10px;background:none;font-size:16px;padding:0;display:inline-grid;place-items:center}
+.iv-ic:hover{background:var(--npale)}
+@media(max-width:560px){.iv-tbl{font-size:13.5px}.iv-tbl th,.iv-tbl td{padding:6px 4px}}
 #toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:20;display:flex;gap:12px;align-items:center;width:max-content;max-width:calc(100vw - 24px);background:#241c15;color:#fff;border-radius:16px;padding:10px 16px;font-weight:500}
 #toast button{border:0;background:none;color:#ffd27a;font-weight:700;min-height:44px;padding:4px 8px}
 footer{padding-block:24px 40px;font-size:14px;color:var(--soft);border-top:2px solid var(--rule)}
@@ -244,11 +258,11 @@ function vToday(){
   else if(vids&&gn){ cls='g'; so=`<small>Mô-đun</small><b>${gList().indexOf(gn)+1}</b>`; nhan='Chặng '+(gn.c<4?3:4)+', ngữ pháp'; big='Ngữ pháp'; what=`Bạn đã xong cả ${SEQ.length} video.` }
   else if(vids){ cls='r'; so='<small>Chặng</small><b>5</b>'; nhan='Chặng cuối'; big='IELTS'; what='Bạn đã xong video và ngữ pháp.' }
   else { so=t<START?`<small>Bắt đầu</small><b class="w1">${dm(START)}</b>`:'<small>Lịch</small><b class="w1">trống</b>'; nhan='Chưa có bài'; big=t<START?'Sắp bắt đầu':'Trống lịch'; what=nxt?`Bài tiếp theo: ${nm(nxt)}, ${wdm(m[nxt])}.`:'Các bài chưa học đều đã qua ngày, bạn dời lịch ở bên dưới.' }
-  if(gt) v.push({act:'gday',k:gt.m.k,on:gt.on,t:'Ngữ pháp: '+gt.m.t,s:[GR[gt.m.c][0],part(gt),esc(gt.m.v)].filter(Boolean).join(' · '),go:`<a class="btn" href="${SPEC[gt.m.c<4?0:1][1]}" target="_blank" rel="noopener">Mở Coursera</a>`});
+  if(gt) v.push({act:'gday',k:gt.m.k,on:gt.on,t:'Ngữ pháp: '+gt.m.t,s:[GR[gt.m.c][0],part(gt),esc(gt.m.v)].filter(Boolean).join(' · '),go:`<a class="btn" href="${SPEC[gt.m.c<4?0:1][1]}" target="_blank" rel="noopener">Mở Coursera</a><button class="btn" data-act="ivopen">Bảng V1–V3</button>`});
   const spOn=log.sp!==undefined?!!log.sp:(log.talk>=15);
   if(!o) v.push({act:'spday',on:spOn,t:'Luyện nói một đề',s:log.talk?`Hôm nay đã nói ${mmss(log.talk)}`:'Bắt buộc · Quay một đề và nói khoảng 1 phút',go:'<button class="btn" data-go="luyen-noi">Luyện nói</button>'});
   const cur=v.findIndex(x=>!x.on), done=v.filter(x=>x.on).length;
-  const ex=[{t:'Học số',on:log.num,s:log.num?`Hôm nay đã luyện ${log.num} lượt`:'Học số đếm tiếng Anh & chơi game phản xạ',go:'<button class="btn" data-go="dem-so">Học số</button>'}];
+  const ex=[{t:'Học số',on:log.num,s:log.num?`Hôm nay đã luyện ${log.num} lượt`:'Học số đếm tiếng Anh & chơi game phản xạ',go:'<button class="btn" data-go="dem-so">Học số</button>'},{t:'86 động từ bất quy tắc (V1–V3)',on:false,s:'Tra cứu nhanh, nghe đọc & che V2–V3 tự kiểm tra',go:'<button class="btn" data-act="ivopen">Mở bảng</button>'}];
   const tot=S5.reduce((a,s)=>a+(s.ielts?0:s.n),0), dn=S5.reduce((a,s)=>a+(s.ielts?0:s.done),0), b=gEnd(8,gp);
   let h=`<div class="band"><div class="w lt"><div><section class="man"><div class="mh ${cls}"><div class="mr"><div class="so">${so}</div><div><p class="sm">${wdm(t)}. ${nhan}</p><h2 class="big">${big}</h2></div>${v.length?`<div class="vong ${done===v.length?'full':''}"><b>${done}/${v.length}</b>trạm</div>`:'<span></span>'}</div><p class="what">${what}</p></div>
   <ol class="trams">${v.map((x,i)=>tram(x,i,cur)).join('')}${v.length?`<li class="tram dich"><span class="moc">${FLAG}</span><div class="the"><div><b>${cur<0?'Xong hôm nay rồi':'Về đích'}</b><small>${cur<0?'Nghỉ ngơi nhé, mai mình học tiếp.':`Còn ${v.length-done} trạm nữa.`}</small></div></div></li>`:''}<li class="sep">Thêm nếu còn sức</li>${ex.map((x,i)=>tram(x,i,-1)).join('')}</ol></section></div>
@@ -310,7 +324,7 @@ function vRoute(){
   put('v-lo-trinh',`<div class="band tint"><div class="w"><h2>Lộ trình tiếng Anh</h2><p class="soft">Ngữ pháp học song song mỗi ngày theo nhịp <b>${gDpm()} ngày / 1 mô-đun</b> (mỗi khóa cốt lõi 4 mô-đun chính xong trong ${4*gDpm()} buổi, Welcome gộp 0 ngày).</p>
   <ol class="gd">${STG.map((s,i)=>`<li style="--k:${s[2]}"><b><button class="lk" data-act="stage" data-i="${i}">${s[0]}</button></b><small>${du[i]}</small>${S5[i].ielts?'':`<div class="bar" role="img" aria-label="${S5[i].done} trên ${S5[i].n}"><i style="width:${S5[i].done/S5[i].n*100}%"></i></div>`}</li>`).join('')}</ol>
   <div class="three"><div><label for="g-start">Ngày bắt đầu ngữ pháp</label><input id="g-start" data-g="start" type="date" value="${isDay(g.start)?g.start:START}"></div><div><label for="g-dpm">Nhịp học ngữ pháp</label><select id="g-dpm" data-g="dpm">${[[1,'1 ngày / mô-đun (siêu tốc)'],[2,'2 ngày / mô-đun (mặc định)'],[3,'3 ngày / mô-đun (chậm chắc)']].map(([k,v])=>`<option value="${k}" ${k===gDpm()?'selected':''}>${v}</option>`).join('')}</select></div><div><label for="g-proj">2 khóa Project (Capstone)</label><select id="g-proj" data-g="proj"><option value="0" ${!gProj()?'selected':''}>Bỏ qua (6 khóa cốt lõi · nhanh nhất)</option><option value="1" ${gProj()?'selected':''}>Gồm đủ 8 khóa (lấy chứng chỉ)</option></select></div><div><label for="i-date">Ngày thi IELTS dự kiến</label><input id="i-date" data-i="date" type="date" value="${isDay(x.date)?x.date:''}"></div></div>
-  <p style="margin-top:12px" id="planline">${planLine()}</p><div class="row" style="margin-top:10px">${SPEC.map(s=>`<a class="btn" href="${s[1]}" target="_blank" rel="noopener">Coursera: ${s[0]}</a>`).join('')}</div></div></div>
+  <p style="margin-top:12px" id="planline">${planLine()}</p><div class="row" style="margin-top:10px">${SPEC.map(s=>`<a class="btn" href="${s[1]}" target="_blank" rel="noopener">Coursera: ${s[0]}</a>`).join('')}<button class="btn" data-act="ivopen">Bảng V1–V3 (86 từ)</button></div></div></div>
   <div class="band"><div class="w"><div class="head"><div><h2>${SEQ.length} video, xong ${wdm(e)}</h2><p class="soft">${d>0?`Trễ ${d} ngày so với lịch gốc.`:d<0?`Sớm ${-d} ngày so với lịch gốc.`:'Mỗi ngày một video, Chủ nhật để ôn.'} Bấm vào một trạm để mở bài.</p></div>
   <div class="row"><button class="btn main" data-act="shift">Dời lịch</button><button class="btn" data-act="offs">Ngày nghỉ</button>${moved()?'<button class="btn" data-act="reset">Về lịch gốc</button>':''}</div></div>
   <div class="row">${[['duong','Con đường'],['ds','Danh sách']].map(([k,v])=>`<button class="btn" data-act="see" data-k="${k}" aria-pressed="${F.v===k}">${v}</button>`).join('')}${F.v==='duong'?'<button class="btn main" data-act="hereat">Tới chỗ đang học</button>':''}</div>
@@ -396,10 +410,39 @@ function gToday(){ const t=today(), k=doc('grammar')['d'+t]; if(k){ const m=GM.f
 function gModal(k){
   const m=GM.find(x=>x.k===k); if(!m) return;
   const on=gd(m), sp=SPEC[m.c<4?0:1];
+  $('dlg').classList.remove('wide');
   dlg(`<div class="head"><h2 id="dlgt">${esc(m.t)}</h2><button class="btn" data-act="shut">Đóng</button></div>
   <p class="soft">${esc(GR[m.c][0])} · ${gDpm()} ngày/mô-đun</p><p style="margin-top:6px">${esc(m.v)}</p>
   <button class="tick" data-act="gmod" data-k="${m.k}" aria-pressed="${on}"><i>${CHECK}</i><span><b>${on?'Đã học xong mô-đun này':'Đánh dấu đã học xong'}</b><span>Bấm để đổi trạng thái</span></span></button>
-  <div class="f row"><a class="btn main" href="${sp[1]}" target="_blank" rel="noopener">Mở ${sp[0]} trên Coursera</a></div>`);
+  <div class="f row"><a class="btn main" href="${sp[1]}" target="_blank" rel="noopener">Mở ${sp[0]} trên Coursera</a><button class="btn" data-act="ivopen">Bảng V1–V3</button></div>`);
+}
+
+/* ========== bảng động từ bất quy tắc (V1–V3) ========== */
+const IV={q:'',f:'all',hide:false};
+const ivPat=([a,b,c])=>{ const x=a, y=b.split(/[ (,]/)[0], z=c.split(/[ (,]/)[0]; return x===y&&y===z?'aaa':y===z?'abb':x===z?'aba':'abc' };
+function ivSay(txt){
+  if(!window.speechSynthesis||!window.SpeechSynthesisUtterance) return;
+  try{ speechSynthesis.cancel(); const u=new SpeechSynthesisUtterance(txt.replace(/\([^)]*\)/g,'')), vs=speechSynthesis.getVoices(), v=vs.find(x=>/^en[-_]US/i.test(x.lang))||vs.find(x=>/^en/i.test(x.lang)); u.lang=v?v.lang.replace('_','-'):'en-US'; if(v) u.voice=v; u.rate=.92; speechSynthesis.speak(u) }catch{}
+}
+function ivRows(){
+  const list=window.KH_IV||[], stIv=doc('iv'), q=IV.q.trim().toLowerCase();
+  const rows=list.filter(r=>(IV.f==='all'||(IV.f==='star'?!!stIv[r[0]]:ivPat(r)===IV.f))&&(!q||r.join(' ').toLowerCase().includes(q)));
+  if(!rows.length) return '<tr><td colspan="5" class="soft" style="padding:16px 6px">Không có động từ nào khớp.</td></tr>';
+  return rows.map(r=>{ const on=!!stIv[r[0]]; return `<tr data-ivrow="${esc(r[0])}"><td class="iv-v1">${esc(r[0])}</td><td class="iv-q" data-act="ivrev"><span>${esc(r[1])}</span></td><td class="iv-q" data-act="ivrev"><span>${esc(r[2])}</span></td><td class="iv-vi">${esc(r[3])}</td><td style="white-space:nowrap"><button class="iv-ic" data-act="ivsay" data-say="${esc(r[0]+', '+r[1]+', '+r[2])}" title="Nghe đọc V1–V3" aria-label="Nghe ${esc(r[0])}">🔊</button><button class="iv-ic" data-act="ivstar" data-k="${esc(r[0])}" title="${on?'Bỏ đánh dấu':'Đánh dấu hay quên'}" aria-label="Đánh dấu ${esc(r[0])}">${on?'⭐':'☆'}</button></td></tr>` }).join('');
+}
+function ivModal(){
+  const d=$('dlg'); d.classList.add('wide');
+  if(!window.KH_IV){
+    dlg(`<div class="head"><h2 id="dlgt">Bảng động từ bất quy tắc</h2><button class="btn" data-act="shut">Đóng</button></div><p class="soft">Đang tải bảng…</p>`);
+    const s=document.createElement('script'); s.src='cong-cu/bat-quy-tac.js'; s.onload=()=>ivModal(); s.onerror=()=>dlg(`<div class="head"><h2 id="dlgt">Bảng động từ bất quy tắc</h2><button class="btn" data-act="shut">Đóng</button></div><p class="soft">Chưa tải được dữ liệu, bạn kiểm tra mạng rồi thử lại.</p>`);
+    document.head.append(s); return;
+  }
+  const list=window.KH_IV, sc=Object.values(doc('iv')).filter(Boolean).length;
+  dlg(`<div class="head"><h2 id="dlgt">Bảng ${list.length} động từ bất quy tắc</h2><button class="btn" data-act="shut">Đóng</button></div>
+  <p class="soft sm">V1 (Nguyên mẫu) · V2 (Quá khứ) · V3 (Quá khứ phân từ) · Bấm 🔊 để nghe, bấm ⭐ để lưu từ hay quên.</p>
+  <div class="f"><input id="iv-find" type="search" placeholder="Tìm theo V1, V2, V3 hoặc nghĩa tiếng Việt…" value="${esc(IV.q)}" autocomplete="off"></div>
+  <div class="iv-bar">${[['all','Tất cả ('+list.length+')'],['aaa','A-A-A'],['abb','A-B-B'],['abc','A-B-C'],['aba','A-B-A'],['star','⭐ Hay quên ('+sc+')']].map(([k,v])=>`<button class="btn" data-act="ivf" data-k="${k}" aria-pressed="${IV.f===k}">${v}</button>`).join('')}<button class="btn" data-act="ivhide" aria-pressed="${IV.hide}">${IV.hide?'👁️ Hiện V2–V3':'🙈 Che V2–V3 để ôn'}</button></div>
+  <table class="iv-tbl${IV.hide?' iv-hide':''}"><thead><tr><th>V1</th><th>V2</th><th>V3</th><th>Nghĩa</th><th></th></tr></thead><tbody id="iv-body">${ivRows()}</tbody></table>`);
 }
 
 /* ========== điều khiển ========== */
@@ -412,11 +455,11 @@ function go(v,push){ view=VIEW.includes(v)?v:'hom-nay'; if(view!=='luyen-noi') T
 let wW=W(); addEventListener('resize',()=>{if(W()!==wW){wW=W();if(view==='lo-trinh')render()}});
 const toggle=(id,k)=>{const x=doc('l-'+id), on=!x[k]; patch('l-'+id,k==='done'?{done:on,on:on?today():null}:{[k]:on}); if(open1) lesson(open1)};
 const ACT={
-  done:b=>toggle(b.dataset.id,'done'), hw:b=>toggle(b.dataset.id,'hw'), open:b=>lesson(b.dataset.id), shut,
+  done:b=>toggle(b.dataset.id,'done'), hw:b=>toggle(b.dataset.id,'hw'), open:b=>{$('dlg').classList.remove('wide');lesson(b.dataset.id)}, shut,
   sun:b=>{const id=b.dataset.id,d=nextSun();setPlan({...dates(),[id]:d},null,`${nm(id)} chuyển sang ${wdm(d)}.`)},
   alldone(){const L=late();L.forEach(id=>patch('l-'+id,{done:true,on:dates()[id]},true));render();toast(`Đã đánh dấu ${L.length} video.`,()=>{L.forEach(id=>patch('l-'+id,{done:false,on:null},true));render()})},
-  shift:()=>shiftDlg(), shiftgo(){const f=$('s-from').value, m=relay(isDay(f)&&f>=today()?f:today(),'0000');shut();setPlan(m,null,`Đã dời lịch, học xong ${wdm(lastDay(m))}.`)},
-  reset(){setPlan({...BASE},OFF0,'Đã về lịch gốc.')}, offs:()=>offDlg(),
+  shift:()=>{$('dlg').classList.remove('wide');shiftDlg()}, shiftgo(){const f=$('s-from').value, m=relay(isDay(f)&&f>=today()?f:today(),'0000');shut();setPlan(m,null,`Đã dời lịch, học xong ${wdm(lastDay(m))}.`)},
+  reset(){setPlan({...BASE},OFF0,'Đã về lịch gốc.')}, offs:()=>{$('dlg').classList.remove('wide');offDlg()},
   offadd(){const a=$('o-a').value,b=$('o-b').value||a; if(!isDay(a)||!isDay(b)) return offDlg('Bạn chọn ngày bắt đầu nghỉ nhé.'); if(b<a) return offDlg('Ngày kết thúc đang trước ngày bắt đầu.'); if(gap(a,b)>120) return offDlg('Kỳ nghỉ dài quá 120 ngày, bạn xem lại ngày nhé.'); const o=[...off(),{a,b,t:$('o-t').value.trim().slice(0,60)||'Bận'}].sort((x,y)=>x.a<y.a?-1:1), m=relay(a,a,o); shut(); setPlan(m,o,`Đã thêm ngày nghỉ, học xong ${wdm(lastDay(m))}.`)},
   offdel(b){const x=off()[+b.dataset.i], o=off().filter((_,i)=>i!==+b.dataset.i), f=x.a>today()?x.a:today(), m=relay(f,f,o); shut(); setPlan(m,o,`Đã bỏ ngày nghỉ, học xong ${wdm(lastDay(m))}.`)},
   filt(b){F.c=b.dataset.k;render()},
@@ -427,12 +470,13 @@ const ACT={
   gopen(b){gModal(b.dataset.k)},
   gday(b){const t=today(),g=doc('grammar'),k=b.dataset.k,on=!g['d'+t],m=GM.find(x=>x.k===k); if(on){ const full=gDid(k)+1>=gNeed(m); patch('grammar',{['d'+t]:k,...(full?{[k]:t}:{})}); if(full) toast(`Xong phần ${m.t}.`) } else patch('grammar',{['d'+t]:null,...(g[k]===t?{[k]:null}:{})}) },
   spday(){const t=today(),f='d'+t,o=doc('log')[f]||{},cur=o.sp!==undefined?!!o.sp:(o.talk>=15);patch('log',{[f]:{...o,sp:!cur}})},
+  ivopen(){ivModal()}, ivf(b){IV.f=b.dataset.k;ivModal()}, ivhide(){IV.hide=!IV.hide;ivModal()}, ivrev(b){b.closest('tr')?.classList.toggle('rev')}, ivsay(b){ivSay(b.dataset.say)}, ivstar(b){const k=b.dataset.k,on=!doc('iv')[k];patch('iv',{[k]:on?1:null},true);ivModal()},
   tool:b=>tool(b.dataset.k)};
 addEventListener('click',e=>{ const g=e.target.closest?.('[data-go]'); if(g) return go(g.dataset.go,true); const b=e.target.closest?.('[data-act]'); if(b&&!b.disabled) ACT[b.dataset.act](b) });
 addEventListener('input',e=>{ const x=e.target, d=x.dataset;
   if(d.note) patch('l-'+d.note,{note:x.value.slice(0,20000)},true); else if(d.title) patch('l-'+d.title,{title:x.value.slice(0,200)},true); else if(d.link) patch('l-'+d.link,{link:x.value.trim().slice(0,1000)},true);
   else if(d.gn) patch('grammar',{['n'+d.gn]:x.value.slice(0,20000)},true); else if(d.i==='note'&&x.id==='i-note') patch('ielts',{note:x.value.slice(0,20000)},true);
-  else if(x.id==='find'){F.q=x.value;$('list').innerHTML=listing()} });
+  else if(x.id==='find'){F.q=x.value;$('list').innerHTML=listing()} else if(x.id==='iv-find'){IV.q=x.value;$('iv-body').innerHTML=ivRows()} });
 addEventListener('change',e=>{ const x=e.target;
   if(x.dataset.date&&isDay(x.value)){ const id=x.dataset.date,o=dates()[id]; if(o===x.value) return; const same=SEQ.filter(i=>i!==id&&dates()[i]===x.value); const v=x.value; setPlan({...dates(),[id]:v},null,`${nm(id)} chuyển sang ${wdm(v)}.`); $('d-warn').textContent=same.length?`Ngày này đã có ${same.map(nm).join(', ')}.`:'' }
   else if(x.id==='s-from') shiftDlg(x.value)
