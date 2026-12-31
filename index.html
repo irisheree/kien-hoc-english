@@ -447,9 +447,9 @@ function gModal(k){
   <div class="f row"><a class="btn main" href="${sp[1]}" target="_blank" rel="noopener">Mở ${sp[0]} trên Coursera</a><button class="btn" data-kt="iv">Bảng V1–V3</button></div>`);
 }
 
-/* ========== kiến thức (ngữ pháp [lý thuyết · luyện tập · V1–V3], học số) ========== */
+/* ========== kiến thức (ngữ pháp [lý thuyết · luyện tập], học số) ========== */
 const KT={tab:ls.get('kt','np')==='so'?'so':'np', ivWait:false, npWait:false, npUnit:'pp', npMode:'theory'};
-const NPQ={scope:'all', n:10, items:[], ans:{}, seen:new Set()};
+const NPQ={scope:'all', n:10, started:false, items:[], ans:{}, seen:new Set()};
 const IV={q:'',f:'all',hide:false};
 const ivPat=([a,b,c])=>{ const x=a, y=b.split(/[ (,]/)[0], z=c.split(/[ (,]/)[0]; return x===y&&y===z?'aaa':y===z?'abb':x===z?'aba':'abc' };
 function ivSay(txt){
@@ -466,8 +466,8 @@ function loadIv(){
   if(window.KH_IV||KT.ivWait) return;
   KT.ivWait=true;
   const s=document.createElement('script'); s.src='cong-cu/bat-quy-tac.js';
-  s.onload=()=>{ KT.ivWait=false; if(view==='kien-thuc'&&KT.tab==='np'&&KT.npMode==='theory'&&KT.npUnit==='iv') vKT() };
-  s.onerror=()=>{ KT.ivWait=false; s.remove(); if(view==='kien-thuc'&&KT.tab==='np'&&KT.npMode==='theory'&&KT.npUnit==='iv') put('kt-body',`<div class="band"><div class="w"><p>Chưa tải được bảng động từ. Bạn kiểm tra mạng rồi thử lại nhé.</p><button class="btn" data-act="ivretry">Thử lại</button></div></div>`) };
+  s.onload=()=>{ KT.ivWait=false; if(view==='kien-thuc'&&KT.tab==='np') vKT() };
+  s.onerror=()=>{ KT.ivWait=false; s.remove(); if(view==='kien-thuc'&&KT.tab==='np') put('kt-body',`<div class="band"><div class="w"><p>Chưa tải được bảng động từ. Bạn kiểm tra mạng rồi thử lại nhé.</p><button class="btn" data-act="ivretry">Thử lại</button></div></div>`) };
   document.head.append(s);
 }
 function loadNp(){
@@ -486,10 +486,34 @@ function npNorm(s){
     .replace(/\s+/g,' ').trim();
 }
 function shuf(a){ const r=[...a]; for(let i=r.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [r[i],r[j]]=[r[j],r[i]] } return r }
+let ivCache=null;
+function ivExercises(){
+  if(ivCache) return ivCache;
+  const list=window.KH_IV||[]; if(!list.length) return [];
+  const reg=v=>v.endsWith('e')?v+'d':/[^aeiou]y$/.test(v)?v.slice(0,-1)+'ied':v+'ed';
+  const vars=s=>[s,...s.replace(/[()]/g,'/').split('/').map(x=>x.trim()).filter(Boolean)];
+  const allV2=list.map(r=>r[1]), allV3=list.map(r=>r[2]);
+  const mkOpts=(ans,cands,pool)=>{
+    const s=[ans], seen=new Set([ans.toLowerCase()]);
+    for(const c of [...cands,...pool]){ const t=String(c||'').trim(); if(!t||seen.has(t.toLowerCase())) continue; seen.add(t.toLowerCase()); s.push(t); if(s.length===4) break }
+    return s;
+  };
+  const out=[];
+  list.forEach(([v1,v2,v3,vi],i)=>{
+    const exp=`${v1} – ${v2} – ${v3} (${vi})`;
+    const fb=[allV3[(i+7)%list.length],allV2[(i+13)%list.length],allV3[(i+23)%list.length]];
+    out.push({id:'iv_m3_'+i,type:'mc',q:`Quá khứ phân từ (V3) của "${v1}" (${vi}) là gì?`,opts:mkOpts(v3,[v2,v1,reg(v1)],fb),ans:0,exp});
+    if(i<54) out.push({id:'iv_m2_'+i,type:'mc',q:`Quá khứ đơn (V2) của "${v1}" (${vi}) là gì?`,opts:mkOpts(v2,[v3,v1,reg(v1)],fb),ans:0,exp});
+    if(i<60) out.push({id:'iv_f3_'+i,type:'fill',q:`Gõ V3 của "${v1}" (${vi}): ___`,hint:`V1: ${v1} · V2: ${v2}`,ans:vars(v3),exp});
+  });
+  return ivCache=out;
+}
 function npPool(scope){
-  const list=window.KH_NP||[];
+  const list=window.KH_NP||[], ivEx=ivExercises();
+  if(scope==='iv') return ivEx;
   const units=scope==='all'?list:list.filter(u=>u.id===scope);
-  return units.flatMap(u=>(u.exercises||[]).map(e=>({...e,uTitle:u.title})));
+  const base=units.flatMap(u=>(u.exercises||[]));
+  return scope==='all'?[...base,...ivEx]:base;
 }
 function npBuildQuiz(){
   const pool=npPool(NPQ.scope); if(!pool.length){ NPQ.items=[]; NPQ.ans={}; return }
@@ -502,11 +526,11 @@ function npBuildQuiz(){
     const order=shuf(e.opts.map((t,i)=>({t,ok:i===e.ans})));
     return {...e, opts:order.map(x=>x.t), ans:order.findIndex(x=>x.ok)};
   });
-  NPQ.ans={};
+  NPQ.ans={}; NPQ.started=true;
 }
 function npUnit(){ const list=window.KH_NP||[]; return list.find(u=>u.id===KT.npUnit)||list[0] }
 function npRender(){
-  const units=window.KH_NP||[], totBank=npPool('all').length;
+  const units=window.KH_NP||[], ivEx=ivExercises(), totBank=npPool('all').length;
   const modeBar=`<div class="np-modes" style="margin-bottom:10px"><button class="btn" data-act="npmode" data-k="theory" aria-pressed="${KT.npMode==='theory'}">📖 Lý thuyết</button><button class="btn" data-act="npmode" data-k="ex" aria-pressed="${KT.npMode==='ex'}">🔥 Luyện tập (${totBank} câu)</button></div>`;
   if(KT.npMode==='theory'){
     const selOpts=units.map((x,i)=>`<option value="${esc(x.id)}" ${KT.npUnit===x.id?'selected':''}>Bài ${i+1}: ${esc(x.title)}</option>`).join('')
@@ -522,12 +546,26 @@ function npRender(){
     const u=npUnit(); if(!u) return '';
     return `<div class="band" style="padding-top:14px"><div class="w">${modeBar}${selBar}
     ${u.lessons.map((l,i)=>`<details class="np-sec"${i===0?' open':''}><summary><span>${esc(l.t)}</span><span class="chip">${esc(l.tag)}</span></summary><div>${l.html}</div></details>`).join('')}
-    <div class="row" style="margin-top:14px"><button class="btn main" data-act="npmode" data-k="ex">🔥 Vào luyện tập (${totBank} câu) →</button></div></div></div>`;
+    <div class="row" style="margin-top:14px"><button class="btn main" data-act="npmode" data-k="ex">🔥 Vào luyện tập →</button></div></div></div>`;
   }
-  if(!NPQ.items.length) npBuildQuiz();
-  const items=NPQ.items, doneCnt=Object.keys(NPQ.ans).length, okCnt=Object.values(NPQ.ans).filter(x=>x.ok).length;
   const totalSaved=doc('np').ok||0;
-  const scopeOpts=`<option value="all" ${NPQ.scope==='all'?'selected':''}>🎲 Tất cả ngữ pháp (Random · ${totBank} câu)</option>`+units.map((x,i)=>`<option value="${esc(x.id)}" ${NPQ.scope===x.id?'selected':''}>Bài ${i+1}: ${esc(x.title)} (${(x.exercises||[]).length} câu)</option>`).join('');
+  const scopeOpts=`<option value="all" ${NPQ.scope==='all'?'selected':''}>🎲 Tất cả ngữ pháp (Random · ${totBank} câu)</option>`
+    +units.map((x,i)=>`<option value="${esc(x.id)}" ${NPQ.scope===x.id?'selected':''}>Bài ${i+1}: ${esc(x.title)} (${(x.exercises||[]).length} câu)</option>`).join('')
+    +`<option value="iv" ${NPQ.scope==='iv'?'selected':''}>Bài ${units.length+1}: 86 Động từ bất quy tắc V1–V3 (${ivEx.length} câu)</option>`;
+  if(!NPQ.started){
+    const avail=npPool(NPQ.scope).length;
+    return `<div class="band" style="padding-top:14px"><div class="w">${modeBar}
+    <div class="box" style="padding:16px">
+      <label for="np-scope">1. Chọn bài ngữ pháp muốn luyện</label>
+      <select id="np-scope" style="min-height:44px;padding:6px 12px;font-weight:600">${scopeOpts}</select>
+      <label style="margin-top:14px">2. Chọn số lượng câu (mỗi lần bốc ngẫu nhiên)</label>
+      <div class="row" style="gap:6px">${[5,10,15,20,30].map(n=>`<button class="btn" style="flex:1 1 60px;min-height:40px;padding:6px 4px;font-size:14px" data-act="npcnt" data-k="${n}" aria-pressed="${NPQ.n===n}">${n} câu</button>`).join('')}</div>
+      <div class="row" style="justify-content:space-between;margin-top:14px"><span class="soft sm">Ngân hàng đang chọn: <b>${avail} câu</b> · Đã đúng: <b>${totalSaved}</b></span></div>
+      <button class="btn main" style="width:100%;margin-top:12px;min-height:46px;font-size:16px" data-act="npstart">🚀 Bắt đầu làm ${Math.min(NPQ.n,avail)} câu</button>
+    </div></div></div>`;
+  }
+  const items=NPQ.items, doneCnt=Object.keys(NPQ.ans).length, okCnt=Object.values(NPQ.ans).filter(x=>x.ok).length;
+  const scopeName=NPQ.scope==='all'?'Tất cả ngữ pháp':NPQ.scope==='iv'?'86 Động từ V1–V3':(units.find(x=>x.id===NPQ.scope)?.title||'Ngữ pháp');
   const cards=items.map((e,idx)=>{
     const rec=NPQ.ans[idx];
     if(e.type==='mc'){
@@ -542,15 +580,10 @@ function npRender(){
     <div class="np-inp"><input id="npi-${idx}" data-npi="${idx}" value="${esc(val)}" placeholder="Gõ 1–3 từ…" autocomplete="off"><button class="btn main" data-act="npchk" data-i="${idx}">✓</button></div>
     ${done?`<div class="np-fb ${rec.ok?'ok':'no'}"><b>${rec.ok?'✅ Đúng!':'❌ Đáp án: '+esc(e.ans[0])}</b> · ${esc(e.exp)}</div>`:''}</article>`;
   }).join('');
-  const endBox=doneCnt===items.length&&items.length?`<div class="box" style="margin-top:14px;text-align:center;background:var(--gpale);border-color:var(--gold)"><b>Hoàn thành: ${okCnt}/${items.length} câu đúng!</b><div class="row" style="justify-content:center;margin-top:10px"><button class="btn main" data-act="npnew">🎲 Làm đề mới khác</button></div></div>`:'';
+  const endBox=doneCnt===items.length&&items.length?`<div class="box" style="margin-top:14px;text-align:center;background:var(--gpale);border-color:var(--gold)"><b>Hoàn thành: ${okCnt}/${items.length} câu đúng!</b><div class="row" style="justify-content:center;margin-top:10px"><button class="btn main" data-act="npnew">🎲 Làm đề mới</button><button class="btn" data-act="npsetup">⚙ Đổi bài / số câu</button></div></div>`:'';
   return `<div class="band" style="padding-top:14px"><div class="w">${modeBar}
   <div class="box" style="padding:10px 12px;margin-bottom:10px">
-    <select id="np-scope" aria-label="Chọn chuyên đề luyện tập" style="min-height:40px;padding:6px 10px;font-size:14.5px;font-weight:600">${scopeOpts}</select>
-    <div class="row" style="margin-top:8px;justify-content:space-between">
-      <div class="row" style="gap:5px">${[5,10,15,20].map(n=>`<button class="btn" style="min-height:36px;padding:4px 10px;font-size:13.5px" data-act="npcnt" data-k="${n}" aria-pressed="${NPQ.n===n}">${n} câu</button>`).join('')}</div>
-      <button class="btn main" style="min-height:36px;padding:4px 12px;font-size:13.5px" data-act="npnew">🎲 Đề mới</button>
-    </div>
-    <div class="row" style="justify-content:space-between;margin-top:8px"><span class="sm">Đề này: <b>${okCnt}/${doneCnt}</b> đúng (còn ${items.length-doneCnt})</span><span class="soft sm">Tổng đã đúng: <b>${totalSaved}</b></span></div>
+    <div class="row" style="justify-content:space-between"><span class="sm"><b>${esc(scopeName)}</b> · Đúng <b>${okCnt}/${doneCnt}</b> (tổng ${items.length})</span><div class="row" style="gap:6px"><button class="btn" style="min-height:34px;padding:4px 10px;font-size:13px" data-act="npsetup">⚙ Đổi đề</button><button class="btn main" style="min-height:34px;padding:4px 10px;font-size:13px" data-act="npnew">🎲 Đề khác</button></div></div>
     <div class="bar"><i style="width:${items.length?doneCnt/items.length*100:0}%"></i></div>
   </div>
   ${cards}${endBox}</div></div>`;
@@ -562,7 +595,8 @@ function vKT(){
   $('tool-so').hidden=!showSo; $('kt-body').hidden=showSo;
   if(showSo){ tool('so'); return }
   TOOL.so.on?.leave();
-  if(!window.KH_NP){ put('kt-body','<div class="band"><div class="w"><p class="soft">Đang tải kho ngữ pháp &amp; bài tập…</p></div></div>'); loadNp(); return }
+  if(!window.KH_NP){ put('kt-body','<div class="band"><div class="w"><p class="soft">Đang tải kho ngữ pháp &amp; bài tập…</p></div></div>'); loadNp(); loadIv(); return }
+  if(!window.KH_IV) loadIv();
   put('kt-body',npRender());
 }
 
@@ -593,8 +627,10 @@ const ACT={
   gday(b){const t=today(),g=doc('grammar'),k=b.dataset.k,on=!g['d'+t],m=GM.find(x=>x.k===k); if(on){ const full=gDid(k)+1>=gNeed(m); patch('grammar',{['d'+t]:k,...(full?{[k]:t}:{})}); if(full) toast(`Xong phần ${m.t}.`) } else patch('grammar',{['d'+t]:null,...(g[k]===t?{[k]:null}:{})}) },
   spday(){const t=today(),f='d'+t,o=doc('log')[f]||{},cur=o.sp!==undefined?!!o.sp:(o.talk>=15);patch('log',{[f]:{...o,sp:!cur}})},
   kttab(b){KT.tab=b.dataset.k;ls.set('kt',KT.tab);vKT()}, ivretry(){loadIv()}, npretry(){loadNp()},
-  npmode(b){KT.npMode=b.dataset.k;if(KT.npMode==='ex'&&!NPQ.items.length)npBuildQuiz();vKT()},
-  npcnt(b){NPQ.n=+b.dataset.k||10;npBuildQuiz();vKT()},
+  npmode(b){KT.npMode=b.dataset.k;vKT()},
+  npcnt(b){NPQ.n=+b.dataset.k||10;vKT()},
+  npstart(){npBuildQuiz();vKT();scrollTo(0,0)},
+  npsetup(){NPQ.started=false;vKT();scrollTo(0,0)},
   npnew(){npBuildQuiz();vKT();scrollTo(0,0)},
   npmc(b){const idx=+b.dataset.i, k=+b.dataset.k, e=NPQ.items[idx]; if(!e||NPQ.ans[idx]) return; const ok=k===e.ans; NPQ.ans[idx]={v:k,ok}; if(ok) patch('np',{ok:(doc('np').ok||0)+1},true); vKT()},
   npchk(b){const idx=+b.dataset.i, e=NPQ.items[idx], inp=$('npi-'+idx); if(!e||!inp) return; const v=inp.value.trim(), ok=!!npNorm(v)&&e.ans.some(a=>npNorm(a)===npNorm(v)); const first=!NPQ.ans[idx]; NPQ.ans[idx]={v,ok}; inp.blur(); if(ok&&first) patch('np',{ok:(doc('np').ok||0)+1},true); vKT()},
@@ -608,7 +644,7 @@ addEventListener('input',e=>{ const x=e.target, d=x.dataset;
   else if(x.id==='find'){F.q=x.value;$('list').innerHTML=listing()} else if(x.id==='iv-find'){IV.q=x.value;$('iv-body').innerHTML=ivRows()} });
 addEventListener('change',e=>{ const x=e.target;
   if(x.id==='np-sel'){ KT.npUnit=x.value; vKT() }
-  else if(x.id==='np-scope'){ NPQ.scope=x.value; npBuildQuiz(); vKT() }
+  else if(x.id==='np-scope'){ NPQ.scope=x.value; vKT() }
   else if(x.dataset.date&&isDay(x.value)){ const id=x.dataset.date,o=dates()[id]; if(o===x.value) return; const same=SEQ.filter(i=>i!==id&&dates()[i]===x.value); const v=x.value; setPlan({...dates(),[id]:v},null,`${nm(id)} chuyển sang ${wdm(v)}.`); $('d-warn').textContent=same.length?`Ngày này đã có ${same.map(nm).join(', ')}.`:'' }
   else if(x.id==='s-from') shiftDlg(x.value)
   else if(x.dataset.g){ const v=x.value, k=x.dataset.g; x.blur(); patch('grammar',{[k]:k==='dpm'?+v||2:k==='proj'?v==='1':(isDay(v)?v:null)}) }
