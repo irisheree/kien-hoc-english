@@ -513,7 +513,7 @@ function loadIv(){
 function loadNp(){
   if(window.KH_NP||KT.npWait) return;
   KT.npWait=true;
-  const s=document.createElement('script'); s.src='cong-cu/ngu-phap.js?v=3';
+  const s=document.createElement('script'); s.src='cong-cu/ngu-phap.js?v=4';
   s.onload=()=>{ KT.npWait=false; if(view==='kien-thuc'&&KT.tab==='np') vKT() };
   s.onerror=()=>{ KT.npWait=false; s.remove(); if(view==='kien-thuc'&&KT.tab==='np') put('kt-body',`<div class="band"><div class="w"><p>Chưa tải được bài ngữ pháp. Bạn kiểm tra mạng rồi thử lại nhé.</p><button class="btn" data-act="npretry">Thử lại</button></div></div>`) };
   document.head.append(s);
@@ -522,7 +522,11 @@ function npNorm(s){
   return String(s||'').toLowerCase().replace(/[’‘`]/g,"'").replace(/[.,!?;:"“”()]/g,' ')
     .replace(/\bi've\b/g,'i have').replace(/\byou've\b/g,'you have').replace(/\bwe've\b/g,'we have').replace(/\bthey've\b/g,'they have')
     .replace(/\bhe's\b/g,'he has').replace(/\bshe's\b/g,'she has').replace(/\bit's\b/g,'it is').replace(/\bthat's\b/g,'that is')
-    .replace(/\bhaven't\b/g,'have not').replace(/\bhasn't\b/g,'has not').replace(/\bdidn't\b/g,'did not')
+    .replace(/\bhaven't\b/g,'have not').replace(/\bhasn't\b/g,'has not').replace(/\bhadn't\b/g,'had not')
+    .replace(/\bdidn't\b/g,'did not').replace(/\bdon't\b/g,'do not').replace(/\bdoesn't\b/g,'does not')
+    .replace(/\bisn't\b/g,'is not').replace(/\baren't\b/g,'are not').replace(/\bwasn't\b/g,'was not').replace(/\bweren't\b/g,'were not')
+    .replace(/\bwon't\b/g,'will not').replace(/\bwouldn't\b/g,'would not').replace(/\bcan't\b/g,'cannot').replace(/\bcannot\b/g,'can not')
+    .replace(/\bcouldn't\b/g,'could not').replace(/\bshouldn't\b/g,'should not').replace(/\bneedn't\b/g,'need not')
     .replace(/\s+/g,' ').trim();
 }
 function shuf(a){ const r=[...a]; for(let i=r.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [r[i],r[j]]=[r[j],r[i]] } return r }
@@ -598,8 +602,8 @@ function npRender(){
   /* 1. Mục lục phẳng: chạm tên bài để Học, 1 nút Luyện bên phải */
   if(KT.npView==='list'){
     const allRows=[
-      ...units.map((x,i)=>({id:x.id, num:i+1, t:x.title, s:`${x.lessons.length} mục lý thuyết`})),
-      {id:'iv', num:units.length+1, t:'86 Động từ bất quy tắc (V1–V3)', s:'Tra cứu · Nghe đọc · Tự kiểm tra'}
+      ...units.map((x,i)=>({id:x.id, num:i+1, t:x.title, s:`${x.lessons.length} mục · ${x.exercises.length} câu`})),
+      {id:'iv', num:units.length+1, t:'86 Động từ bất quy tắc (V1–V3)', s:'Tra cứu · Nghe đọc · 200 câu'}
     ];
     const q=KT.npQ.trim().toLowerCase(), rows=q?allRows.filter(r=>(r.t+' '+r.s).toLowerCase().includes(q)):allRows;
     const lastAll=lastMap.all?` · Gần nhất ${lastMap.all}`:'';
