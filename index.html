@@ -148,8 +148,8 @@ dialog .tick[aria-pressed=true]{background:var(--gpale);color:var(--ink);border-
 .kt-bar{background:var(--panel);border-bottom:2px solid var(--rule);padding:10px 0}
 .kt-tabs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .kt-tabs .btn{min-height:40px;padding:6px 8px;font-size:14.5px;white-space:nowrap}
-.np-modes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
-.np-modes .btn{min-height:40px;padding:6px 4px;font-size:13.5px;white-space:nowrap}
+.np-modes{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.np-modes .btn{min-height:40px;padding:6px 8px;font-size:14px;white-space:nowrap}
 .np-sec{background:var(--card);border:2px solid var(--rule);border-radius:16px;padding:0 14px;margin-top:10px}
 .np-sec>summary{min-height:48px;font-size:15.5px;gap:8px}
 .np-sec>div{padding:4px 0 14px;font-size:15px;line-height:1.55}
@@ -466,8 +466,8 @@ function loadIv(){
   if(window.KH_IV||KT.ivWait) return;
   KT.ivWait=true;
   const s=document.createElement('script'); s.src='cong-cu/bat-quy-tac.js';
-  s.onload=()=>{ KT.ivWait=false; if(view==='kien-thuc'&&KT.tab==='np'&&KT.npMode==='iv') vKT() };
-  s.onerror=()=>{ KT.ivWait=false; s.remove(); if(view==='kien-thuc'&&KT.tab==='np'&&KT.npMode==='iv') put('kt-body',`<div class="band"><div class="w"><p>Chưa tải được bảng động từ. Bạn kiểm tra mạng rồi thử lại nhé.</p><button class="btn" data-act="ivretry">Thử lại</button></div></div>`) };
+  s.onload=()=>{ KT.ivWait=false; if(view==='kien-thuc'&&KT.tab==='np'&&KT.npMode==='theory'&&KT.npUnit==='iv') vKT() };
+  s.onerror=()=>{ KT.ivWait=false; s.remove(); if(view==='kien-thuc'&&KT.tab==='np'&&KT.npMode==='theory'&&KT.npUnit==='iv') put('kt-body',`<div class="band"><div class="w"><p>Chưa tải được bảng động từ. Bạn kiểm tra mạng rồi thử lại nhé.</p><button class="btn" data-act="ivretry">Thử lại</button></div></div>`) };
   document.head.append(s);
 }
 function loadNp(){
@@ -507,18 +507,20 @@ function npBuildQuiz(){
 function npUnit(){ const list=window.KH_NP||[]; return list.find(u=>u.id===KT.npUnit)||list[0] }
 function npRender(){
   const units=window.KH_NP||[], totBank=npPool('all').length;
-  const modeBar=`<div class="np-modes" style="margin-bottom:10px"><button class="btn" data-act="npmode" data-k="theory" aria-pressed="${KT.npMode==='theory'}">📖 Lý thuyết</button><button class="btn" data-act="npmode" data-k="ex" aria-pressed="${KT.npMode==='ex'}">🔥 Luyện tập</button><button class="btn" data-act="npmode" data-k="iv" aria-pressed="${KT.npMode==='iv'}">📋 V1–V3</button></div>`;
-  if(KT.npMode==='iv'){
-    if(!window.KH_IV){ loadIv(); return `<div class="band" style="padding-top:14px"><div class="w">${modeBar}<p class="soft">Đang tải bảng 86 động từ bất quy tắc…</p></div></div>` }
-    const list=window.KH_IV, sc=Object.values(doc('iv')).filter(Boolean).length;
-    return `<div class="band" style="padding-top:14px"><div class="w">${modeBar}<input id="iv-find" type="search" placeholder="Tìm trong ${list.length} động từ V1–V3 hoặc nghĩa tiếng Việt…" value="${esc(IV.q)}" autocomplete="off">
-    <div class="iv-bar">${[['all','Tất cả ('+list.length+')'],['aaa','A-A-A'],['abb','A-B-B'],['abc','A-B-C'],['aba','A-B-A'],['star','⭐ Hay quên ('+sc+')']].map(([k,v])=>`<button class="btn" data-act="ivf" data-k="${k}" aria-pressed="${IV.f===k}">${v}</button>`).join('')}<button class="btn" data-act="ivhide" aria-pressed="${IV.hide}">${IV.hide?'👁️ Hiện V2–V3':'🙈 Che V2–V3'}</button></div>
-    <table class="iv-tbl${IV.hide?' iv-hide':''}"><thead><tr><th>V1</th><th>V2</th><th>V3</th><th>Nghĩa</th><th></th></tr></thead><tbody id="iv-body">${ivRows()}</tbody></table></div></div>`;
-  }
-  const u=npUnit(); if(!u) return '';
+  const modeBar=`<div class="np-modes" style="margin-bottom:10px"><button class="btn" data-act="npmode" data-k="theory" aria-pressed="${KT.npMode==='theory'}">📖 Lý thuyết</button><button class="btn" data-act="npmode" data-k="ex" aria-pressed="${KT.npMode==='ex'}">🔥 Luyện tập (${totBank} câu)</button></div>`;
   if(KT.npMode==='theory'){
-    return `<div class="band" style="padding-top:14px"><div class="w">${modeBar}
-    <select id="np-sel" aria-label="Chọn bài ngữ pháp" style="margin-bottom:10px;min-height:42px;padding:6px 12px;font-weight:700">${units.map((x,i)=>`<option value="${esc(x.id)}" ${x.id===u.id?'selected':''}>Bài ${i+1}: ${esc(x.title)}</option>`).join('')}</select>
+    const selOpts=units.map((x,i)=>`<option value="${esc(x.id)}" ${KT.npUnit===x.id?'selected':''}>Bài ${i+1}: ${esc(x.title)}</option>`).join('')
+      +`<option value="iv" ${KT.npUnit==='iv'?'selected':''}>Bài ${units.length+1}: 86 Động từ bất quy tắc (V1–V3)</option>`;
+    const selBar=`<select id="np-sel" aria-label="Chọn bài ngữ pháp" style="margin-bottom:10px;min-height:42px;padding:6px 12px;font-weight:700">${selOpts}</select>`;
+    if(KT.npUnit==='iv'){
+      if(!window.KH_IV){ loadIv(); return `<div class="band" style="padding-top:14px"><div class="w">${modeBar}${selBar}<p class="soft">Đang tải bảng 86 động từ bất quy tắc…</p></div></div>` }
+      const list=window.KH_IV, sc=Object.values(doc('iv')).filter(Boolean).length;
+      return `<div class="band" style="padding-top:14px"><div class="w">${modeBar}${selBar}<input id="iv-find" type="search" placeholder="Tìm trong ${list.length} động từ V1–V3 hoặc nghĩa tiếng Việt…" value="${esc(IV.q)}" autocomplete="off">
+      <div class="iv-bar">${[['all','Tất cả ('+list.length+')'],['aaa','A-A-A'],['abb','A-B-B'],['abc','A-B-C'],['aba','A-B-A'],['star','⭐ Hay quên ('+sc+')']].map(([k,v])=>`<button class="btn" data-act="ivf" data-k="${k}" aria-pressed="${IV.f===k}">${v}</button>`).join('')}<button class="btn" data-act="ivhide" aria-pressed="${IV.hide}">${IV.hide?'👁️ Hiện V2–V3':'🙈 Che V2–V3'}</button></div>
+      <table class="iv-tbl${IV.hide?' iv-hide':''}"><thead><tr><th>V1</th><th>V2</th><th>V3</th><th>Nghĩa</th><th></th></tr></thead><tbody id="iv-body">${ivRows()}</tbody></table></div></div>`;
+    }
+    const u=npUnit(); if(!u) return '';
+    return `<div class="band" style="padding-top:14px"><div class="w">${modeBar}${selBar}
     ${u.lessons.map((l,i)=>`<details class="np-sec"${i===0?' open':''}><summary><span>${esc(l.t)}</span><span class="chip">${esc(l.tag)}</span></summary><div>${l.html}</div></details>`).join('')}
     <div class="row" style="margin-top:14px"><button class="btn main" data-act="npmode" data-k="ex">🔥 Vào luyện tập (${totBank} câu) →</button></div></div></div>`;
   }
@@ -560,7 +562,7 @@ function vKT(){
   $('tool-so').hidden=!showSo; $('kt-body').hidden=showSo;
   if(showSo){ tool('so'); return }
   TOOL.so.on?.leave();
-  if(KT.npMode!=='iv'&&!window.KH_NP){ put('kt-body','<div class="band"><div class="w"><p class="soft">Đang tải kho ngữ pháp &amp; bài tập…</p></div></div>'); loadNp(); return }
+  if(!window.KH_NP){ put('kt-body','<div class="band"><div class="w"><p class="soft">Đang tải kho ngữ pháp &amp; bài tập…</p></div></div>'); loadNp(); return }
   put('kt-body',npRender());
 }
 
@@ -571,7 +573,7 @@ function put(id,h){ const e=$(id), a=document.activeElement; if(e.contains(a)&&/
 function syncHub(){ const S5=stages(), tot=S5.reduce((a,s)=>a+(s.ielts?0:s.n),0), dn=S5.reduce((a,s)=>a+(s.ielts?0:s.done),0), m=dates(), t=today(), all=ordered(m), ids=all.filter(id=>m[id]===t), o=offOn(t), log=doc('log')['d'+t]||{}, gt=gToday(), v=[]; if(ids.length) for(const id of ids){ const x=doc('l-'+id); v.push(!!x.done,!!x.hw) } else if(!o&&sunday(t)){ const wk=all.filter(id=>m[id]>=add(t,-6)&&m[id]<t); wk.forEach(id=>v.push(!!doc('l-'+id).rv)) } if(gt) v.push(!!gt.on); if(!o) v.push(log.sp!==undefined?!!log.sp:(log.talk>=15)); ls.set('hub',{doneSteps:dn,totalSteps:tot,doneVideos:S5[0].done+S5[1].done,totalVideos:S5[0].n+S5[1].n,doneGrammar:S5[2].done+S5[3].done,totalGrammar:S5[2].n+S5[3].n,pct:tot?Math.round(dn/tot*100):0,todayDate:t,todayDone:v.filter(Boolean).length,todayTotal:v.length,ts:Date.now()}); }
 function render(){ dirty=false; ({'hom-nay':vToday,'lo-trinh':vRoute,'kien-thuc':vKT,'luyen-noi':vNoi})[view](); syncHub() }
 function go(v,push){ if(v==='dem-so'){KT.tab='so';ls.set('kt','so');v='kien-thuc'} view=VIEW.includes(v)?v:'hom-nay'; if(view!=='luyen-noi') TOOL.noi.on?.leave(); if(view!=='kien-thuc'||KT.tab!=='so') TOOL.so.on?.leave(); VIEW.forEach(x=>{$('v-'+x).hidden=x!==view}); document.querySelectorAll('nav [data-go]').forEach(b=>b.dataset.go===view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')); if(push){ if(location.hash!=='#'+view) location.hash=view; scrollTo(0,0) } render() }
-function goKT(tab){ shut(); if(tab==='iv'){KT.tab='np';KT.npMode='iv'} else {KT.tab=tab==='so'?'so':'np';if(tab==='np')KT.npMode='theory'} ls.set('kt',KT.tab); go('kien-thuc',true) }
+function goKT(tab){ shut(); if(tab==='iv'){KT.tab='np';KT.npMode='theory';KT.npUnit='iv'} else {KT.tab=tab==='so'?'so':'np';if(tab==='np'){KT.npMode='theory';if(KT.npUnit==='iv')KT.npUnit='pp'}} ls.set('kt',KT.tab); go('kien-thuc',true) }
 let wW=W(); addEventListener('resize',()=>{if(W()!==wW){wW=W();if(view==='lo-trinh')render()}});
 const toggle=(id,k)=>{const x=doc('l-'+id), on=!x[k]; patch('l-'+id,k==='done'?{done:on,on:on?today():null}:{[k]:on}); if(open1) lesson(open1)};
 const ACT={
