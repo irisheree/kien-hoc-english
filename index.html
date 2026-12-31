@@ -145,14 +145,14 @@ dialog .tick[aria-pressed=true]{background:var(--gpale);color:var(--ink);border-
 .iv-hide tr:not(.rev) td.iv-q span{background:var(--panel);color:transparent;border-radius:6px;padding:2px 6px;user-select:none}
 .iv-ic{width:34px;height:34px;border:0;border-radius:10px;background:none;font-size:16px;padding:0;display:inline-grid;place-items:center}
 .iv-ic:hover{background:var(--npale)}
-.kb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:14px;margin-top:14px}
-.kb-card{background:var(--card);border:2px solid var(--rule);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
-.kb-card.pin{border-color:var(--gold);background:var(--gpale)}
-.kb-top{display:flex;align-items:start;justify-content:space-between;gap:8px}
-.kb-top h3{font-size:18px;line-height:1.25}
-.kb-body{white-space:pre-wrap;font-size:15px;line-height:1.55;word-break:break-word}
-.kb-ft{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:auto;padding-top:6px;border-top:1px solid var(--rule);font-size:13px;color:var(--soft)}
-.kb-ft .btn{min-height:34px;padding:4px 10px;font-size:13px}
+.kt-bar{background:var(--panel);border-bottom:2px solid var(--rule);padding:10px 0}
+.kt-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.kt-tabs .btn{min-height:40px;padding:6px 4px;font-size:14px;white-space:nowrap}
+.np-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 10px;align-items:center;margin-bottom:12px}
+.np-top select{min-height:42px;padding:6px 12px;font-size:15px;font-weight:700}
+.np-modes{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.np-modes .btn{min-height:42px;padding:6px 10px;font-size:14px;white-space:nowrap}
+@media(max-width:680px){.np-top{grid-template-columns:1fr}}
 .np-sec{background:var(--card);border:2px solid var(--rule);border-radius:16px;padding:0 14px;margin-top:10px}
 .np-sec>summary{min-height:48px;font-size:15.5px;gap:8px}
 .np-sec>div{padding:4px 0 14px;font-size:15px;line-height:1.55}
@@ -296,7 +296,7 @@ function vToday(){
   const spOn=log.sp!==undefined?!!log.sp:(log.talk>=15);
   if(!o) v.push({act:'spday',on:spOn,t:'Luyện nói một đề',s:log.talk?`Hôm nay đã nói ${mmss(log.talk)}`:'Bắt buộc · Quay một đề và nói khoảng 1 phút',go:'<button class="btn" data-go="luyen-noi">Luyện nói</button>'});
   const cur=v.findIndex(x=>!x.on), done=v.filter(x=>x.on).length;
-  const ex=[{t:'Học số',on:log.num,s:log.num?`Hôm nay đã luyện ${log.num} lượt`:'Học số đếm tiếng Anh & chơi game phản xạ',go:'<button class="btn" data-kt="so">Học số</button>'},{t:'Kiến thức cần nhớ',on:false,s:'86 động từ bất quy tắc (V1–V3) & ghi chú cá nhân của bạn',go:'<button class="btn" data-kt="iv">Bảng V1–V3</button><button class="btn" data-kt="note">Ghi chú</button>'}];
+  const ex=[{t:'Học số',on:log.num,s:log.num?`Hôm nay đã luyện ${log.num} lượt`:'Học số đếm tiếng Anh & chơi game phản xạ',go:'<button class="btn" data-kt="so">Học số</button>'},{t:'Kiến thức cần nhớ',on:false,s:'Ngữ pháp + bài tập nâng cao & 86 động từ V1–V3',go:'<button class="btn" data-kt="np">Ngữ pháp</button><button class="btn" data-kt="iv">V1–V3</button>'}];
   const tot=S5.reduce((a,s)=>a+(s.ielts?0:s.n),0), dn=S5.reduce((a,s)=>a+(s.ielts?0:s.done),0), b=gEnd(8,gp);
   let h=`<div class="band"><div class="w lt"><div><section class="man"><div class="mh ${cls}"><div class="mr"><div class="so">${so}</div><div><p class="sm">${wdm(t)}. ${nhan}</p><h2 class="big">${big}</h2></div>${v.length?`<div class="vong ${done===v.length?'full':''}"><b>${done}/${v.length}</b>trạm</div>`:'<span></span>'}</div><p class="what">${what}</p></div>
   <ol class="trams">${v.map((x,i)=>tram(x,i,cur)).join('')}${v.length?`<li class="tram dich"><span class="moc">${FLAG}</span><div class="the"><div><b>${cur<0?'Xong hôm nay rồi':'Về đích'}</b><small>${cur<0?'Nghỉ ngơi nhé, mai mình học tiếp.':`Còn ${v.length-done} trạm nữa.`}</small></div></div></li>`:''}<li class="sep">Thêm nếu còn sức</li>${ex.map((x,i)=>tram(x,i,-1)).join('')}</ol></section></div>
@@ -450,9 +450,8 @@ function gModal(k){
   <div class="f row"><a class="btn main" href="${sp[1]}" target="_blank" rel="noopener">Mở ${sp[0]} trên Coursera</a><button class="btn" data-kt="iv">Bảng V1–V3</button></div>`);
 }
 
-/* ========== kiến thức (ngữ pháp, bảng V1–V3, học số, ghi chú cá nhân) ========== */
-const KT={tab:ls.get('kt','np'), q:'', cat:'all', ivWait:false, npWait:false, npUnit:'pp', npMode:'theory', npType:'mc'};
-const KB_CATS=['Ngữ pháp','Từ vựng','Phát âm','Mẹo hay','Khác'];
+/* ========== kiến thức (ngữ pháp, bảng V1–V3, học số) ========== */
+const KT={tab:['np','iv','so'].includes(ls.get('kt','np'))?ls.get('kt','np'):'np', ivWait:false, npWait:false, npUnit:'pp', npMode:'theory', npType:'mc'};
 const IV={q:'',f:'all',hide:false};
 const ivPat=([a,b,c])=>{ const x=a, y=b.split(/[ (,]/)[0], z=c.split(/[ (,]/)[0]; return x===y&&y===z?'aaa':y===z?'abb':x===z?'aba':'abc' };
 function ivSay(txt){
@@ -503,12 +502,11 @@ function npRender(){
   const stNp=doc('np'), exs=u.exercises||[], graded=exs.filter(e=>e.type!=='write');
   const okCnt=graded.filter(e=>stNp[e.id]?.ok).length, wrCnt=exs.filter(e=>e.type==='write'&&(stNp[e.id]?.v||'').trim().length>=20).length;
   const units=window.KH_NP||[];
-  const unitBar=units.length>1?`<div class="iv-bar" style="margin:0 0 10px">${units.map(x=>`<button class="btn" data-act="npunit" data-k="${esc(x.id)}" aria-pressed="${x.id===u.id}">${esc(x.title)}</button>`).join('')}</div>`:'';
-  const modeBar=`<div class="head" style="margin-bottom:10px"><div><h3>${esc(u.title)}</h3><p class="soft sm">${esc(u.sub)}</p></div><div class="row"><button class="btn" data-act="npmode" data-k="theory" aria-pressed="${KT.npMode==='theory'}">📖 Lý thuyết (${u.lessons.length})</button><button class="btn" data-act="npmode" data-k="ex" aria-pressed="${KT.npMode==='ex'}">🔥 Luyện tập (${exs.length})</button></div></div>`;
+  const topBar=`<div class="np-top"><select id="np-sel" aria-label="Chọn bài ngữ pháp">${units.map((x,i)=>`<option value="${esc(x.id)}" ${x.id===u.id?'selected':''}>Bài ${i+1}: ${esc(x.title)}</option>`).join('')}</select><div class="np-modes"><button class="btn" data-act="npmode" data-k="theory" aria-pressed="${KT.npMode==='theory'}">📖 Lý thuyết (${u.lessons.length})</button><button class="btn" data-act="npmode" data-k="ex" aria-pressed="${KT.npMode==='ex'}">🔥 Luyện tập (${exs.length})</button></div></div>`;
   if(KT.npMode==='theory'){
-    return `<div class="band"><div class="w">${unitBar}${modeBar}
+    return `<div class="band" style="padding-top:16px"><div class="w">${topBar}
     ${u.lessons.map((l,i)=>`<details class="np-sec"${i===0?' open':''}><summary><span>${esc(l.t)}</span><span class="chip">${esc(l.tag)}</span></summary><div>${l.html}</div></details>`).join('')}
-    <div class="row" style="margin-top:16px"><button class="btn main" data-act="npmode" data-k="ex">🔥 Làm ${exs.length} bài tập nâng cao →</button></div></div></div>`;
+    <div class="row" style="margin-top:14px"><button class="btn main" data-act="npmode" data-k="ex">🔥 Làm ${exs.length} bài tập nâng cao →</button></div></div></div>`;
   }
   const types=[['mc','Trắc nghiệm'],['fill','Chia động từ'],['err','Sửa lỗi sai'],['trans','Dịch Việt–Anh'],['write','Luyện viết']];
   const curList=exs.filter(e=>e.type===KT.npType);
@@ -527,7 +525,7 @@ function npRender(){
       <textarea style="margin-top:8px;min-height:110px" data-npw="${esc(e.id)}" placeholder="Viết đoạn tiếng Anh của bạn tại đây (tự động lưu & kiểm tra)…">${esc(val)}</textarea>
       <div class="row" style="justify-content:space-between;margin-top:6px"><span class="soft sm" id="npw-cnt-${esc(e.id)}">Số từ: <b>${words}</b></span><button class="btn" style="min-height:34px;padding:4px 10px;font-size:13px" data-act="ivsay" data-say="${esc(e.sample)}">🔊 Nghe bài mẫu</button></div>
       <ul class="np-chk" id="npw-chk-${esc(e.id)}">${chks}</ul>
-      <details style="margin-top:10px"><summary class="sm">👀 Xem bài viết mẫu tham khảo</summary><div class="kb-body" style="padding:8px 0;font-size:14.5px">${esc(e.sample)}</div></details></article>`;
+      <details style="margin-top:10px"><summary class="sm">👀 Xem bài viết mẫu tham khảo</summary><div style="white-space:pre-wrap;padding:8px 0;font-size:14.5px;line-height:1.55">${esc(e.sample)}</div></details></article>`;
     }
     const val=rec.v||'', checked=rec.ok!==undefined, lbl=e.type==='err'?'Câu có lỗi sai:':e.type==='trans'?'Dịch sang tiếng Anh:':'Điền đáp án:';
     return `<article class="np-q${checked?(rec.ok?' ok':' no'):''}"><div class="np-qt">${idx+1}. <span class="soft sm">${lbl}</span> ${esc(e.q)}</div>
@@ -535,34 +533,14 @@ function npRender(){
     <div class="np-inp"><input id="npi-${esc(e.id)}" data-npi="${esc(e.id)}" value="${esc(val)}" placeholder="${e.type==='fill'?'Gõ động từ / từ cần điền…':'Gõ trọn câu tiếng Anh…'}" autocomplete="off"><button class="btn main" data-act="npchk" data-id="${esc(e.id)}">Kiểm tra</button><button class="btn" data-act="npshow" data-id="${esc(e.id)}">Đáp án</button></div>
     ${checked?`<div class="np-fb ${rec.ok?'ok':'no'}"><div class="row" style="justify-content:space-between"><b>${rec.ok?'✅ Chính xác!':'❌ Chưa khớp hoàn toàn.'}</b><button class="iv-ic" data-act="ivsay" data-say="${esc(e.ans[0])}" title="Nghe đáp án">🔊</button></div><div><b>Đáp án chuẩn:</b> ${esc(e.ans[0])}</div><div class="soft sm" style="margin-top:4px">${esc(e.exp)}</div></div>`:''}</article>`;
   }).join('');
-  return `<div class="band"><div class="w">${unitBar}${modeBar}
-  <div class="box" style="margin-bottom:12px"><div class="row" style="justify-content:space-between"><span class="sm">Tiến độ: <b>${okCnt}/${graded.length}</b> câu đúng · <b>${wrCnt}/${exs.length-graded.length}</b> bài viết</span><button class="btn" style="min-height:34px;padding:4px 10px;font-size:13px" data-act="npreset">Làm lại phần này</button></div><div class="bar"><i style="width:${graded.length?okCnt/graded.length*100:0}%"></i></div></div>
+  return `<div class="band" style="padding-top:16px"><div class="w">${topBar}
+  <div class="box" style="margin-bottom:10px;padding:10px 14px"><div class="row" style="justify-content:space-between"><span class="sm">Tiến độ: <b>${okCnt}/${graded.length}</b> đúng · <b>${wrCnt}/${exs.length-graded.length}</b> bài viết</span><button class="btn" style="min-height:32px;padding:3px 10px;font-size:13px" data-act="npreset">Làm lại</button></div><div class="bar"><i style="width:${graded.length?okCnt/graded.length*100:0}%"></i></div></div>
   <div class="iv-bar" style="margin-top:0">${types.map(([k,v])=>{const n=exs.filter(e=>e.type===k).length;return `<button class="btn" data-act="nptype" data-k="${k}" aria-pressed="${KT.npType===k}">${v} (${n})</button>`}).join('')}</div>
   ${cards}</div></div>`;
 }
-const kbItems=()=>Array.isArray(doc('kb').items)?doc('kb').items:[];
-function kbCards(){
-  const list=[...kbItems()].sort((a,b)=>(b.pin?1:0)-(a.pin?1:0)||(b.ts||0)-(a.ts||0));
-  const q=KT.q.trim().toLowerCase();
-  const rows=list.filter(x=>(KT.cat==='all'||(KT.cat==='pin'?!!x.pin:x.cat===KT.cat))&&(!q||[x.t,x.b,x.cat].join(' ').toLowerCase().includes(q)));
-  if(!rows.length) return `<p class="soft" style="margin-top:16px">${list.length?'Không có ghi chú nào khớp bộ lọc.':'Chưa có ghi chú nào. Học được mẹo hay, cấu trúc ngữ pháp hay từ vựng cần nhớ thì bấm «+ Thêm kiến thức» để lưu lại nhé!'}</p>`;
-  return `<div class="kb-grid">${rows.map(x=>`<article class="kb-card${x.pin?' pin':''}"><div class="kb-top"><div><span class="chip">${esc(x.cat||'Khác')}</span><h3 style="margin-top:6px">${esc(x.t)}</h3></div><button class="iv-ic" data-act="kbpin" data-id="${esc(x.id)}" title="${x.pin?'Bỏ ghim':'Ghim lên đầu'}" aria-label="Ghim">${x.pin?'📌':'📍'}</button></div>${x.b?`<div class="kb-body">${esc(x.b)}</div>`:''}<div class="kb-ft"><span>${x.d?dm(x.d):''}</span><div class="row"><button class="btn" data-act="kbedit" data-id="${esc(x.id)}">Sửa</button><button class="btn" data-act="kbdel" data-id="${esc(x.id)}">Xóa</button></div></div></article>`).join('')}</div>`;
-}
-function kbDlg(id){
-  const x=id?kbItems().find(i=>i.id===id):null;
-  $('dlg').classList.remove('wide');
-  dlg(`<div class="head"><h2 id="dlgt">${x?'Sửa kiến thức':'Thêm kiến thức cần nhớ'}</h2><button class="btn" data-act="shut">Đóng</button></div>
-  <div class="f"><label for="kb-t">Tiêu đề</label><input id="kb-t" placeholder="Ví dụ: Phân biệt since và for" value="${esc(x?.t||'')}" autocomplete="off"></div>
-  <div class="f"><label for="kb-c">Nhóm</label><select id="kb-c">${KB_CATS.map(c=>`<option value="${c}" ${(x?.cat||'Ngữ pháp')===c?'selected':''}>${c}</option>`).join('')}</select></div>
-  <div class="f"><label for="kb-b">Nội dung cần nhớ (ví dụ, công thức, lưu ý)</label><textarea id="kb-b" style="min-height:150px" placeholder="Ví dụ:&#10;• since + mốc thời gian (since 2020)&#10;• for + khoảng thời gian (for 3 years)">${esc(x?.b||'')}</textarea></div>
-  <label class="row f" style="font-weight:500;cursor:pointer"><input id="kb-p" type="checkbox" ${x?.pin?'checked':''} style="width:20px;height:20px"> Ghim lên đầu danh sách</label>
-  <p class="f sm" id="kb-err" style="color:var(--t);font-weight:600"></p>
-  <div class="row f"><button class="btn main" data-act="kbsave" ${x?`data-id="${esc(x.id)}"`:''}>Lưu kiến thức</button></div>`);
-}
 function vKT(){
-  const nNote=kbItems().length, tabs=[['np','📘 Ngữ pháp'],['iv','📋 86 động từ V1–V3'],['so','🔢 Học số'],['note','📝 Ghi chú ('+nNote+')']];
-  put('kt-head',`<div class="band tint"><div class="w"><div class="head"><div><h2>Kiến thức</h2><p class="soft">Ngữ pháp &amp; bài tập, động từ bất quy tắc, học số và ghi chú riêng của bạn.</p></div>${KT.tab==='note'?'<button class="btn main" data-act="kbnew">+ Thêm kiến thức</button>':''}</div>
-  <div class="row">${tabs.map(([k,v])=>`<button class="btn" data-act="kttab" data-k="${k}" aria-pressed="${KT.tab===k}">${v}</button>`).join('')}</div></div></div>`);
+  const tabs=[['np','📘 Ngữ pháp'],['iv','📋 V1–V3'],['so','🔢 Học số']];
+  put('kt-head',`<div class="kt-bar"><div class="w"><div class="kt-tabs">${tabs.map(([k,v])=>`<button class="btn" data-act="kttab" data-k="${k}" aria-pressed="${KT.tab===k}">${v}</button>`).join('')}</div></div></div>`);
   const showSo=KT.tab==='so';
   $('tool-so').hidden=!showSo; $('kt-body').hidden=showSo;
   if(showSo){ tool('so'); return }
@@ -570,19 +548,12 @@ function vKT(){
   if(KT.tab==='np'){
     if(!window.KH_NP){ put('kt-body','<div class="band"><div class="w"><p class="soft">Đang tải kho ngữ pháp &amp; bài tập…</p></div></div>'); loadNp(); return }
     put('kt-body',npRender());
-  } else if(KT.tab==='iv'){
+  } else {
     if(!window.KH_IV){ put('kt-body','<div class="band"><div class="w"><p class="soft">Đang tải bảng 86 động từ bất quy tắc…</p></div></div>'); loadIv(); return }
     const list=window.KH_IV, sc=Object.values(doc('iv')).filter(Boolean).length;
-    put('kt-body',`<div class="band"><div class="w"><div class="head"><div><h3>Bảng ${list.length} động từ bất quy tắc</h3><p class="soft sm">V1 (Nguyên mẫu) · V2 (Quá khứ) · V3 (Quá khứ phân từ) · Bấm 🔊 để nghe, bấm ⭐ để lưu từ hay quên.</p></div></div>
-    <input id="iv-find" type="search" placeholder="Tìm theo V1, V2, V3 hoặc nghĩa tiếng Việt…" value="${esc(IV.q)}" autocomplete="off">
-    <div class="iv-bar">${[['all','Tất cả ('+list.length+')'],['aaa','A-A-A'],['abb','A-B-B'],['abc','A-B-C'],['aba','A-B-A'],['star','⭐ Hay quên ('+sc+')']].map(([k,v])=>`<button class="btn" data-act="ivf" data-k="${k}" aria-pressed="${IV.f===k}">${v}</button>`).join('')}<button class="btn" data-act="ivhide" aria-pressed="${IV.hide}">${IV.hide?'👁️ Hiện V2–V3':'🙈 Che V2–V3 để ôn'}</button></div>
+    put('kt-body',`<div class="band" style="padding-top:16px"><div class="w"><input id="iv-find" type="search" placeholder="Tìm trong ${list.length} động từ V1–V3 hoặc nghĩa tiếng Việt…" value="${esc(IV.q)}" autocomplete="off">
+    <div class="iv-bar">${[['all','Tất cả ('+list.length+')'],['aaa','A-A-A'],['abb','A-B-B'],['abc','A-B-C'],['aba','A-B-A'],['star','⭐ Hay quên ('+sc+')']].map(([k,v])=>`<button class="btn" data-act="ivf" data-k="${k}" aria-pressed="${IV.f===k}">${v}</button>`).join('')}<button class="btn" data-act="ivhide" aria-pressed="${IV.hide}">${IV.hide?'👁️ Hiện V2–V3':'🙈 Che V2–V3'}</button></div>
     <table class="iv-tbl${IV.hide?' iv-hide':''}"><thead><tr><th>V1</th><th>V2</th><th>V3</th><th>Nghĩa</th><th></th></tr></thead><tbody id="iv-body">${ivRows()}</tbody></table></div></div>`);
-  } else {
-    const items=kbItems(), pins=items.filter(x=>x.pin).length;
-    const cats=[['all','Tất cả ('+items.length+')'],...(pins?[['pin','📌 Đã ghim ('+pins+')']]:[]),...KB_CATS.map(c=>[c,c])];
-    put('kt-body',`<div class="band"><div class="w"><input id="kb-find" type="search" placeholder="Tìm trong ghi chú kiến thức của bạn…" value="${esc(KT.q)}" autocomplete="off">
-    <div class="iv-bar">${cats.map(([k,v])=>`<button class="btn" data-act="kbcat" data-k="${esc(k)}" aria-pressed="${KT.cat===k}">${v}</button>`).join('')}</div>
-    <div id="kb-list">${kbCards()}</div></div></div>`);
   }
 }
 
@@ -593,7 +564,7 @@ function put(id,h){ const e=$(id), a=document.activeElement; if(e.contains(a)&&/
 function syncHub(){ const S5=stages(), tot=S5.reduce((a,s)=>a+(s.ielts?0:s.n),0), dn=S5.reduce((a,s)=>a+(s.ielts?0:s.done),0), m=dates(), t=today(), all=ordered(m), ids=all.filter(id=>m[id]===t), o=offOn(t), log=doc('log')['d'+t]||{}, gt=gToday(), v=[]; if(ids.length) for(const id of ids){ const x=doc('l-'+id); v.push(!!x.done,!!x.hw) } else if(!o&&sunday(t)){ const wk=all.filter(id=>m[id]>=add(t,-6)&&m[id]<t); wk.forEach(id=>v.push(!!doc('l-'+id).rv)) } if(gt) v.push(!!gt.on); if(!o) v.push(log.sp!==undefined?!!log.sp:(log.talk>=15)); ls.set('hub',{doneSteps:dn,totalSteps:tot,doneVideos:S5[0].done+S5[1].done,totalVideos:S5[0].n+S5[1].n,doneGrammar:S5[2].done+S5[3].done,totalGrammar:S5[2].n+S5[3].n,pct:tot?Math.round(dn/tot*100):0,todayDate:t,todayDone:v.filter(Boolean).length,todayTotal:v.length,ts:Date.now()}); }
 function render(){ dirty=false; ({'hom-nay':vToday,'lo-trinh':vRoute,'kien-thuc':vKT,'luyen-noi':vNoi})[view](); syncHub() }
 function go(v,push){ if(v==='dem-so'){KT.tab='so';ls.set('kt','so');v='kien-thuc'} view=VIEW.includes(v)?v:'hom-nay'; if(view!=='luyen-noi') TOOL.noi.on?.leave(); if(view!=='kien-thuc'||KT.tab!=='so') TOOL.so.on?.leave(); VIEW.forEach(x=>{$('v-'+x).hidden=x!==view}); document.querySelectorAll('nav [data-go]').forEach(b=>b.dataset.go===view?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current')); if(push){ if(location.hash!=='#'+view) location.hash=view; scrollTo(0,0) } render() }
-function goKT(tab){ shut(); KT.tab=tab; ls.set('kt',tab); go('kien-thuc',true) }
+function goKT(tab){ shut(); KT.tab=['np','iv','so'].includes(tab)?tab:'np'; ls.set('kt',KT.tab); go('kien-thuc',true) }
 let wW=W(); addEventListener('resize',()=>{if(W()!==wW){wW=W();if(view==='lo-trinh')render()}});
 const toggle=(id,k)=>{const x=doc('l-'+id), on=!x[k]; patch('l-'+id,k==='done'?{done:on,on:on?today():null}:{[k]:on}); if(open1) lesson(open1)};
 const ACT={
@@ -613,16 +584,12 @@ const ACT={
   gday(b){const t=today(),g=doc('grammar'),k=b.dataset.k,on=!g['d'+t],m=GM.find(x=>x.k===k); if(on){ const full=gDid(k)+1>=gNeed(m); patch('grammar',{['d'+t]:k,...(full?{[k]:t}:{})}); if(full) toast(`Xong phần ${m.t}.`) } else patch('grammar',{['d'+t]:null,...(g[k]===t?{[k]:null}:{})}) },
   spday(){const t=today(),f='d'+t,o=doc('log')[f]||{},cur=o.sp!==undefined?!!o.sp:(o.talk>=15);patch('log',{[f]:{...o,sp:!cur}})},
   kttab(b){KT.tab=b.dataset.k;ls.set('kt',KT.tab);vKT()}, ivretry(){loadIv()}, npretry(){loadNp()},
-  npunit(b){KT.npUnit=b.dataset.k;vKT()}, npmode(b){KT.npMode=b.dataset.k;vKT()}, nptype(b){KT.npType=b.dataset.k;vKT()},
+  npmode(b){KT.npMode=b.dataset.k;vKT()}, nptype(b){KT.npType=b.dataset.k;vKT()},
   npmc(b){const u=npUnit(), e=u?.exercises.find(x=>x.id===b.dataset.id); if(!e) return; const i=+b.dataset.i; patch('np',{[e.id]:{v:i,ok:i===e.ans}})},
   npchk(b){const u=npUnit(), e=u?.exercises.find(x=>x.id===b.dataset.id), inp=$('npi-'+b.dataset.id); if(!e||!inp) return; const v=inp.value.trim(), n=npNorm(v), ok=!!n&&e.ans.some(a=>npNorm(a)===n); inp.blur(); patch('np',{[e.id]:{v,ok}})},
   npshow(b){const u=npUnit(), e=u?.exercises.find(x=>x.id===b.dataset.id), inp=$('npi-'+b.dataset.id); if(!e) return; const v=inp?inp.value.trim():''; inp?.blur(); patch('np',{[e.id]:{v,ok:false}})},
   npreset(){const u=npUnit(); if(!u) return; const o={}; u.exercises.filter(e=>e.type===KT.npType&&e.type!=='write').forEach(e=>{o[e.id]=null}); patch('np',o); toast('Đã làm mới phần bài tập này.')},
   ivf(b){IV.f=b.dataset.k;vKT()}, ivhide(){IV.hide=!IV.hide;vKT()}, ivrev(b){b.closest('tr')?.classList.toggle('rev')}, ivsay(b){ivSay(b.dataset.say)}, ivstar(b){const k=b.dataset.k,on=!doc('iv')[k];patch('iv',{[k]:on?1:null},true);vKT()},
-  kbnew(){kbDlg()}, kbedit(b){kbDlg(b.dataset.id)}, kbcat(b){KT.cat=b.dataset.k;vKT()},
-  kbpin(b){const id=b.dataset.id, items=kbItems().map(x=>x.id===id?{...x,pin:!x.pin}:x); patch('kb',{items})},
-  kbdel(b){const id=b.dataset.id, old=kbItems(), gone=old.find(x=>x.id===id); if(!gone) return; patch('kb',{items:old.filter(x=>x.id!==id)}); toast(`Đã xóa «${gone.t}».`,()=>patch('kb',{items:old}))},
-  kbsave(b){const t=$('kb-t').value.trim().slice(0,160), c=$('kb-c').value, body=$('kb-b').value.trim().slice(0,10000), pin=$('kb-p').checked; if(!t){$('kb-err').textContent='Bạn nhập tiêu đề cho ghi chú nhé.';$('kb-t').focus();return} const id=b.dataset.id, now=Date.now(), old=kbItems(); const items=id?old.map(x=>x.id===id?{...x,t,cat:c,b:body,pin,d:today(),ts:now}:x):[{id:'k'+now.toString(36),t,cat:c,b:body,pin,d:today(),ts:now},...old]; shut(); patch('kb',{items}); toast(id?'Đã cập nhật ghi chú.':'Đã lưu vào Kiến thức.')},
   tool:b=>tool(b.dataset.k)};
 addEventListener('click',e=>{ const kt=e.target.closest?.('[data-kt]'); if(kt) return goKT(kt.dataset.kt); const g=e.target.closest?.('[data-go]'); if(g) return go(g.dataset.go,true); const b=e.target.closest?.('[data-act]'); if(b&&!b.disabled) ACT[b.dataset.act](b) });
 addEventListener('keydown',e=>{ if(e.key==='Enter'&&e.target?.dataset?.npi){ e.preventDefault(); ACT.npchk({dataset:{id:e.target.dataset.npi}}) } });
@@ -630,9 +597,10 @@ addEventListener('input',e=>{ const x=e.target, d=x.dataset;
   if(d.note) patch('l-'+d.note,{note:x.value.slice(0,20000)},true); else if(d.title) patch('l-'+d.title,{title:x.value.slice(0,200)},true); else if(d.link) patch('l-'+d.link,{link:x.value.trim().slice(0,1000)},true);
   else if(d.gn) patch('grammar',{['n'+d.gn]:x.value.slice(0,20000)},true); else if(d.i==='note'&&x.id==='i-note') patch('ielts',{note:x.value.slice(0,20000)},true);
   else if(d.npw){ const id=d.npw, v=x.value.slice(0,5000); patch('np',{[id]:{v}},true); const u=npUnit(), ex=u?.exercises.find(q=>q.id===id), cnt=$('npw-cnt-'+id), chk=$('npw-chk-'+id); if(cnt) cnt.innerHTML=`Số từ: <b>${v.trim()?v.trim().split(/\s+/).length:0}</b>`; if(chk&&ex) chk.innerHTML=ex.checks.map(c=>{const pass=npCheckWrite(v,c.fn);return `<li class="${pass?'ok':'soft'}">${pass?'✅':'⬜'} ${esc(c.label)}</li>`}).join('') }
-  else if(x.id==='find'){F.q=x.value;$('list').innerHTML=listing()} else if(x.id==='iv-find'){IV.q=x.value;$('iv-body').innerHTML=ivRows()} else if(x.id==='kb-find'){KT.q=x.value;$('kb-list').innerHTML=kbCards()} });
+  else if(x.id==='find'){F.q=x.value;$('list').innerHTML=listing()} else if(x.id==='iv-find'){IV.q=x.value;$('iv-body').innerHTML=ivRows()} });
 addEventListener('change',e=>{ const x=e.target;
-  if(x.dataset.date&&isDay(x.value)){ const id=x.dataset.date,o=dates()[id]; if(o===x.value) return; const same=SEQ.filter(i=>i!==id&&dates()[i]===x.value); const v=x.value; setPlan({...dates(),[id]:v},null,`${nm(id)} chuyển sang ${wdm(v)}.`); $('d-warn').textContent=same.length?`Ngày này đã có ${same.map(nm).join(', ')}.`:'' }
+  if(x.id==='np-sel'){ KT.npUnit=x.value; vKT() }
+  else if(x.dataset.date&&isDay(x.value)){ const id=x.dataset.date,o=dates()[id]; if(o===x.value) return; const same=SEQ.filter(i=>i!==id&&dates()[i]===x.value); const v=x.value; setPlan({...dates(),[id]:v},null,`${nm(id)} chuyển sang ${wdm(v)}.`); $('d-warn').textContent=same.length?`Ngày này đã có ${same.map(nm).join(', ')}.`:'' }
   else if(x.id==='s-from') shiftDlg(x.value)
   else if(x.dataset.g){ const v=x.value, k=x.dataset.g; x.blur(); patch('grammar',{[k]:k==='dpm'?+v||2:k==='proj'?v==='1':(isDay(v)?v:null)}) }
   else if(x.id==='i-band'||x.id==='i-date'){ x.blur(); patch('ielts',{[x.dataset.i]:x.value||null}) } });
