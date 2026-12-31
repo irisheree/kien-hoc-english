@@ -6,7 +6,13 @@
 <meta name="description" content="Lộ trình học tiếng Anh hằng ngày: Ngọng &amp; Thiểu, Ngữ pháp Coursera (2 ngày/mô-đun), Đếm số phản xạ và Quay là nói tiếng Anh.">
 <link rel="icon" href="assets/logo-kien.jpg" type="image/jpeg">
 <link rel="apple-touch-icon" href="assets/logo-kien.jpg">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Kiến Học English">
+<meta name="theme-color" content="#fffcf5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17130f" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <style>
 :root{color-scheme:light;--bg:#fffcf5;--card:#fff;--panel:#f6efe1;--ink:#241c15;--soft:#665747;--rule:#e6d8c1;--n:#1666a5;--npale:#e2eff9;--t:#c23a1a;--tpale:#fce7df;--gold:#f2b33d;--gpale:#fdf0cf;--off:#f9dfe5;--offink:#8c2f4b;--ok:#1f7a4d}
@@ -149,14 +155,19 @@ dialog .tick[aria-pressed=true]{background:var(--gpale);color:var(--ink);border-
 .kt-tabs{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .kt-tabs .btn{min-height:40px;padding:6px 8px;font-size:14.5px;white-space:nowrap}
 .np-list{display:grid;gap:8px;margin-top:10px}
-.np-item{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:2px solid var(--rule);border-radius:16px;padding:12px 14px}
-.np-item>div:first-child{min-width:0}
-.np-item b{display:block;font-size:15.5px;line-height:1.3}
-.np-item small{display:block;font-size:13px;color:var(--soft);margin-top:2px}
-.np-acts{display:flex;gap:6px;flex:none}
-.np-acts .btn{min-height:36px;padding:4px 12px;font-size:13.5px}
-.np-back{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.np-item{display:flex;align-items:center;justify-content:space-between;gap:8px;background:var(--card);border:2px solid var(--rule);border-radius:16px;padding:6px 10px 6px 14px}
+.np-open{flex:1;min-width:0;border:0;background:none;padding:6px 0;text-align:left}
+.np-open b{display:block;font-size:15.5px;line-height:1.3}
+.np-open small{display:block;font-size:13px;color:var(--soft);margin-top:2px}
+.np-item .btn{flex:none;min-height:36px;padding:4px 14px;font-size:13.5px}
+.np-back{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
 .np-back .btn{min-height:36px;padding:4px 12px;font-size:13.5px}
+.np-dots{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.np-dot{width:30px;height:30px;border-radius:9px;border:2px solid var(--rule);background:var(--card);font:700 13px/1 "Be Vietnam Pro",sans-serif;color:var(--soft);padding:0;display:grid;place-items:center}
+.np-dot.done{background:var(--npale);border-color:var(--n);color:var(--n)}
+.np-dot.cur{border-color:var(--gold);background:var(--gpale);color:var(--ink);box-shadow:0 0 0 2px var(--gold)}
+.np-nav{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center;margin-top:12px}
+.np-nav .btn{min-height:44px;padding:6px 12px}
 .np-sec{background:var(--card);border:2px solid var(--rule);border-radius:16px;padding:0 14px;margin-top:10px}
 .np-sec>summary{min-height:48px;font-size:15.5px;gap:8px}
 .np-sec>div{padding:4px 0 14px;font-size:15px;line-height:1.55}
@@ -184,6 +195,7 @@ dialog .tick[aria-pressed=true]{background:var(--gpale);color:var(--ink);border-
 .np-inp input{flex:1 1 220px;min-height:42px;padding:8px 12px;font-size:15px}
 .np-chk{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13.5px}
 .np-chk .ok{color:var(--ok);font-weight:700}
+nav .ni{display:none}
 @media(max-width:560px){.iv-tbl{font-size:13.5px}.iv-tbl th,.iv-tbl td{padding:6px 4px}.np-tbl{font-size:13px}.np-tbl th,.np-tbl td{padding:6px}}
 #toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:20;display:flex;gap:12px;align-items:center;width:max-content;max-width:calc(100vw - 24px);background:#241c15;color:#fff;border-radius:16px;padding:10px 16px;font-weight:500}
 #toast button{border:0;background:none;color:#ffd27a;font-weight:700;min-height:44px;padding:4px 8px}
@@ -202,8 +214,27 @@ nav .dong-bo .db-nut.doi::after{content:"";position:absolute;right:2px;top:2px;w
 .db-tb{margin-top:10px!important;font-weight:600;color:var(--ink)!important}
 .db-bao{background:var(--gpale);border-bottom:2px solid var(--gold);padding:12px 0}
 .db-bao-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;font-size:14.5px}
+.m-sum{display:none}
 @media(max-width:940px){.lt{grid-template-columns:minmax(0,1fr)}.chs{display:flex;overflow-x:auto;padding-bottom:4px}.chs button{flex:none;max-width:230px}}
-@media(max-width:760px){.mh{padding:16px}.mr{gap:12px}.so{width:62px;height:62px;border-radius:18px}.so b{font-size:27px}.vong{width:62px;height:62px;border-width:5px}.trams{padding:10px 12px 14px}.trams::before{left:31px}.tram{gap:10px}.moc{width:42px;height:42px}.sign{padding:12px 14px}nav .w{padding-inline:4px;gap:0}nav h1{display:none}nav button[data-go]{flex:1 1 auto;padding:4px 1px;font-size:clamp(14px,3.8vw,16px)}.list button{grid-template-columns:96px minmax(0,1fr)}.list .dt{grid-column:2;text-align:left}}
+@media(max-width:760px){
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom,0px))}
+  nav{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:25;border-bottom:0;border-top:2px solid var(--rule);padding-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 -4px 16px rgba(0,0,0,.06)}
+  nav .w{padding-inline:6px;gap:2px}
+  nav h1{display:none}
+  nav button[data-go]{flex:1 1 0;min-height:56px;border-bottom:0;border-top:3px solid transparent;padding:5px 2px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11.5px;line-height:1.15}
+  nav button[aria-current=page]{border-top-color:var(--gold);color:var(--ink)}
+  nav .ni{display:block;font-style:normal;font-size:18px;line-height:1}
+  nav .dong-bo{margin-left:2px}
+  nav .dong-bo .db-nut{width:38px;min-height:38px;font-size:16px}
+  .db-hop{top:auto;bottom:calc(100% + 10px)}
+  #toast{bottom:calc(74px + env(safe-area-inset-bottom,0px))}
+  footer{padding-block:18px 24px}
+  .band{padding-block:16px 24px}
+  .mh{padding:12px 14px}.mr{gap:10px}.so{width:52px;height:52px;border-radius:14px}.so b{font-size:23px}.mh .big{font-size:clamp(24px,6.5vw,32px)}.mh .what{margin-top:6px;font-size:14px}.vong{width:54px;height:54px;border-width:4px;font-size:11.5px}.vong b{font-size:18px}
+  .trams{padding:8px 10px 12px}.trams::before{left:29px}.tram{gap:10px}.moc{width:40px;height:40px}.sign{padding:12px 14px}
+  .side{display:none}.m-sum{display:block}
+  .list button{grid-template-columns:96px minmax(0,1fr)}.list .dt{grid-column:2;text-align:left}
+}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
 </head>
@@ -211,7 +242,7 @@ nav .dong-bo .db-nut.doi::after{content:"";position:absolute;right:2px;top:2px;w
 <script src="/kien-hoc-tap/kht-nav.js?v=4"></script>
 <nav aria-label="Các phần"><div class="w">
 <h1>Kiến Học English</h1>
-<button data-go="hom-nay">Hôm nay</button><button data-go="lo-trinh">Lộ trình</button><button data-go="kien-thuc">Kiến thức</button><button data-go="luyen-noi">Luyện nói</button>
+<button data-go="hom-nay"><i class="ni" aria-hidden="true">☀️</i>Hôm nay</button><button data-go="lo-trinh"><i class="ni" aria-hidden="true">🗺️</i>Lộ trình</button><button data-go="kien-thuc"><i class="ni" aria-hidden="true">📘</i>Kiến thức</button><button data-go="luyen-noi"><i class="ni" aria-hidden="true">🎙️</i>Luyện nói</button>
 </div></nav>
 <main>
 <section id="v-hom-nay"><p class="w band soft">Đang mở kế hoạch…</p></section>
@@ -305,7 +336,8 @@ function vToday(){
   const tot=S5.reduce((a,s)=>a+(s.ielts?0:s.n),0), dn=S5.reduce((a,s)=>a+(s.ielts?0:s.done),0), b=gEnd(8,gp);
   let h=`<div class="band"><div class="w lt"><div><section class="man"><div class="mh ${cls}"><div class="mr"><div class="so">${so}</div><div><p class="sm">${wdm(t)}. ${nhan}</p><h2 class="big">${big}</h2></div>${v.length?`<div class="vong ${done===v.length?'full':''}"><b>${done}/${v.length}</b>trạm</div>`:'<span></span>'}</div><p class="what">${what}</p></div>
   <ol class="trams">${v.map((x,i)=>tram(x,i,cur)).join('')}${v.length?`<li class="tram dich"><span class="moc">${FLAG}</span><div class="the"><div><b>${cur<0?'Xong hôm nay rồi':'Về đích'}</b><small>${cur<0?'Nghỉ ngơi nhé, mai mình học tiếp.':`Còn ${v.length-done} trạm nữa.`}</small></div></div></li>`:''}<li class="sep">Thêm nếu còn sức</li>${ex.map((x,i)=>tram(x,i,-1)).join('')}</ol></section></div>
-  <aside class="side">${stageBar(S5,here)}<div class="box"><span class="soft sm">Đã đi</span><br><b>${dn} / ${tot} bước</b><div class="bar"><i style="width:${dn/tot*100}%"></i></div></div><div class="box"><span class="soft sm">Dự kiến xong</span><br><span class="sm">Video: <b>${wdm(end)}</b></span><br><span class="sm">Ngữ pháp (${gDpm()}n/mô-đun): <b>${b?`${wdm(b)}/${b.slice(0,4)}`:'Đã xong'}</b></span></div>${nxt?`<button class="box btn" style="display:block;text-align:left" data-act="open" data-id="${nxt}"><span class="soft sm">Màn tiếp theo, ${wdm(m[nxt])}</span><br>${nm(nxt)}</button>`:''}</aside></div></div>`;
+  <aside class="side">${stageBar(S5,here)}<div class="box"><span class="soft sm">Đã đi</span><br><b>${dn} / ${tot} bước</b><div class="bar"><i style="width:${dn/tot*100}%"></i></div></div><div class="box"><span class="soft sm">Dự kiến xong</span><br><span class="sm">Video: <b>${wdm(end)}</b></span><br><span class="sm">Ngữ pháp (${gDpm()}n/mô-đun): <b>${b?`${wdm(b)}/${b.slice(0,4)}`:'Đã xong'}</b></span></div>${nxt?`<button class="box btn" style="display:block;text-align:left" data-act="open" data-id="${nxt}"><span class="soft sm">Màn tiếp theo, ${wdm(m[nxt])}</span><br>${nm(nxt)}</button>`:''}</aside>
+  <div class="m-sum box" style="padding:10px 14px"><div class="row" style="justify-content:space-between"><span class="sm">Đã đi <b>${dn}/${tot}</b> bước</span><span class="soft sm">Xong video <b>${dm(end)}</b> · NP <b>${b?dm(b):'Xong'}</b></span></div><div class="bar"><i style="width:${dn/tot*100}%"></i></div></div></div></div>`;
   if(L.length) h+=`<div class="band tint"><div class="w"><div class="head"><div><h2>${L.length} video trước hôm nay chưa đánh dấu</h2><p class="soft">Học rồi thì đánh dấu. Chưa học thì học bù Chủ nhật, hoặc dời cả lộ trình.</p></div></div>
   <ul class="late">${L.slice(0,8).map(id=>`<li><div><span class="chip ${crs(id)}">${nm(id)}</span> <span class="soft sm">${wdm(m[id])}</span></div><button class="btn" data-act="done" data-id="${id}">Đã học</button><button class="btn" data-act="sun" data-id="${id}">${nextSun()===t?'Học bù hôm nay':'Bù Chủ nhật '+dm(nextSun())}</button></li>`).join('')}</ul>${L.length>8?`<p class="soft">Còn ${L.length-8} video nữa trong phần Lộ trình.</p>`:''}
   <div class="row"><button class="btn main" data-act="shift">Dời lịch từ hôm nay</button><button class="btn" data-act="alldone">Đánh dấu đã học hết ${L.length} video</button></div></div></div>`;
@@ -456,8 +488,8 @@ function gModal(k){
 }
 
 /* ========== kiến thức (ngữ pháp, học số) ========== */
-const KT={tab:ls.get('kt','np')==='so'?'so':'np', ivWait:false, npWait:false, npView:'list', npUnit:'pp'};
-const NPQ={scope:'all', n:10, started:false, submitted:false, rev:'all', items:[], ans:{}, seen:new Set()};
+const KT={tab:ls.get('kt','np')==='so'?'so':'np', ivWait:false, npWait:false, npView:'list', npUnit:'pp', npQ:''};
+const NPQ={scope:'all', n:10, started:false, submitted:false, rev:'all', idx:0, items:[], ans:{}, seen:new Set()};
 const IV={q:'',f:'all',hide:false};
 const ivPat=([a,b,c])=>{ const x=a, y=b.split(/[ (,]/)[0], z=c.split(/[ (,]/)[0]; return x===y&&y===z?'aaa':y===z?'abb':x===z?'aba':'abc' };
 function ivSay(txt){
@@ -534,7 +566,7 @@ function npBuildQuiz(){
     const order=shuf(e.opts.map((t,i)=>({t,ok:i===e.ans})));
     return {...e, opts:order.map(x=>x.t), ans:order.findIndex(x=>x.ok)};
   });
-  NPQ.ans={}; NPQ.started=true; NPQ.submitted=false; NPQ.rev='all';
+  NPQ.ans={}; NPQ.idx=0; NPQ.started=true; NPQ.submitted=false; NPQ.rev='all';
 }
 function npIsOk(e,val){
   if(val===undefined||val==='') return false;
@@ -546,39 +578,57 @@ function npName(id){
   if(id==='iv') return '86 Động từ bất quy tắc (V1–V3)';
   return (window.KH_NP||[]).find(x=>x.id===id)?.title||'Ngữ pháp';
 }
+function npCard(e,idx,sub){
+  const val=NPQ.ans[idx], ok=sub?npIsOk(e,val):false;
+  if(e.type==='mc'){
+    return `<article class="np-q${sub?(ok?' ok':' no'):''}"><div class="np-qt">${idx+1}. ${esc(e.q)}</div>
+    <div class="np-opts">${e.opts.map((o,oi)=>{
+      const cls=sub?(oi===e.ans?' ok':oi===val?' no':''):(oi===val?' sel':'');
+      return `<button class="np-opt${cls}" data-act="npmc" data-i="${idx}" data-k="${oi}"${sub?' disabled':''}>${String.fromCharCode(65+oi)}. ${esc(o)}</button>`;
+    }).join('')}</div>
+    ${sub?`<div class="np-fb ${ok?'ok':'no'}"><b>${ok?'✅ Đúng!':'❌ Sai.'}</b> ${esc(e.exp)}</div>`:''}</article>`;
+  }
+  return `<article class="np-q${sub?(ok?' ok':' no'):''}"><div class="np-qt">${idx+1}. ${esc(e.q)}</div>
+  ${e.hint?`<p class="soft sm">💡 ${esc(e.hint)}</p>`:''}
+  <div class="np-inp"><input id="npi-${idx}" data-npi="${idx}" value="${esc(val??'')}" placeholder="Gõ 1–3 từ…" autocomplete="off"${sub?' disabled':''}></div>
+  ${sub?`<div class="np-fb ${ok?'ok':'no'}"><b>${ok?'✅ Đúng!':'❌ Đáp án: '+esc(e.ans[0])}</b> · ${esc(e.exp)}</div>`:''}</article>`;
+}
 function npRender(){
-  const units=window.KH_NP||[];
-  /* 1. Mục lục phẳng */
+  const units=window.KH_NP||[], lastMap=doc('np').last||{};
+  /* 1. Mục lục phẳng: chạm tên bài để Học, 1 nút Luyện bên phải */
   if(KT.npView==='list'){
-    const rows=[
+    const allRows=[
       ...units.map((x,i)=>({id:x.id, num:i+1, t:x.title, s:`${x.lessons.length} mục lý thuyết`})),
       {id:'iv', num:units.length+1, t:'86 Động từ bất quy tắc (V1–V3)', s:'Tra cứu · Nghe đọc · Tự kiểm tra'}
     ];
-    return `<div class="band" style="padding-top:14px"><div class="w">
-      <button class="btn main" style="width:100%;min-height:46px;font-size:15.5px" data-act="npquiz" data-k="all">🎲 Luyện tập tổng hợp (Trộn tất cả bài)</button>
-      <div class="np-list">${rows.map(r=>`<div class="np-item"><div><b>Bài ${r.num} · ${esc(r.t)}</b><small>${esc(r.s)}</small></div><div class="np-acts"><button class="btn" data-act="npstudy" data-k="${esc(r.id)}">Học</button><button class="btn" data-act="npquiz" data-k="${esc(r.id)}">Luyện</button></div></div>`).join('')}</div>
+    const q=KT.npQ.trim().toLowerCase(), rows=q?allRows.filter(r=>(r.t+' '+r.s).toLowerCase().includes(q)):allRows;
+    const lastAll=lastMap.all?` · Gần nhất ${lastMap.all}`:'';
+    return `<div class="band" style="padding-top:12px"><div class="w">
+      <button class="btn main" style="width:100%;min-height:46px;font-size:15.5px" data-act="npquiz" data-k="all">🎲 Luyện tập tổng hợp${lastAll}</button>
+      ${allRows.length>4?`<input id="np-find" type="search" value="${esc(KT.npQ)}" placeholder="Tìm bài ngữ pháp…" style="margin-top:10px;min-height:40px;padding:6px 12px;font-size:14.5px" autocomplete="off">`:''}
+      <div class="np-list">${rows.map(r=>{const sc=lastMap[r.id]?` · Gần nhất: ${lastMap[r.id]}`:''; return `<div class="np-item"><button class="np-open" data-act="npstudy" data-k="${esc(r.id)}"><b>Bài ${r.num} · ${esc(r.t)}</b><small>Chạm để học · ${esc(r.s)}${esc(sc)}</small></button><button class="btn" data-act="npquiz" data-k="${esc(r.id)}">Luyện</button></div>`}).join('')||'<p class="soft sm">Không tìm thấy bài nào.</p>'}</div>
     </div></div>`;
   }
   /* 2. Học lý thuyết / bảng V1–V3 */
   if(KT.npView==='study'){
     const head=`<div class="np-back"><button class="btn" data-act="nplist">← Danh sách</button><button class="btn main" data-act="npquiz" data-k="${esc(KT.npUnit)}">🔥 Luyện bài này</button></div><h3 style="margin-bottom:10px">${esc(npName(KT.npUnit))}</h3>`;
     if(KT.npUnit==='iv'){
-      if(!window.KH_IV){ loadIv(); return `<div class="band" style="padding-top:14px"><div class="w">${head}<p class="soft">Đang tải bảng 86 động từ bất quy tắc…</p></div></div>` }
+      if(!window.KH_IV){ loadIv(); return `<div class="band" style="padding-top:12px"><div class="w">${head}<p class="soft">Đang tải bảng 86 động từ bất quy tắc…</p></div></div>` }
       const list=window.KH_IV, sc=Object.values(doc('iv')).filter(Boolean).length;
-      return `<div class="band" style="padding-top:14px"><div class="w">${head}<input id="iv-find" type="search" placeholder="Tìm trong ${list.length} động từ V1–V3 hoặc nghĩa tiếng Việt…" value="${esc(IV.q)}" autocomplete="off">
+      return `<div class="band" style="padding-top:12px"><div class="w">${head}<input id="iv-find" type="search" placeholder="Tìm trong ${list.length} động từ V1–V3 hoặc nghĩa tiếng Việt…" value="${esc(IV.q)}" autocomplete="off">
       <div class="iv-bar">${[['all','Tất cả ('+list.length+')'],['aaa','A-A-A'],['abb','A-B-B'],['abc','A-B-C'],['aba','A-B-A'],['star','⭐ Hay quên ('+sc+')']].map(([k,v])=>`<button class="btn" data-act="ivf" data-k="${k}" aria-pressed="${IV.f===k}">${v}</button>`).join('')}<button class="btn" data-act="ivhide" aria-pressed="${IV.hide}">${IV.hide?'👁️ Hiện V2–V3':'🙈 Che V2–V3'}</button></div>
       <table class="iv-tbl${IV.hide?' iv-hide':''}"><thead><tr><th>V1</th><th>V2</th><th>V3</th><th>Nghĩa</th><th></th></tr></thead><tbody id="iv-body">${ivRows()}</tbody></table></div></div>`;
     }
     const u=units.find(x=>x.id===KT.npUnit)||units[0]; if(!u) return '';
-    return `<div class="band" style="padding-top:14px"><div class="w">${head}
+    return `<div class="band" style="padding-top:12px"><div class="w">${head}
     ${u.lessons.map((l,i)=>`<details class="np-sec"${i===0?' open':''}><summary><span>${esc(l.t)}</span><span class="chip">${esc(l.tag)}</span></summary><div>${l.html}</div></details>`).join('')}
     </div></div>`;
   }
-  /* 3. Luyện tập: Chọn số câu → Làm hết → Nộp bài mới chấm & xem giải thích */
+  /* 3. Luyện tập: Chọn số câu → Làm từng câu 1 → Nộp bài mới chấm & xem giải thích */
   const title=npName(NPQ.scope), totalSaved=doc('np').ok||0;
   if(!NPQ.started){
     const avail=npPool(NPQ.scope).length, presets=[5,10,20,30], customVal=presets.includes(NPQ.n)?'':NPQ.n;
-    return `<div class="band" style="padding-top:14px"><div class="w">
+    return `<div class="band" style="padding-top:12px"><div class="w">
       <div class="np-back"><button class="btn" data-act="nplist">← Danh sách</button><span class="soft sm">Tổng đã đúng: <b>${totalSaved}</b></span></div>
       <div class="box" style="padding:16px">
         <h3 style="margin-bottom:4px">${esc(title)}</h3>
@@ -590,40 +640,43 @@ function npRender(){
     </div></div>`;
   }
   const items=NPQ.items, sub=NPQ.submitted;
-  const answeredCnt=items.filter((e,i)=>NPQ.ans[i]!==undefined&&String(NPQ.ans[i]).trim()!=='').length;
-  const okCnt=sub?items.filter((e,i)=>npIsOk(e,NPQ.ans[i])).length:0;
-  const wrongCnt=sub?items.length-okCnt:0;
-  const cards=items.map((e,idx)=>{
-    const val=NPQ.ans[idx], ok=sub?npIsOk(e,val):false;
-    if(sub&&NPQ.rev==='wrong'&&ok) return '';
-    if(e.type==='mc'){
-      return `<article class="np-q${sub?(ok?' ok':' no'):''}"><div class="np-qt">${idx+1}. ${esc(e.q)}</div>
-      <div class="np-opts">${e.opts.map((o,oi)=>{
-        const cls=sub?(oi===e.ans?' ok':oi===val?' no':''):(oi===val?' sel':'');
-        return `<button class="np-opt${cls}" data-act="npmc" data-i="${idx}" data-k="${oi}"${sub?' disabled':''}>${String.fromCharCode(65+oi)}. ${esc(o)}</button>`;
-      }).join('')}</div>
-      ${sub?`<div class="np-fb ${ok?'ok':'no'}"><b>${ok?'✅ Đúng!':'❌ Sai.'}</b> ${esc(e.exp)}</div>`:''}</article>`;
-    }
-    return `<article class="np-q${sub?(ok?' ok':' no'):''}"><div class="np-qt">${idx+1}. ${esc(e.q)}</div>
-    ${e.hint?`<p class="soft sm">💡 ${esc(e.hint)}</p>`:''}
-    <div class="np-inp"><input id="npi-${idx}" data-npi="${idx}" value="${esc(val??'')}" placeholder="Gõ 1–3 từ…" autocomplete="off"${sub?' disabled':''}></div>
-    ${sub?`<div class="np-fb ${ok?'ok':'no'}"><b>${ok?'✅ Đúng!':'❌ Đáp án: '+esc(e.ans[0])}</b> · ${esc(e.exp)}</div>`:''}</article>`;
-  }).join('');
-  const topBox=sub
-    ? `<div class="box" style="padding:14px;margin-bottom:10px;background:var(--gpale);border-color:var(--gold)">
-        <div class="row" style="justify-content:space-between"><div><span class="sm soft">${esc(title)}</span><br><b style="font-size:24px">${okCnt} / ${items.length} câu đúng (${Math.round(okCnt/items.length*100)}%)</b></div><div class="row" style="gap:6px"><button class="btn main" style="min-height:38px;padding:4px 12px;font-size:13.5px" data-act="npnew">🎲 Đề mới</button><button class="btn" style="min-height:38px;padding:4px 10px;font-size:13.5px" data-act="npsetup">⚙ Số câu</button></div></div>
-        <div class="row" style="gap:6px;margin-top:10px"><button class="btn" style="min-height:34px;padding:4px 10px;font-size:13px" data-act="nprev" data-k="all" aria-pressed="${NPQ.rev==='all'}">Tất cả (${items.length})</button>${wrongCnt?`<button class="btn" style="min-height:34px;padding:4px 10px;font-size:13px" data-act="nprev" data-k="wrong" aria-pressed="${NPQ.rev==='wrong'}">Chỉ câu sai (${wrongCnt})</button>`:'<span class="sm" style="color:var(--ok);font-weight:700">🎉 Tuyệt đối!</span>'}</div>
-      </div>`
-    : `<div class="box" style="padding:10px 12px;margin-bottom:10px">
-        <div class="row" style="justify-content:space-between"><span class="sm"><b>${esc(title)}</b></span><span class="sm" id="np-prog">Đã làm: <b>${answeredCnt}/${items.length}</b></span></div>
+  if(!sub){
+    const i=Math.max(0,Math.min(NPQ.idx,items.length-1)), e=items[i];
+    const answeredCnt=items.filter((_,k)=>NPQ.ans[k]!==undefined&&String(NPQ.ans[k]).trim()!=='').length;
+    const dots=items.map((_,k)=>{
+      const has=NPQ.ans[k]!==undefined&&String(NPQ.ans[k]).trim()!=='';
+      return `<button class="np-dot${has?' done':''}${k===i?' cur':''}" data-act="npgo" data-i="${k}" aria-label="Câu ${k+1}">${k+1}</button>`;
+    }).join('');
+    const isLast=i===items.length-1;
+    return `<div class="band" style="padding-top:12px"><div class="w">
+      <div class="np-back"><button class="btn" data-act="nplist">← Danh sách</button><button class="btn main" data-act="npsubmit">✅ Nộp bài (${answeredCnt}/${items.length})</button></div>
+      <div class="box" style="padding:10px 12px">
+        <div class="row" style="justify-content:space-between"><span class="sm"><b>${esc(title)}</b></span><span class="sm" id="np-prog">Câu <b>${i+1}/${items.length}</b></span></div>
         <div class="bar"><i id="np-bar" style="width:${items.length?answeredCnt/items.length*100:0}%"></i></div>
-      </div>`;
-  const bottomBox=sub
-    ? `<div class="row" style="justify-content:center;margin-top:14px"><button class="btn main" data-act="npnew">🎲 Làm đề mới khác</button><button class="btn" data-act="nplist">← Về danh sách</button></div>`
-    : `<button class="btn main" style="width:100%;margin-top:14px;min-height:48px;font-size:16px" data-act="npsubmit">✅ Nộp bài &amp; xem điểm</button>`;
-  return `<div class="band" style="padding-top:14px"><div class="w">
+        <div class="np-dots">${dots}</div>
+      </div>
+      ${npCard(e,i,false)}
+      <div class="np-nav">
+        <button class="btn" data-act="npstep" data-k="-1" ${i===0?'disabled':''}>← Trước</button>
+        <span class="soft sm" style="text-align:center">${i+1} / ${items.length}</span>
+        ${isLast?'<button class="btn main" data-act="npsubmit">✅ Nộp bài</button>':'<button class="btn main" data-act="npstep" data-k="1">Tiếp →</button>'}
+      </div>
+    </div></div>`;
+  }
+  const okCnt=items.filter((e,i)=>npIsOk(e,NPQ.ans[i])).length, wrongCnt=items.length-okCnt;
+  const cards=items.map((e,idx)=>{
+    const ok=npIsOk(e,NPQ.ans[idx]);
+    if(NPQ.rev==='wrong'&&ok) return '';
+    return npCard(e,idx,true);
+  }).join('');
+  return `<div class="band" style="padding-top:12px"><div class="w">
     <div class="np-back"><button class="btn" data-act="nplist">← Danh sách</button><button class="btn" data-act="npsetup">⚙ Đổi số câu</button></div>
-    ${topBox}${cards}${bottomBox}
+    <div class="box" style="padding:14px;margin-bottom:10px;background:var(--gpale);border-color:var(--gold)">
+      <div class="row" style="justify-content:space-between"><div><span class="sm soft">${esc(title)}</span><br><b style="font-size:24px">${okCnt} / ${items.length} đúng (${Math.round(okCnt/items.length*100)}%)</b></div><button class="btn main" style="min-height:38px;padding:4px 12px;font-size:13.5px" data-act="npnew">🎲 Đề mới</button></div>
+      <div class="row" style="gap:6px;margin-top:10px">${wrongCnt?`<button class="btn" style="min-height:34px;padding:4px 10px;font-size:13px" data-act="nprev" data-k="wrong" aria-pressed="${NPQ.rev==='wrong'}">Chỉ câu sai (${wrongCnt})</button>`:'<span class="sm" style="color:var(--ok);font-weight:700">🎉 Đúng hết!</span>'}<button class="btn" style="min-height:34px;padding:4px 10px;font-size:13px" data-act="nprev" data-k="all" aria-pressed="${NPQ.rev==='all'}">Xem tất cả (${items.length})</button></div>
+    </div>
+    ${cards}
+    <div class="row" style="justify-content:center;margin-top:14px"><button class="btn main" data-act="npnew">🎲 Làm đề mới khác</button><button class="btn" data-act="nplist">← Về danh sách</button></div>
   </div></div>`;
 }
 function vKT(){
@@ -672,17 +725,21 @@ const ACT={
   npstart(){npBuildQuiz();vKT();scrollTo(0,0)},
   npsetup(){NPQ.started=false;NPQ.submitted=false;vKT();scrollTo(0,0)},
   npnew(){npBuildQuiz();vKT();scrollTo(0,0)},
+  npgo(b){NPQ.idx=+b.dataset.i||0;vKT()},
+  npstep(b){NPQ.idx=Math.max(0,Math.min(NPQ.items.length-1,NPQ.idx+(+b.dataset.k||0)));vKT()},
   nprev(b){NPQ.rev=b.dataset.k;vKT()},
   npmc(b){if(NPQ.submitted) return; NPQ.ans[+b.dataset.i]=+b.dataset.k; vKT()},
-  npsubmit(){if(NPQ.submitted) return; NPQ.submitted=true; NPQ.rev='all'; const ok=NPQ.items.filter((e,i)=>npIsOk(e,NPQ.ans[i])).length; if(ok) patch('np',{ok:(doc('np').ok||0)+ok},true); vKT(); scrollTo(0,0)},
+  npsubmit(){if(NPQ.submitted) return; NPQ.submitted=true; const ok=NPQ.items.filter((e,i)=>npIsOk(e,NPQ.ans[i])).length; NPQ.rev=ok<NPQ.items.length?'wrong':'all'; const prev=doc('np'); patch('np',{ok:(prev.ok||0)+ok,last:{...(prev.last||{}),[NPQ.scope]:`${ok}/${NPQ.items.length}`}},true); vKT(); scrollTo(0,0)},
   ivf(b){IV.f=b.dataset.k;vKT()}, ivhide(){IV.hide=!IV.hide;vKT()}, ivrev(b){b.closest('tr')?.classList.toggle('rev')}, ivsay(b){ivSay(b.dataset.say)}, ivstar(b){const k=b.dataset.k,on=!doc('iv')[k];patch('iv',{[k]:on?1:null},true);vKT()},
   tool:b=>tool(b.dataset.k)};
 addEventListener('click',e=>{ const kt=e.target.closest?.('[data-kt]'); if(kt) return goKT(kt.dataset.kt); const g=e.target.closest?.('[data-go]'); if(g) return go(g.dataset.go,true); const b=e.target.closest?.('[data-act]'); if(b&&!b.disabled) ACT[b.dataset.act](b) });
+addEventListener('keydown',e=>{ if(e.key==='Enter'&&e.target?.dataset?.npi!==undefined&&!NPQ.submitted){ e.preventDefault(); if(NPQ.idx<NPQ.items.length-1) ACT.npstep({dataset:{k:'1'}}); else ACT.npsubmit() } });
 addEventListener('input',e=>{ const x=e.target, d=x.dataset;
   if(d.note) patch('l-'+d.note,{note:x.value.slice(0,20000)},true); else if(d.title) patch('l-'+d.title,{title:x.value.slice(0,200)},true); else if(d.link) patch('l-'+d.link,{link:x.value.trim().slice(0,1000)},true);
   else if(d.gn) patch('grammar',{['n'+d.gn]:x.value.slice(0,20000)},true); else if(d.i==='note'&&x.id==='i-note') patch('ielts',{note:x.value.slice(0,20000)},true);
-  else if(d.npi!==undefined&&!NPQ.submitted){ NPQ.ans[+d.npi]=x.value; const cnt=NPQ.items.filter((q,i)=>NPQ.ans[i]!==undefined&&String(NPQ.ans[i]).trim()!=='').length, p=$('np-prog'), bar=$('np-bar'); if(p) p.innerHTML=`Đã làm: <b>${cnt}/${NPQ.items.length}</b>`; if(bar) bar.style.width=(NPQ.items.length?cnt/NPQ.items.length*100:0)+'%' }
+  else if(d.npi!==undefined&&!NPQ.submitted){ NPQ.ans[+d.npi]=x.value; const cnt=NPQ.items.filter((q,i)=>NPQ.ans[i]!==undefined&&String(NPQ.ans[i]).trim()!=='').length, bar=$('np-bar'); if(bar) bar.style.width=(NPQ.items.length?cnt/NPQ.items.length*100:0)+'%'; const subBtn=document.querySelector('[data-act="npsubmit"]'); if(subBtn&&subBtn.textContent.includes('/')) subBtn.textContent=`✅ Nộp bài (${cnt}/${NPQ.items.length})` }
   else if(x.id==='np-custom'){ const v=Math.max(1,Math.min(200,parseInt(x.value,10)||0)); if(v){ NPQ.n=v; document.querySelectorAll('[data-act="npcnt"]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.k===v))) } }
+  else if(x.id==='np-find'){ KT.npQ=x.value; vKT() }
   else if(x.id==='find'){F.q=x.value;$('list').innerHTML=listing()} else if(x.id==='iv-find'){IV.q=x.value;$('iv-body').innerHTML=ivRows()} });
 addEventListener('change',e=>{ const x=e.target;
   if(x.dataset.date&&isDay(x.value)){ const id=x.dataset.date,o=dates()[id]; if(o===x.value) return; const same=SEQ.filter(i=>i!==id&&dates()[i]===x.value); const v=x.value; setPlan({...dates(),[id]:v},null,`${nm(id)} chuyển sang ${wdm(v)}.`); $('d-warn').textContent=same.length?`Ngày này đã có ${same.map(nm).join(', ')}.`:'' }
