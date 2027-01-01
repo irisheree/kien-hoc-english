@@ -1,149 +1,467 @@
-/* Kho Ngữ pháp & Ngân hàng câu hỏi cho Kiến Học English */
+/* Kho Ngữ pháp & Ngân hàng câu hỏi cho Kiến Học English (12 chuyên đề từ cơ bản đến nâng cao) */
 window.KH_NP = [
   {
     "id": "pos",
-    "title": "Từ loại, Cụm danh từ & Mạo từ (Parts of Speech & Articles)",
+    "title": "Từ loại & Trật tự từ trong câu dài (Parts of Speech & Word Order)",
     "lessons": [
       {
-        "t": "1. Vị trí từ loại & Cụm danh từ học thuật (Noun Phrases)",
+        "t": "1. 8 Từ loại cốt lõi & Cách nhận diện nhanh",
         "tag": "Cốt lõi",
-        "html": "<p><b>Trật tự chuẩn của cụm danh từ (Noun Phrase):</b> <code>Từ hạn định (Determiner) + Trạng từ (Adv) + Tính từ (Adj) + Danh từ phụ + Danh từ chính (Head Noun)</code></p>\n        <ul>\n          <li>VD: <i>a <b>significantly higher</b> proportion</i> · <i><b>rapidly growing</b> urban populations</i> · <i><b>government-funded</b> healthcare initiatives</i>.</li>\n          <li><b>Paraphrase bằng Danh từ hóa (Nominalization):</b> Đổi <code>V + Adv</code> thành <code>Adj + N</code> để câu gọn và tự nhiên hơn.<br>\n            VD: <i>Carbon emissions <b>rose sharply</b></i> → <i>There was a <b>sharp rise</b> in carbon emissions.</i></li>\n          <li><b>Tính từ ghép có số lượng (Compound Adjectives):</b> Danh từ trong tính từ ghép đứng trước danh từ chính luôn ở dạng <b>số ít</b> và có gạch nối: ✅ <i>a <b>five-year</b> plan</i>, <i>a <b>20-page</b> report</i> (❌ <s>a five-years plan</s>).</li>\n        </ul>\n        <p class=\"np-tip\"><b>⚠️ Bẫy vị trí từ loại:</b> Sau <code>a/an/the + Adj</code> luôn là <b>Danh từ</b>; giữa <code>be/become/seem/remain</code> và dấu chấm là <b>Tính từ</b> (VD: <i>remained <b>stable</b></i>, ❌ <s>remained stably</s>).</p>"
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Từ loại</th><th>Chức năng chính</th><th>Ví dụ &amp; Đuôi nhận diện</th></tr></thead>\n          <tbody>\n            <tr><td><b>Danh từ (Noun — N)</b></td><td>Chỉ người, vật, nơi chốn, ý tưởng (làm Chủ ngữ / Tân ngữ)</td><td><i>teacher, city, happiness</i> · đuôi <code>-tion, -ment, -ness, -ity, -er/-or</code></td></tr>\n            <tr><td><b>Động từ (Verb — V)</b></td><td>Chỉ hành động hoặc trạng thái (linh hồn của câu)</td><td><i>work, study, become, seem</i> · đuôi <code>-ize, -ify, -ate</code></td></tr>\n            <tr><td><b>Tính từ (Adjective — Adj)</b></td><td>Miêu tả cho <b>Danh từ</b> hoặc đi sau <code>be</code></td><td><i>happy, quiet, useful</i> · đuôi <code>-ful, -less, -ous, -al, -ive, -able</code></td></tr>\n            <tr><td><b>Trạng từ (Adverb — Adv)</b></td><td>Bổ nghĩa cho <b>Động từ, Tính từ, Trạng từ khác</b> hoặc cả câu</td><td><i>quickly, very, always, yesterday</i> · thường thêm <code>-ly</code> từ Adj</td></tr>\n            <tr><td><b>Đại từ (Pronoun)</b></td><td>Thay thế danh từ để tránh lặp</td><td><i>I, me, my, mine, myself, someone, this</i></td></tr>\n            <tr><td><b>Giới từ (Preposition)</b></td><td>Chỉ thời gian, nơi chốn, hướng đi (+ N / V-ing)</td><td><i>in, on, at, for, with, from, about, under</i></td></tr>\n            <tr><td><b>Liên từ (Conjunction)</b></td><td>Nối từ, cụm từ hoặc mệnh đề</td><td><i>and, but, or, so, because, although, when</i></td></tr>\n            <tr><td><b>Từ hạn định (Determiner)</b></td><td>Đứng đầu cụm danh từ để xác định</td><td><i>a, an, the, this, my, some, many, every</i></td></tr>\n          </tbody>\n        </table>"
       },
       {
-        "t": "2. Bẫy Danh từ không đếm được & Số ít/Số nhiều",
-        "tag": "Rất hay sai",
-        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Không đếm được (KHÔNG -s, KHÔNG a/an)</th><th>Bẫy dễ nhầm trong tiếng Anh</th></tr></thead>\n          <tbody>\n            <tr><td><code>research, evidence, information, advice, knowledge</code></td><td>❌ <s>a research / advices / informations</s> → ✅ <i>a piece of research / much evidence</i></td></tr>\n            <tr><td><code>equipment, furniture, machinery, infrastructure, luggage</code></td><td>❌ <s>modern equipments</s> → ✅ <i>modern equipment (chia động từ số ít)</i></td></tr>\n            <tr><td><code>traffic, pollution, legislation, accommodation, progress</code></td><td>❌ <s>a heavy traffic / many progresses</s> → ✅ <i>heavy traffic / significant progress</i></td></tr>\n            <tr><td><code>news, economics, mathematics, physics, politics</code></td><td>Có đuôi <code>-s</code> nhưng chia <b>số ít</b>: <i>The news <b>is</b> alarming.</i></td></tr>\n          </tbody>\n        </table>\n        <p class=\"np-tip\"><b>⚠️ Danh từ số nhiều bất quy tắc hay gặp:</b> <code>criterion → criteria</code> · <code>phenomenon → phenomena</code> · <code>analysis → analyses</code> · <code>datum → data</code> · <code>means / species / series</code> (số ít và số nhiều viết giống nhau).</p>"
+        "t": "2. Trật tự sắp xếp 1 câu tiếng Anh dài (SVOMPT)",
+        "tag": "Cực quan trọng",
+        "html": "<p>Khi viết hoặc nói một câu dài có nhiều thông tin, hãy sắp xếp theo công thức vàng <b><code>S + V + O + Manner + Place + Time</code></b>:</p>\n        <table class=\"np-tbl\">\n          <thead><tr><th>1. Ai? (S)</th><th>2. Làm gì? (V)</th><th>3. Cái gì? (O)</th><th>4. Như thế nào? (Manner)</th><th>5. Ở đâu? (Place)</th><th>6. Khi nào? (Time)</th></tr></thead>\n          <tbody>\n            <tr><td><b>Lan</b></td><td><b>practiced</b></td><td><b>her speech</b></td><td><b>carefully</b></td><td><b>in her room</b></td><td><b>last night.</b></td></tr>\n            <tr><td><b>They</b></td><td><b>played</b></td><td><b>football</b></td><td><b>enthusiastically</b></td><td><b>at the park</b></td><td><b>yesterday.</b></td></tr>\n          </tbody>\n        </table>\n        <p class=\"np-tip\"><b>⚠️ 2 quy tắc sống còn:</b><br>\n        • <b>Không chèn trạng từ vào giữa Động từ và Tân ngữ!</b> ❌ <s>I like very much coffee.</s> → ✅ <i>I like coffee very much.</i><br>\n        • Trạng từ chỉ <b>Thời gian</b> có thể đưa lên <b>đầu câu</b> (kèm dấu phẩy) để nhấn mạnh: ✅ <i><b>Yesterday,</b> they played football at the park.</i></p>"
       },
       {
-        "t": "3. Mạo từ A / AN / THE & Zero Article (Không dùng mạo từ)",
-        "tag": "Hay sai",
-        "html": "<ul>\n          <li><b><code>a / an</code> theo âm đọc (không theo chữ cái):</b> ✅ <i><b>an</b> hour, <b>an</b> honest person, <b>an</b> MBA</i> · ✅ <i><b>a</b> university, <b>a</b> European country, <b>a</b> one-way street</i>.</li>\n          <li><b>Zero Article (Không dùng <code>the</code>):</b> Danh từ số nhiều hoặc không đếm được khi nói <b>chung chung</b>.<br>\n            ✅ <i><b>Education</b> plays a vital role in <b>society</b>.</i> (❌ <s>The education... in the society</s>).</li>\n          <li><b>Dùng <code>the</code> khi xác định cụ thể:</b> có cụm <code>of</code>/mệnh đề quan hệ theo sau (<i><b>the</b> education system of Finland</i>), so sánh nhất (<i><b>the</b> most effective</i>), nhóm người (<i><b>the</b> elderly, <b>the</b> unemployed</i> — chia số nhiều!), tên nước có số nhiều/chính thể (<i><b>the</b> Netherlands, <b>the</b> Philippines, <b>the</b> UK, <b>the</b> UAE</i>).</li>\n        </ul>\n        <p class=\"np-tip\"><b>⚠️ Bẫy <code>most</code>:</b> <code>most + N</code> (hầu hết nói chung, không có <code>the</code>) vs. <code>most of the + N</code> (hầu hết trong nhóm cụ thể). ❌ <s>Most of students</s> → ✅ <i>Most students</i> / <i>Most of the students</i>.</p>"
+        "t": "3. Cách xếp nhiều từ trong 1 Cụm danh từ dài (Noun Phrase)",
+        "tag": "Cốt lõi",
+        "html": "<p>Trong câu dài, chủ ngữ hoặc tân ngữ thường không chỉ có 1 từ mà là cả <b>Cụm danh từ</b> theo thứ tự cố định:</p>\n        <p><b><code>Từ hạn định (Det) + Trạng từ (Adv) + Tính từ (Adj) + Danh từ phụ + DANH TỪ CHÍNH + Cụm giới từ</code></b></p>\n        <ul>\n          <li>VD: <i><b>a</b> (Det) + <b>really</b> (Adv) + <b>cozy</b> (Adj) + <b>coffee</b> (N phụ) + <b>shop</b> (N chính) + <b>near my office</b> (Cụm giới từ)</i>.</li>\n          <li><b>Lưu ý dịch ngược từ tiếng Việt:</b> Tiếng Việt nói <i>\"một quán cà phê rất ấm cúng\"</i> (Danh từ trước, Tính từ sau), tiếng Anh đặt <b>Tính từ TRƯỚC Danh từ</b>!</li>\n          <li><b>Tính từ ghép có số đếm:</b> Khi đứng trước danh từ, bỏ <code>-s</code> và thêm gạch nối → ✅ <i>a <b>ten-minute</b> walk</i> · <i>a <b>five-year-old</b> boy</i> (❌ <s>a ten-minutes walk</s>).</li>\n        </ul>"
       },
       {
-        "t": "4. Ngoại động từ vs. Nội động từ (Tránh lỗi bị động & giới từ)",
-        "tag": "Hay sai",
-        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Nhóm động từ</th><th>Quy tắc sống còn</th><th>Ví dụ hay thi tiếng Anh</th></tr></thead>\n          <tbody>\n            <tr><td><b>Nội động từ (Intransitive)</b></td><td><b>Cấm</b> chia bị động &amp; không có tân ngữ trực tiếp</td><td><code>happen, occur, exist, emerge, rise, fall, decline, deteriorate, consist of, belong to</code></td></tr>\n            <tr><td><b>Ngoại động từ (Transitive)</b></td><td>Bắt buộc có tân ngữ, <b>không</b> thêm giới từ thừa</td><td><code>discuss (❌ about), emphasize (❌ on), mention (❌ about), reach (❌ to), enter (❌ into a room), comprise (❌ of), address, affect</code></td></tr>\n          </tbody>\n        </table>\n        <p class=\"np-tip\"><b>⚠️ Cặp động từ kinh điển hay nhầm:</b> <code>rise – rose – risen</code> (tự tăng, nội ĐT) vs. <code>raise – raised – raised</code> (nâng cái gì lên, ngoại ĐT) · <code>lie – lay – lain</code> (nằm) vs. <code>lay – laid – laid</code> (đặt/đẻ).</p>"
+        "t": "4. Trật tự nhiều Tính từ đứng liền nhau (OSASCOMP) & -ed / -ing",
+        "tag": "Hay thi",
+        "html": "<p>Khi có từ 2 tính từ trở lên cùng đứng trước 1 danh từ, xếp theo quy tắc <b>OSASCOMP</b> (<i>Ý kiến đi trước, Sự thật/Chất liệu sát danh từ nhất</i>):</p>\n        <p><code>1. Opinion (ý kiến) → 2. Size (kích cỡ) → 3. Age (tuổi) → 4. Shape (hình dáng) → 5. Color (màu) → 6. Origin (xuất xứ) → 7. Material (chất liệu) → 8. Purpose (mục đích) + NOUN</code></p>\n        <ul>\n          <li>VD: <i>a <b>beautiful</b> (O) <b>small</b> (S) <b>old</b> (A) <b>wooden</b> (M) <b>table</b></i>.</li>\n          <li>VD: <i>a <b>lovely</b> (O) <b>red</b> (C) <b>Japanese</b> (Or) <b>silk</b> (M) <b>dress</b></i>.</li>\n          <li><b>Tính từ đuôi <code>-ed</code> vs. <code>-ing</code>:</b> <code>-ed</code> = cảm xúc người cảm thấy (<i>I am <b>bored / tired / interested</b></i>) · <code>-ing</code> = tính chất sự việc gây ra cảm xúc (<i>The movie is <b>boring / tiring / interesting</b></i>).</li>\n        </ul>"
       },
       {
-        "t": "5. Tính từ vs. Trạng từ & Cặp từ dễ gây nhiễu (Confusables)",
+        "t": "5. Vị trí của Trạng từ trong câu (Tần suất, Cách thức, Mức độ)",
+        "tag": "Rất hay nhầm",
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Loại trạng từ</th><th>Vị trí chuẩn</th><th>Ví dụ</th></tr></thead>\n          <tbody>\n            <tr><td><b>Tần suất</b><br>(<i>always, usually, often, never</i>)</td><td><b>TRƯỚC</b> động từ thường, <b>SAU</b> <code>be</code> và trợ động từ</td><td><i>She <b>always drinks</b> tea.</i><br><i>He <b>is never</b> late.</i> · <i>I <b>have never</b> been there.</i></td></tr>\n            <tr><td><b>Mức độ</b><br>(<i>very, really, quite, extremely, enough</i>)</td><td>Đứng <b>TRƯỚC</b> Adj/Adv (riêng <b><code>enough</code> đứng SAU</b> Adj/Adv!)</td><td><i>It's <b>extremely hot</b>.</i><br><i>He isn't <b>tall enough</b>.</i> (❌ <s>enough tall</s>)</td></tr>\n            <tr><td><b>Cách thức</b><br>(<i>quickly, well, carefully</i>)</td><td>Sau động từ (hoặc sau tân ngữ)</td><td><i>She speaks English <b>fluently</b>.</i></td></tr>\n          </tbody>\n        </table>\n        <p class=\"np-tip\"><b>⚠️ Bẫy <code>Linking Verbs</code> (be, become, seem, look, feel, smell, taste, remain):</b> Sau các động từ nối này dùng <b>Tính từ</b>, KHÔNG dùng Trạng từ! → ✅ <i>The soup smells <b>delicious</b>.</i> (❌ <s>deliciously</s>).</p>"
+      },
+      {
+        "t": "6. Bẫy từ loại dễ nhầm: Hard/Hardly, Late/Lately, Affect/Effect, Rise/Raise",
         "tag": "Nâng cao",
-        "html": "<ul>\n          <li><b>Tính từ <code>-ed</code> vs. <code>-ing</code>:</b> <code>-ed</code> chỉ cảm xúc chủ thể chịu tác động (<i>consumers are <b>concerned</b></i>); <code>-ing</code> chỉ bản chất sự vật (<i>a <b>concerning</b> trend</i>).</li>\n          <li><b>Trạng từ có 2 dạng khác nghĩa:</b> <code>hard</code> (chăm chỉ/mạnh) ≠ <code>hardly</code> (hầu như không) · <code>late</code> (muộn) ≠ <code>lately</code> (gần đây) · <code>near</code> (gần) ≠ <code>nearly</code> (gần như) · <code>high</code> (cao vật lý) ≠ <code>highly</code> (rất, mức độ cao).</li>\n          <li><b>Cặp từ hay bẫy Word Form:</b> <code>affect</code> (V) ≠ <code>effect</code> (N) · <code>economic</code> (thuộc kinh tế) ≠ <code>economical</code> (tiết kiệm) · <code>historic</code> (mang tính lịch sử) ≠ <code>historical</code> (thuộc về lịch sử) · <code>considerable</code> (đáng kể) ≠ <code>considerate</code> (chu đáo) · <code>continual</code> (lặp đi lặp lại ngắt quãng) ≠ <code>continuous</code> (liên tục không ngừng).</li>\n        </ul>"
-      },
-      {
-        "t": "6. Giới từ học thuật & Sau giới từ luôn là N / V-ing",
-        "tag": "tiếng Anh",
-        "html": "<ul>\n          <li><b>Sau mọi giới từ (kể cả <code>to</code> trong cụm cố định) phải là <code>N / V-ing</code>:</b> <code>lead to + V-ing</code> · <code>contribute to + V-ing</code> · <code>be dedicated/committed to + V-ing</code> · <code>be accustomed/used to + V-ing</code> · <code>object to + V-ing</code> · <code>in addition to + V-ing</code>.</li>\n          <li><b>Collocations giới từ hay thi:</b> <code>impact/effect <b>on</b></code> · <code>solution/approach/access <b>to</b></code> · <code>demand/need/reason <b>for</b></code> · <code>increase/decline/rise <b>in</b></code> · <code>result <b>in</b></code> (gây ra) vs. <code>result <b>from</b></code> (bắt nguồn từ).</li>\n        </ul>"
+        "html": "<ul>\n          <li><b>Tính từ = Trạng từ (KHÔNG thêm -ly):</b> <code>fast, hard, late, early</code> (<i>He runs <b>fast</b></i>, ❌ <s>fastly</s>).</li>\n          <li><b>Thêm <code>-ly</code> bị đổi nghĩa hoàn toàn:</b> <code>hard</code> (chăm chỉ) ≠ <code>hardly</code> (hầu như không) · <code>late</code> (muộn) ≠ <code>lately</code> (gần đây) · <code>near</code> (gần) ≠ <code>nearly</code> (gần như).</li>\n          <li><b>Cặp từ hay nhầm loại:</b> <code>affect</code> (V: tác động) ≠ <code>effect</code> (N: tác động) · <code>advise</code> (V) ≠ <code>advice</code> (N) · <code>rise</code> (nội ĐT: tự tăng) ≠ <code>raise</code> (ngoại ĐT: nâng lên).</li>\n          <li><b>Ngoại động từ KHÔNG thêm giới từ thừa:</b> <code>discuss</code> (❌ <i>about</i>), <code>enter</code> (❌ <i>into a room</i>), <code>marry</code> (❌ <i>with</i>), <code>reach</code> (❌ <i>to</i>).</li>\n        </ul>"
       }
     ],
     "exercises": [
       {
         "id": "pos_001",
         "type": "mc",
-        "q": "Prolonged exposure to urban noise can adversely ___ residents' sleep quality.",
+        "q": "In the sentence \"She speaks English very fluently\", what part of speech is \"fluently\"?",
         "opts": [
-          "effect",
-          "affect",
-          "effective",
-          "affection"
+          "Noun",
+          "Adjective",
+          "Adverb",
+          "Verb"
         ],
-        "ans": 1,
-        "exp": "Sau modal \"can\" + trạng từ \"adversely\" cần động từ → affect (tác động). \"effect\" là danh từ."
+        "ans": 2,
+        "exp": "\"fluently\" bổ nghĩa cho động từ \"speaks\" → Trạng từ (Adverb)."
       },
       {
         "id": "pos_002",
         "type": "mc",
-        "q": "Switching to public transit is far more ___ than commuting by private car every day.",
+        "q": "My brother bought a ___ yesterday.",
         "opts": [
-          "economic",
-          "economical",
-          "economy",
-          "economically"
+          "car new red",
+          "red new car",
+          "new red car",
+          "car red new"
         ],
-        "ans": 1,
-        "exp": "\"economical\" = tiết kiệm chi phí/nhiên liệu; \"economic\" = thuộc về nền kinh tế."
+        "ans": 2,
+        "exp": "Tính từ đứng TRƯỚC danh từ, và Age (new) đứng trước Color (red) → new red car."
       },
       {
         "id": "pos_003",
         "type": "mc",
-        "q": "The government faces severe ___ challenges following the global recession.",
+        "q": "That jazz concert was really ___ — I enjoyed every minute.",
         "opts": [
-          "economical",
-          "economic",
-          "economize",
-          "economics"
+          "amaze",
+          "amazed",
+          "amazing",
+          "amazingly"
         ],
-        "ans": 1,
-        "exp": "\"economic challenges\" = thách thức về kinh tế (không dùng economical)."
+        "ans": 2,
+        "exp": "Miêu tả tính chất của buổi hòa nhạc (gây ấn tượng) → tính từ đuôi -ing (amazing)."
       },
       {
         "id": "pos_004",
         "type": "mc",
-        "q": "The city invested a ___ amount of funding in flood prevention.",
+        "q": "After walking ten kilometers in the sun, all the hikers felt ___.",
         "opts": [
-          "considerate",
-          "considerable",
-          "considering",
-          "consideration"
+          "exhaust",
+          "exhausting",
+          "exhausted",
+          "exhaustion"
         ],
-        "ans": 1,
-        "exp": "\"considerable\" = đáng kể, lớn; \"considerate\" = chu đáo, biết nghĩ cho người khác."
+        "ans": 2,
+        "exp": "Cảm xúc/trạng thái của con người sau động từ nối \"felt\" → exhausted."
       },
       {
         "id": "pos_005",
         "type": "mc",
-        "q": "Despite the ___ efforts of conservationists, wetland habitats remain under threat.",
+        "q": "The soup my mom made smells ___!",
         "opts": [
-          "continuously",
-          "continual",
-          "continuity",
-          "continue"
+          "wonderfully",
+          "wonderful",
+          "wonder",
+          "wondering"
         ],
         "ans": 1,
-        "exp": "Trước danh từ \"efforts\" cần tính từ → continual (liên tục/lặp đi lặp lại)."
+        "exp": "\"smell\" là động từ nối (linking verb) → theo sau là Tính từ (wonderful), không dùng trạng từ."
       },
       {
         "id": "pos_006",
         "type": "mc",
-        "q": "The signing of the Paris Agreement was a ___ milestone in climate diplomacy.",
+        "q": "We need to make a ___ before Friday afternoon.",
         "opts": [
-          "historical",
-          "historic",
-          "historian",
-          "history"
+          "decide",
+          "decisive",
+          "decision",
+          "decidedly"
         ],
-        "ans": 1,
-        "exp": "\"historic\" = mang ý nghĩa lịch sử quan trọng; \"historical\" = liên quan đến sử học/quá khứ."
+        "ans": 2,
+        "exp": "Sau mạo từ \"a\" cần Danh từ → decision."
       },
       {
         "id": "pos_007",
         "type": "mc",
-        "q": "Unemployment rates remained ___ throughout the third quarter despite inflation.",
+        "q": "He drives too ___ on wet roads, which makes me nervous.",
         "opts": [
-          "stably",
-          "stability",
-          "stable",
-          "stabilize"
+          "fastly",
+          "fast",
+          "fasterly",
+          "fastness"
         ],
-        "ans": 2,
-        "exp": "Sau động từ nối \"remain\" bắt buộc dùng tính từ → remained stable."
+        "ans": 1,
+        "exp": "\"fast\" vừa là tính từ vừa là trạng từ (KHÔNG có từ \"fastly\")."
       },
       {
         "id": "pos_008",
         "type": "mc",
-        "q": "Electric vehicles have become ___ popular among younger urban commuters.",
+        "q": "Minh is a very ___ student; he checks every detail twice.",
         "opts": [
-          "high",
-          "highly",
-          "height",
-          "heighten"
+          "care",
+          "carefully",
+          "careful",
+          "careless"
         ],
-        "ans": 1,
-        "exp": "Bổ nghĩa mức độ cho tính từ \"popular\" dùng trạng từ \"highly\" (= rất), không dùng \"high\"."
+        "ans": 2,
+        "exp": "Trước danh từ \"student\" cần Tính từ → careful."
       },
       {
         "id": "pos_009",
         "type": "mc",
-        "q": "There has been ___ any investment in rural rail networks over the past decade.",
+        "q": "Please read the instructions ___ before assembling the chair.",
+        "opts": [
+          "careful",
+          "care",
+          "carefully",
+          "carefulness"
+        ],
+        "ans": 2,
+        "exp": "Bổ nghĩa cho động từ \"read\" cần Trạng từ → carefully."
+      },
+      {
+        "id": "pos_010",
+        "type": "mc",
+        "q": "Is the coffee ___ for you to drink yet?",
+        "opts": [
+          "enough cool",
+          "cool enough",
+          "coolly enough",
+          "enough coolly"
+        ],
+        "ans": 1,
+        "exp": "\"enough\" đứng SAU tính từ/trạng từ → cool enough."
+      },
+      {
+        "id": "pos_011",
+        "type": "fill",
+        "q": "The movie was so (bore) ___ that half the audience fell asleep.",
+        "hint": "Tính chất của bộ phim (-ed / -ing)",
+        "ans": [
+          "boring"
+        ],
+        "exp": "Tính chất sự vật → boring."
+      },
+      {
+        "id": "pos_012",
+        "type": "fill",
+        "q": "I was really (surprise) ___ to see my old teacher at the airport.",
+        "hint": "Cảm xúc của người (-ed / -ing)",
+        "ans": [
+          "surprised"
+        ],
+        "exp": "Cảm xúc con người → surprised."
+      },
+      {
+        "id": "pos_013",
+        "type": "fill",
+        "q": "She plays the piano very (good / well) ___.",
+        "hint": "Trạng từ của \"good\"",
+        "ans": [
+          "well"
+        ],
+        "exp": "Bổ nghĩa cho động từ \"plays\" dùng trạng từ \"well\"."
+      },
+      {
+        "id": "pos_014",
+        "type": "fill",
+        "q": "This box isn't big ___ to hold all my winter coats. (1 từ)",
+        "hint": "Đứng sau tính từ \"big\"",
+        "ans": [
+          "enough"
+        ],
+        "exp": "Adj + enough → big enough."
+      },
+      {
+        "id": "pos_015",
+        "type": "fill",
+        "q": "Good communication is essential for a (success) ___ team.",
+        "hint": "Tính từ của \"success\"",
+        "ans": [
+          "successful"
+        ],
+        "exp": "Trước danh từ \"team\" cần tính từ → successful."
+      },
+      {
+        "id": "pos_016",
+        "type": "mc",
+        "q": "Choose the sentence with the CORRECT word order:",
+        "opts": [
+          "I like very much Italian food.",
+          "I very much like Italian food too much.",
+          "I like Italian food very much.",
+          "Very much I like Italian food."
+        ],
+        "ans": 2,
+        "exp": "Không chèn trạng từ \"very much\" vào giữa động từ \"like\" và tân ngữ \"Italian food\" → I like Italian food very much."
+      },
+      {
+        "id": "pos_017",
+        "type": "mc",
+        "q": "Choose the sentence with the CORRECT order (Manner – Place – Time):",
+        "opts": [
+          "She sang at the party last night beautifully.",
+          "She sang beautifully at the party last night.",
+          "She beautifully sang last night at the party.",
+          "She sang last night beautifully at the party."
+        ],
+        "ans": 1,
+        "exp": "Thứ tự chuẩn trong câu dài: V + Manner (beautifully) + Place (at the party) + Time (last night)."
+      },
+      {
+        "id": "pos_018",
+        "type": "mc",
+        "q": "Which sentence places the adverb of frequency CORRECTLY?",
+        "opts": [
+          "He drinks always coffee in the morning.",
+          "He always is late for Monday meetings.",
+          "She has never visited Da Nang before.",
+          "They don't go usually out on weekdays."
+        ],
+        "ans": 2,
+        "exp": "Trạng từ tần suất đứng TRƯỚC ĐT thường (\"always drinks\"), SAU be (\"is always\"), và SAU trợ ĐT (\"has never visited\")."
+      },
+      {
+        "id": "pos_019",
+        "type": "mc",
+        "q": "We stayed in a ___ cottage by the lake.",
+        "opts": [
+          "wooden small charming",
+          "charming small wooden",
+          "small wooden charming",
+          "wooden charming small"
+        ],
+        "ans": 1,
+        "exp": "OSASCOMP: Opinion (charming) → Size (small) → Material (wooden)."
+      },
+      {
+        "id": "pos_020",
+        "type": "mc",
+        "q": "She wore a ___ scarf to the wedding.",
+        "opts": [
+          "silk long Italian blue",
+          "long blue Italian silk",
+          "Italian long blue silk",
+          "blue long silk Italian"
+        ],
+        "ans": 1,
+        "exp": "OSASCOMP: Size (long) → Color (blue) → Origin (Italian) → Material (silk)."
+      },
+      {
+        "id": "pos_021",
+        "type": "mc",
+        "q": "Choose the CORRECT long sentence:",
+        "opts": [
+          "My dad reads every morning the newspaper in the garden.",
+          "My dad reads the newspaper in the garden every morning.",
+          "My dad in the garden reads the newspaper every morning.",
+          "My dad reads the newspaper every morning in the garden quietly."
+        ],
+        "ans": 1,
+        "exp": "SVOPT: S (My dad) + V (reads) + O (the newspaper) + Place (in the garden) + Time (every morning)."
+      },
+      {
+        "id": "pos_022",
+        "type": "mc",
+        "q": "It's only a ___ from my apartment to the subway station.",
+        "opts": [
+          "ten-minutes walk",
+          "ten-minute walk",
+          "walk ten-minute",
+          "ten-minute's walk"
+        ],
+        "ans": 1,
+        "exp": "Tính từ ghép có số đếm đứng trước danh từ luôn ở số ít: a ten-minute walk."
+      },
+      {
+        "id": "pos_023",
+        "type": "mc",
+        "q": "The hotel offered us a ___ with a balcony overlooking the sea.",
+        "opts": [
+          "room really spacious",
+          "really spacious room",
+          "spacious really room",
+          "really room spacious"
+        ],
+        "ans": 1,
+        "exp": "Trật tự cụm danh từ: Det (a) + Adv (really) + Adj (spacious) + N (room)."
+      },
+      {
+        "id": "pos_024",
+        "type": "mc",
+        "q": "Look at the sentence: \"They quickly finished the report at the office before noon.\" Which order is used?",
+        "opts": [
+          "S + Adv(Manner) + V + O + Place + Time",
+          "S + V + Time + Place + O",
+          "S + Place + V + O + Time",
+          "S + O + V + Place + Time"
+        ],
+        "ans": 0,
+        "exp": "Trạng từ cách thức ngắn (quickly) có thể đặt trước V; sau O là Place (at the office) rồi đến Time (before noon)."
+      },
+      {
+        "id": "pos_025",
+        "type": "mc",
+        "q": "He bought an ___ watch at the flea market.",
+        "opts": [
+          "Swiss old expensive",
+          "expensive old Swiss",
+          "old Swiss expensive",
+          "Swiss expensive old"
+        ],
+        "ans": 1,
+        "exp": "OSASCOMP: Opinion (expensive) → Age (old) → Origin (Swiss)."
+      },
+      {
+        "id": "pos_026",
+        "type": "mc",
+        "q": "Which sentence is WRONG?",
+        "opts": [
+          "Yesterday, we met our cousins at the airport.",
+          "We met our cousins at the airport yesterday.",
+          "We met yesterday our cousins at the airport.",
+          "We happily greeted our cousins at the airport."
+        ],
+        "ans": 2,
+        "exp": "C chèn \"yesterday\" vào giữa động từ \"met\" và tân ngữ \"our cousins\" → sai trật tự từ!"
+      },
+      {
+        "id": "pos_027",
+        "type": "mc",
+        "q": "The children are ___ to sit still during a three-hour ceremony.",
+        "opts": [
+          "too young",
+          "young too",
+          "enough young",
+          "very enough young"
+        ],
+        "ans": 0,
+        "exp": "\"too\" đứng TRƯỚC tính từ → too young to V1."
+      },
+      {
+        "id": "pos_028",
+        "type": "mc",
+        "q": "My aunt has a ___ dog that greets every neighbor.",
+        "opts": [
+          "golden friendly big",
+          "friendly big golden",
+          "big friendly golden",
+          "golden big friendly"
+        ],
+        "ans": 1,
+        "exp": "OSASCOMP: Opinion (friendly) → Size (big) → Color (golden)."
+      },
+      {
+        "id": "pos_029",
+        "type": "mc",
+        "q": "She remained ___ even when the flight was canceled twice.",
+        "opts": [
+          "calmly",
+          "calm",
+          "calmness",
+          "calmingly"
+        ],
+        "ans": 1,
+        "exp": "\"remain\" là động từ nối (linking verb) → remain + Adj (remained calm)."
+      },
+      {
+        "id": "pos_030",
+        "type": "fill",
+        "q": "Sắp xếp cụm danh từ: (leather / black / new / a / jacket) → a ___ jacket. (gõ 3 tính từ theo đúng thứ tự)",
+        "hint": "Age → Color → Material",
+        "ans": [
+          "new black leather"
+        ],
+        "exp": "Age (new) → Color (black) → Material (leather)."
+      },
+      {
+        "id": "pos_031",
+        "type": "fill",
+        "q": "Sắp xếp cụm từ: (the library / studied / quietly / in) → She ___ for three hours.",
+        "hint": "V + Manner + Place",
+        "ans": [
+          "studied quietly in the library"
+        ],
+        "exp": "V (studied) + Manner (quietly) + Place (in the library)."
+      },
+      {
+        "id": "pos_032",
+        "type": "fill",
+        "q": "They booked a (three-day / three-days) ___ tour of Ha Long Bay.",
+        "hint": "Tính từ ghép đứng trước danh từ \"tour\"",
+        "ans": [
+          "three-day"
+        ],
+        "exp": "Tính từ ghép có số đếm luôn bỏ -s → three-day."
+      },
+      {
+        "id": "pos_033",
+        "type": "fill",
+        "q": "Chèn \"usually\" vào đúng chỗ: \"He ___ (be) ___ home by 7 PM.\" → gõ cụm 2 từ đúng:",
+        "hint": "Trạng từ tần suất đứng SAU động từ \"be\"",
+        "ans": [
+          "is usually"
+        ],
+        "exp": "He is usually home by 7 PM."
+      },
+      {
+        "id": "pos_034",
+        "type": "fill",
+        "q": "Chèn \"often\" vào đúng chỗ: \"We ___ (eat) ___ lunch together.\" → gõ cụm 2 từ đúng:",
+        "hint": "Trạng từ tần suất đứng TRƯỚC động từ thường",
+        "ans": [
+          "often eat"
+        ],
+        "exp": "We often eat lunch together."
+      },
+      {
+        "id": "pos_035",
+        "type": "fill",
+        "q": "The coffee tastes (bitter / bitterly) ___ because I forgot to add milk.",
+        "hint": "\"taste\" là động từ nối",
+        "ans": [
+          "bitter"
+        ],
+        "exp": "Linking verb \"taste\" + Adj → tastes bitter."
+      },
+      {
+        "id": "pos_036",
+        "type": "mc",
+        "q": "I could ___ hear what she was saying because the café was so noisy.",
         "opts": [
           "hard",
           "hardly",
@@ -151,412 +469,64 @@ window.KH_NP = [
           "hardness"
         ],
         "ans": 1,
-        "exp": "\"hardly any\" = hầu như không có chút nào (khác \"hard\" = chăm chỉ/khó)."
-      },
-      {
-        "id": "pos_010",
-        "type": "mc",
-        "q": "The proposal proved ___ in reducing peak-hour congestion.",
-        "opts": [
-          "effectively",
-          "effect",
-          "effective",
-          "effectiveness"
-        ],
-        "ans": 2,
-        "exp": "\"prove + Adj\" (tỏ ra như thế nào) là linking verb → proved effective."
-      },
-      {
-        "id": "pos_011",
-        "type": "fill",
-        "q": "Rapid urbanization has had a profound (affect / effect) ___ on local ecosystems.",
-        "hint": "Sau \"a profound\" cần Danh từ",
-        "ans": [
-          "effect"
-        ],
-        "exp": "Cụm \"have an effect on\" cần danh từ → effect."
-      },
-      {
-        "id": "pos_012",
-        "type": "fill",
-        "q": "The municipal council launched a (five-year / five-years) ___ infrastructure overhaul.",
-        "hint": "Tính từ ghép có số lượng đứng trước danh từ",
-        "ans": [
-          "five-year"
-        ],
-        "exp": "Tính từ ghép đứng trước danh từ luôn ở dạng số ít → five-year."
-      },
-      {
-        "id": "pos_013",
-        "type": "fill",
-        "q": "Many parents are deeply (concern) ___ about excessive screen time among toddlers.",
-        "hint": "Tính từ chỉ cảm xúc (-ed/-ing)",
-        "ans": [
-          "concerned"
-        ],
-        "exp": "Cảm xúc của con người → concerned (about)."
-      },
-      {
-        "id": "pos_014",
-        "type": "fill",
-        "q": "The rapid (expand) ___ of e-commerce has reshaped traditional retail.",
-        "hint": "Danh từ hóa động từ expand",
-        "ans": [
-          "expansion"
-        ],
-        "exp": "Sau \"The rapid\" cần danh từ → expansion."
-      },
-      {
-        "id": "pos_015",
-        "type": "fill",
-        "q": "Have you noticed any changes in air quality (late / lately) ___?",
-        "hint": "Trạng từ nghĩa là \"gần đây\"",
-        "ans": [
-          "lately"
-        ],
-        "exp": "\"lately\" = gần đây (dùng với Hiện tại hoàn thành); \"late\" = muộn."
-      },
-      {
-        "id": "pos_016",
-        "type": "mc",
-        "q": "There is still insufficient ___ to support the claim that this supplement boosts memory.",
-        "opts": [
-          "evidences",
-          "an evidence",
-          "evidence",
-          "many evidence"
-        ],
-        "ans": 2,
-        "exp": "\"evidence\" là danh từ không đếm được → không dùng a/an, không thêm -s."
-      },
-      {
-        "id": "pos_017",
-        "type": "mc",
-        "q": "The laboratory recently purchased state-of-the-art ___ for genetic sequencing.",
-        "opts": [
-          "equipments",
-          "an equipment",
-          "equipment",
-          "many equipments"
-        ],
-        "ans": 2,
-        "exp": "\"equipment\" không đếm được → không có dạng số nhiều \"equipments\"."
-      },
-      {
-        "id": "pos_018",
-        "type": "mc",
-        "q": "Several strict ___ must be met before a candidate is awarded the fellowship.",
-        "opts": [
-          "criterion",
-          "criterions",
-          "criteria",
-          "a criteria"
-        ],
-        "ans": 2,
-        "exp": "\"Several\" + danh từ số nhiều → số nhiều của \"criterion\" là \"criteria\"."
-      },
-      {
-        "id": "pos_019",
-        "type": "mc",
-        "q": "Extreme weather ___ such as heat domes have become increasingly frequent.",
-        "opts": [
-          "phenomenon",
-          "phenomenons",
-          "phenomena",
-          "a phenomenon"
-        ],
-        "ans": 2,
-        "exp": "Động từ \"have become\" số nhiều → dùng dạng số nhiều \"phenomena\" (số ít: phenomenon)."
-      },
-      {
-        "id": "pos_020",
-        "type": "mc",
-        "q": "Which sentence is grammatically CORRECT?",
-        "opts": [
-          "She gave me very useful advices.",
-          "We made a great progress on the draft.",
-          "The university provides affordable accommodation for postgraduates.",
-          "Heavy traffics delayed the commuters."
-        ],
-        "ans": 2,
-        "exp": "\"accommodation\" không đếm được và dùng đúng; advice/progress/traffic đều không đếm được nên 3 câu kia sai."
-      },
-      {
-        "id": "pos_021",
-        "type": "mc",
-        "q": "Recent ___ conducted by economists suggests a slowdown in consumer spending.",
-        "opts": [
-          "researches",
-          "a research",
-          "research",
-          "many research"
-        ],
-        "ans": 2,
-        "exp": "\"research\" là danh từ không đếm được, chia động từ số ít (\"suggests\")."
-      },
-      {
-        "id": "pos_022",
-        "type": "mc",
-        "q": "Public transport is an effective ___ of reducing urban carbon footprints.",
-        "opts": [
-          "mean",
-          "means",
-          "meaning",
-          "meant"
-        ],
-        "ans": 1,
-        "exp": "\"a means of\" (một phương tiện/cách thức) luôn có \"-s\" ngay cả ở số ít."
-      },
-      {
-        "id": "pos_023",
-        "type": "mc",
-        "q": "The ___ regarding the merger was leaked to the press yesterday.",
-        "opts": [
-          "news",
-          "new",
-          "news items",
-          "informations"
-        ],
-        "ans": 0,
-        "exp": "Động từ số ít \"was leaked\" → \"news\" (không đếm được, luôn đi với động từ số ít)."
-      },
-      {
-        "id": "pos_024",
-        "type": "fill",
-        "q": "Only one (criterion / criteria) ___ was used to rank the applicants.",
-        "hint": "Số ít của criteria",
-        "ans": [
-          "criterion"
-        ],
-        "exp": "\"Only one\" + danh từ số ít → criterion."
-      },
-      {
-        "id": "pos_025",
-        "type": "fill",
-        "q": "Two independent (analysis) ___ confirmed the presence of microplastics.",
-        "hint": "Số nhiều bất quy tắc của analysis",
-        "ans": [
-          "analyses"
-        ],
-        "exp": "analysis → analyses (giống crisis → crises, thesis → theses)."
-      },
-      {
-        "id": "pos_026",
-        "type": "fill",
-        "q": "Over 40 endangered (species) ___ inhabit this coastal reserve.",
-        "hint": "Dạng số nhiều của species",
-        "ans": [
-          "species"
-        ],
-        "exp": "\"species\" giữ nguyên hình thức ở cả số ít và số nhiều."
-      },
-      {
-        "id": "pos_027",
-        "type": "fill",
-        "q": "The committee introduced strict new (legislation / legislations) ___ on data privacy.",
-        "hint": "Danh từ không đếm được",
-        "ans": [
-          "legislation"
-        ],
-        "exp": "\"legislation\" (luật pháp) là danh từ không đếm được."
-      },
-      {
-        "id": "pos_028",
-        "type": "mc",
-        "q": "___ higher education should be accessible regardless of socioeconomic background.",
-        "opts": [
-          "The",
-          "A",
-          "An",
-          "Ø (no article)"
-        ],
-        "ans": 3,
-        "exp": "Nói về \"giáo dục đại học\" nói chung (danh từ không đếm được) → không dùng mạo từ (zero article)."
-      },
-      {
-        "id": "pos_029",
-        "type": "mc",
-        "q": "___ higher education system in Germany is largely tuition-free.",
-        "opts": [
-          "Ø (no article)",
-          "The",
-          "A",
-          "An"
-        ],
-        "ans": 1,
-        "exp": "Đã xác định cụ thể (\"in Germany\") → dùng \"The\"."
-      },
-      {
-        "id": "pos_030",
-        "type": "mc",
-        "q": "She earned ___ MBA from ___ European business school.",
-        "opts": [
-          "a / an",
-          "an / a",
-          "an / an",
-          "a / a"
-        ],
-        "ans": 1,
-        "exp": "MBA đọc /em-bi-ei/ (nguyên âm) → an MBA; European đọc /jʊə.../ (phụ âm /j/) → a European."
-      },
-      {
-        "id": "pos_031",
-        "type": "mc",
-        "q": "Governments ought to allocate more resources to ___ elderly.",
-        "opts": [
-          "an",
-          "Ø (no article)",
-          "the",
-          "a"
-        ],
-        "ans": 2,
-        "exp": "\"the + Adj\" (the elderly, the poor, the unemployed) chỉ một nhóm người trong xã hội."
-      },
-      {
-        "id": "pos_032",
-        "type": "mc",
-        "q": "___ Netherlands has invested heavily in cycling infrastructure.",
-        "opts": [
-          "Ø (no article)",
-          "A",
-          "The",
-          "An"
-        ],
-        "ans": 2,
-        "exp": "Tên quốc gia ở dạng số nhiều (the Netherlands, the Philippines) bắt buộc dùng \"The\"."
-      },
-      {
-        "id": "pos_033",
-        "type": "mc",
-        "q": "___ students surveyed preferred hybrid learning to fully online courses.",
-        "opts": [
-          "Most of",
-          "The most of",
-          "Most of the",
-          "Almost"
-        ],
-        "ans": 2,
-        "exp": "Nhóm sinh viên cụ thể (\"surveyed\") → \"Most of the + N\" (không nói \"Most of students\")."
-      },
-      {
-        "id": "pos_034",
-        "type": "mc",
-        "q": "___ modern consumers prioritize convenience over brand loyalty.",
-        "opts": [
-          "The most",
-          "Most of",
-          "Most",
-          "Almost of"
-        ],
-        "ans": 2,
-        "exp": "Nói chung chung \"hầu hết người tiêu dùng hiện đại\" → Most + N số nhiều."
-      },
-      {
-        "id": "pos_035",
-        "type": "mc",
-        "q": "He gave ___ honest assessment of the project's flaws during ___ one-hour briefing.",
-        "opts": [
-          "a / a",
-          "an / an",
-          "an / a",
-          "a / an"
-        ],
-        "ans": 2,
-        "exp": "\"honest\" câm âm h (/ˈɒnɪst/) → an honest; \"one-hour\" đọc /wʌn/ (phụ âm /w/) → a one-hour."
-      },
-      {
-        "id": "pos_036",
-        "type": "mc",
-        "q": "Which sentence uses articles CORRECTLY?",
-        "opts": [
-          "The nature must be protected from the pollution.",
-          "Nature must be protected from pollution.",
-          "A nature must be protected from a pollution.",
-          "Nature must be protected from the pollutions."
-        ],
-        "ans": 1,
-        "exp": "\"Nature\" và \"pollution\" dùng theo nghĩa khái quát → đều dùng zero article."
+        "exp": "\"hardly\" = hầu như không (khác \"hard\" = chăm chỉ/mạnh)."
       },
       {
         "id": "pos_037",
         "type": "mc",
-        "q": "___ Amazon rainforest produces a significant share of ___ world's oxygen.",
+        "q": "Lack of sleep can seriously ___ your concentration at work.",
         "opts": [
-          "Ø / the",
-          "The / the",
-          "The / Ø",
-          "An / a"
+          "effect",
+          "affect",
+          "effective",
+          "affection"
         ],
         "ans": 1,
-        "exp": "Tên sông/rừng/dãy núi (the Amazon) và thực thể duy nhất (the world's) đều dùng \"the\"."
+        "exp": "Sau \"can seriously\" cần Động từ → affect (tác động)."
       },
       {
         "id": "pos_038",
-        "type": "fill",
-        "q": "It is ___ unique opportunity to collaborate with leading researchers. (a / an / the)",
-        "hint": "Chú ý phát âm của \"unique\" (/juː.../)",
-        "ans": [
-          "a"
+        "type": "mc",
+        "q": "Switching to LED bulbs is much more ___ in the long run.",
+        "opts": [
+          "economic",
+          "economical",
+          "economy",
+          "economically"
         ],
-        "exp": "\"unique\" bắt đầu bằng âm phụ âm /j/ → a unique opportunity."
+        "ans": 1,
+        "exp": "\"economical\" = tiết kiệm chi phí/điện; \"economic\" = thuộc về nền kinh tế."
       },
       {
         "id": "pos_039",
-        "type": "fill",
-        "q": "___ unemployed often struggle to re-enter the workforce after age 50. (A / An / The)",
-        "hint": "Chỉ nhóm người thất nghiệp",
-        "ans": [
-          "The"
+        "type": "mc",
+        "q": "We need to ___ the new schedule before sending it to the team.",
+        "opts": [
+          "discuss about",
+          "discuss",
+          "discuss on",
+          "discussion"
         ],
-        "exp": "The + Adj → The unemployed."
+        "ans": 1,
+        "exp": "\"discuss\" là ngoại động từ → KHÔNG thêm \"about\" (discuss + O trực tiếp)."
       },
       {
         "id": "pos_040",
-        "type": "fill",
-        "q": "She took ___ undergraduate degree in economics before moving to ___ UK. (điền 2 từ cách nhau bằng dấu cách)",
-        "hint": "undergraduate (/ʌ/) và tên nước có chính thể",
-        "ans": [
-          "an the"
+        "type": "mc",
+        "q": "Food prices have ___ noticeably since last winter.",
+        "opts": [
+          "raised",
+          "risen",
+          "been risen",
+          "rose"
         ],
-        "exp": "an undergraduate (nguyên âm /ʌ/) · the UK (tên nước có United/Kingdom)."
+        "ans": 1,
+        "exp": "Không có tân ngữ → nội động từ \"rise\" (rise – rose – risen) → have risen."
       },
       {
         "id": "pos_041",
-        "type": "fill",
-        "q": "He waited for half ___ hour before the interview began. (a / an / the)",
-        "hint": "\"hour\" có âm h câm",
-        "ans": [
-          "an"
-        ],
-        "exp": "half an hour (/aʊər/)."
-      },
-      {
-        "id": "pos_042",
-        "type": "fill",
-        "q": "___ Philippines consists of more than 7,000 islands. (A / The / -)",
-        "hint": "Tên quốc gia dạng số nhiều",
-        "ans": [
-          "The"
-        ],
-        "exp": "The Philippines (quần đảo/số nhiều)."
-      },
-      {
-        "id": "pos_043",
         "type": "mc",
-        "q": "Between 2010 and 2020, housing prices in coastal cities ___ sharply.",
-        "opts": [
-          "were risen",
-          "raised",
-          "rose",
-          "were raised"
-        ],
-        "ans": 2,
-        "exp": "\"rise\" (tự tăng) là nội động từ, không chia bị động và không dùng \"raise\" khi thiếu tân ngữ."
-      },
-      {
-        "id": "pos_044",
-        "type": "mc",
-        "q": "The central bank decided to ___ interest rates to curb inflation.",
+        "q": "Could you please ___ your hand if you have a question?",
         "opts": [
           "rise",
           "raise",
@@ -564,959 +534,1393 @@ window.KH_NP = [
           "risen"
         ],
         "ans": 1,
-        "exp": "Có tân ngữ \"interest rates\" → dùng ngoại động từ \"raise\" (nâng lên)."
+        "exp": "Có tân ngữ \"your hand\" → ngoại động từ \"raise\"."
+      },
+      {
+        "id": "pos_042",
+        "type": "mc",
+        "q": "Have you seen any good movies ___?",
+        "opts": [
+          "late",
+          "lately",
+          "later",
+          "latest"
+        ],
+        "ans": 1,
+        "exp": "\"lately\" = gần đây (đi với Hiện tại hoàn thành); \"late\" = muộn."
+      },
+      {
+        "id": "pos_043",
+        "type": "mc",
+        "q": "She is ___ respected by her colleagues for her honesty.",
+        "opts": [
+          "high",
+          "highly",
+          "height",
+          "higher"
+        ],
+        "ans": 1,
+        "exp": "\"highly respected\" = được kính trọng rất cao (\"highly\" chỉ mức độ, \"high\" chỉ độ cao vật lý)."
+      },
+      {
+        "id": "pos_044",
+        "type": "mc",
+        "q": "Which sentence has a word-order or preposition ERROR?",
+        "opts": [
+          "She entered the meeting room quietly.",
+          "He married his college sweetheart in 2019.",
+          "We discussed about our travel plans over dinner.",
+          "The train reached Hanoi at 6 AM."
+        ],
+        "ans": 2,
+        "exp": "\"discuss\" không đi với \"about\" → sửa thành \"discussed our travel plans\"."
       },
       {
         "id": "pos_045",
         "type": "mc",
-        "q": "A sudden power outage ___ during the peak of the summer heatwave.",
+        "q": "I ___ missed the last bus — I caught it with only ten seconds to spare!",
         "opts": [
-          "was occurred",
-          "was happened",
-          "occurred",
-          "has been occurred"
+          "near",
+          "nearly",
+          "nearer",
+          "nearby"
         ],
-        "ans": 2,
-        "exp": "\"occur / happen\" là nội động từ → tuyệt đối không chia bị động."
+        "ans": 1,
+        "exp": "\"nearly\" = suýt nữa, gần như (khác \"near\" = gần về khoảng cách)."
       },
       {
         "id": "pos_046",
-        "type": "mc",
-        "q": "In this essay, I will ___ the main causes of youth unemployment.",
-        "opts": [
-          "discuss about",
-          "discuss",
-          "discuss on",
-          "be discussed"
+        "type": "fill",
+        "q": "Noise pollution has a negative (affect / effect) ___ on sleep quality.",
+        "hint": "Sau \"a negative\" cần Danh từ",
+        "ans": [
+          "effect"
         ],
-        "ans": 1,
-        "exp": "\"discuss\" là ngoại động từ → discuss + O trực tiếp (KHÔNG dùng \"discuss about\")."
+        "exp": "have an effect on → danh từ \"effect\"."
       },
       {
         "id": "pos_047",
-        "type": "mc",
-        "q": "The report ___ the urgent need for renewable energy subsidies.",
-        "opts": [
-          "emphasizes on",
-          "emphasizes about",
-          "emphasizes",
-          "is emphasized"
+        "type": "fill",
+        "q": "Sửa lỗi: \"She speaks very well English.\" → viết lại cụm 3 từ đúng sau \"speaks\":",
+        "hint": "Đưa tân ngữ lên trước trạng từ",
+        "ans": [
+          "English very well"
         ],
-        "ans": 2,
-        "exp": "\"emphasize\" là ngoại động từ → KHÔNG thêm \"on\" (khác với \"put emphasis on\")."
+        "exp": "speaks English very well."
       },
       {
         "id": "pos_048",
-        "type": "mc",
-        "q": "The new curriculum ___ four core modules and two electives.",
-        "opts": [
-          "comprises of",
-          "is comprised",
-          "comprises",
-          "consists"
+        "type": "fill",
+        "q": "He worked very (hard / hardly) ___ all semester to earn that scholarship.",
+        "hint": "\"chăm chỉ\" không thêm -ly",
+        "ans": [
+          "hard"
         ],
-        "ans": 2,
-        "exp": "\"comprise + O\" (KHÔNG có \"of\"); \"consist of + O\" (bắt buộc có \"of\")."
+        "exp": "work hard = làm việc chăm chỉ."
       },
       {
         "id": "pos_049",
-        "type": "mc",
-        "q": "Excessive reliance on private vehicles contributes directly ___ urban air pollution.",
-        "opts": [
-          "for",
-          "to",
-          "in",
-          "with"
+        "type": "fill",
+        "q": "My doctor (advise / advice) ___ me to cut down on sugary drinks. (chia quá khứ đơn)",
+        "hint": "Động từ là \"advise\" (có chữ s)",
+        "ans": [
+          "advised"
         ],
-        "ans": 1,
-        "exp": "Cụm cố định: contribute to + N/V-ing."
+        "exp": "advise (V) → advised; advice là Danh từ."
       },
       {
         "id": "pos_050",
-        "type": "mc",
-        "q": "The charity is dedicated to ___ literacy rates in remote provinces.",
-        "opts": [
-          "improve",
-          "improved",
-          "improving",
-          "improvement of"
-        ],
-        "ans": 2,
-        "exp": "\"be dedicated to\" có \"to\" là giới từ → theo sau là V-ing (improving)."
-      },
-      {
-        "id": "pos_051",
-        "type": "mc",
-        "q": "Many residents initially objected to ___ a highway through the historic district.",
-        "opts": [
-          "build",
-          "building",
-          "built",
-          "be built"
-        ],
-        "ans": 1,
-        "exp": "\"object to\" + V-ing → objected to building."
-      },
-      {
-        "id": "pos_052",
-        "type": "mc",
-        "q": "Chronic sleep deprivation often ___ reduced cognitive performance.",
-        "opts": [
-          "results from",
-          "results in",
-          "leads from",
-          "causes to"
-        ],
-        "ans": 1,
-        "exp": "\"result in\" = dẫn đến (nguyên nhân → kết quả); \"result from\" = bắt nguồn từ (kết quả → nguyên nhân)."
-      },
-      {
-        "id": "pos_053",
-        "type": "mc",
-        "q": "The decline in bee populations partly ___ the overuse of chemical pesticides.",
-        "opts": [
-          "results in",
-          "results from",
-          "leads to",
-          "contributes to"
-        ],
-        "ans": 1,
-        "exp": "Suy giảm đàn ong BẮT NGUỒN TỪ việc lạm dụng thuốc trừ sâu → results from."
-      },
-      {
-        "id": "pos_054",
-        "type": "mc",
-        "q": "Which sentence contains a verb-preposition ERROR?",
-        "opts": [
-          "We must address the root causes of poverty.",
-          "She entered the conference hall quietly.",
-          "The panel reached to a unanimous decision.",
-          "The survey consists of twenty questions."
-        ],
-        "ans": 2,
-        "exp": "\"reach\" là ngoại động từ → \"reached a unanimous decision\" (KHÔNG dùng \"reached to\")."
-      },
-      {
-        "id": "pos_055",
         "type": "fill",
-        "q": "In addition to (reduce) ___ emissions, cycling improves cardiovascular health.",
-        "hint": "Sau giới từ \"to\" trong \"In addition to\"",
+        "q": "The restaurant is (close / closely) ___ monitored by health inspectors.",
+        "hint": "Trạng từ nghĩa là \"chặt chẽ / kỹ lưỡng\"",
         "ans": [
-          "reducing"
+          "closely"
         ],
-        "exp": "In addition to + V-ing → reducing."
-      },
-      {
-        "id": "pos_056",
-        "type": "fill",
-        "q": "Rural commuters often lack reliable access ___ high-speed internet. (giới từ)",
-        "hint": "access + giới từ gì?",
-        "ans": [
-          "to"
-        ],
-        "exp": "Collocation chuẩn: access to + N."
-      },
-      {
-        "id": "pos_057",
-        "type": "fill",
-        "q": "There was a sharp rise ___ renewable energy investment last year. (giới từ)",
-        "hint": "a rise / increase + giới từ + danh mục",
-        "ans": [
-          "in"
-        ],
-        "exp": "a rise/increase/decline IN + lĩnh vực (khác \"of\" đi với con số)."
-      },
-      {
-        "id": "pos_058",
-        "type": "fill",
-        "q": "The foundation laid / lay its plans carefully before launching the campaign. (chọn 1 từ đúng)",
-        "hint": "Quá khứ của \"lay\" (đặt/vạch ra, ngoại ĐT)",
-        "ans": [
-          "laid"
-        ],
-        "exp": "lay – laid – laid (có tân ngữ \"its plans\") → laid."
-      },
-      {
-        "id": "pos_059",
-        "type": "fill",
-        "q": "Many workers are not accustomed to (work) ___ overnight shifts.",
-        "hint": "be accustomed to + ?",
-        "ans": [
-          "working"
-        ],
-        "exp": "be accustomed to + V-ing → working."
-      },
-      {
-        "id": "pos_060",
-        "type": "fill",
-        "q": "Social media algorithms can have a major impact ___ adolescents' self-esteem. (giới từ)",
-        "hint": "impact / effect + giới từ gì?",
-        "ans": [
-          "on"
-        ],
-        "exp": "have an impact/effect ON + N."
+        "exp": "closely monitored = được giám sát chặt chẽ."
       }
     ]
   },
   {
-    "id": "tenses",
-    "title": "Các thì cốt lõi & Hòa hợp chủ – vị (Core Tenses & S–V Agreement)",
+    "id": "art",
+    "title": "Danh từ, Mạo từ (A/An/The) & Lượng từ (Nouns, Articles & Quantifiers)",
     "lessons": [
       {
-        "t": "1. Tổng quan các thì cốt lõi & Mốc thời gian",
+        "t": "1. Danh từ Đếm được vs. Không đếm được & Số nhiều",
         "tag": "Cốt lõi",
-        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Thì</th><th>Công thức</th><th>Cách dùng tiêu biểu</th></tr></thead>\n          <tbody>\n            <tr><td><b>Hiện tại đơn</b></td><td><code>S + V1 / V-s/es</code></td><td>Sự thật hiển nhiên, thói quen, lịch trình, mô tả quy trình</td></tr>\n            <tr><td><b>Quá khứ đơn</b></td><td><code>S + V2 / did not V1</code></td><td>Sự việc đã kết thúc tại mốc thời gian xác định trong quá khứ</td></tr>\n            <tr><td><b>Hiện tại hoàn thành</b></td><td><code>S + have/has + V3</code></td><td>Trải nghiệm, thay đổi kéo dài đến hiện tại hoặc còn kết quả — <i>xem bài chuyên sâu riêng</i></td></tr>\n            <tr><td><b>Tương lai / Dự đoán</b></td><td><code>will V1 / is projected to V1</code></td><td>Dự đoán, kế hoạch, dự báo xu hướng tương lai</td></tr>\n            <tr><td><b>Quá khứ hoàn thành &amp; Tương lai hoàn thành</b></td><td><code>had V3</code> · <code>will have V3</code></td><td>Mốc <code>By + năm quá khứ</code> (<i>By 2010, sales had doubled</i>) · <code>By + năm tương lai</code> (<i>By 2050, emissions will have fallen</i>)</td></tr>\n          </tbody>\n        </table>"
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Đếm được (Countable)</th><th>Không đếm được (Uncountable)</th></tr></thead>\n          <tbody>\n            <tr><td>Có dạng số ít &amp; số nhiều: <i>a book → two books</i></td><td><b>KHÔNG</b> thêm <code>-s</code>, <b>KHÔNG</b> dùng <code>a/an</code>, luôn chia ĐT <b>số ít</b></td></tr>\n            <tr><td>Số nhiều bất quy tắc hay gặp: <code>child → children</code> · <code>person → people</code> · <code>man/woman → men/women</code> · <code>foot → feet</code> · <code>tooth → teeth</code> · <code>mouse → mice</code> · <code>leaf → leaves</code></td><td>Hay sai nhất: <code>advice, information, news, furniture, luggage, equipment, homework, traffic, weather, money, water, research, progress</code></td></tr>\n          </tbody>\n        </table>\n        <p class=\"np-tip\"><b>⚠️ Muốn đếm danh từ không đếm được:</b> dùng đơn vị đi kèm → <i>a <b>piece of</b> advice/furniture/news</i> · <i>a <b>cup of</b> coffee</i> · <i>two <b>bottles of</b> water</i>.</p>"
       },
       {
-        "t": "2. Động từ trạng thái (Stative Verbs) — Cấm chia tiếp diễn",
-        "tag": "Bẫy hay sai",
-        "html": "<p>Các động từ chỉ trạng thái, sở hữu, giác quan, tư duy thường <b>không dùng ở thì tiếp diễn</b>: <code>know, believe, understand, consist of, belong to, own, seem, appear, contain, prefer, depend on, matter</code>.</p>\n        <ul>\n          <li>✅ <i>The course <b>consists</b> of six modules.</i> (❌ <s>is consisting</s>)</li>\n          <li><b>Ngoại lệ đổi nghĩa:</b>\n            <ul>\n              <li><code>think</code>: <i>I <b>think</b> it's fair</i> (quan điểm — tĩnh) vs. <i>I <b>am thinking</b> about moving</i> (đang cân nhắc — động).</li>\n              <li><code>have</code>: <i>She <b>has</b> two degrees</i> (sở hữu — tĩnh) vs. <i>They <b>are having</b> a debate</i> (đang trải qua — động).</li>\n              <li><code>see</code>: <i>I <b>see</b> your point</i> (hiểu — tĩnh) vs. <i>I <b>am seeing</b> my tutor tomorrow</i> (hẹn gặp — động).</li>\n            </ul>\n          </li>\n        </ul>"
+        "t": "2. Mạo từ A / AN (Dùng theo ÂM ĐỌC, không theo chữ cái!)",
+        "tag": "Cốt lõi",
+        "html": "<ul>\n          <li>Dùng <b><code>a / an</code></b> trước <b>danh từ đếm được số ít</b> khi nhắc đến lần đầu, nói chung 1 cái bất kỳ, hoặc nói nghề nghiệp (<i>She is <b>an</b> engineer</i>).</li>\n          <li><b><code>an</code></b> trước <b>âm nguyên âm</b> (/a, e, i, o, u/): <i>an apple, <b>an hour</b> (âm h câm), <b>an honest</b> person, <b>an MBA</b> (/em.../)</i>.</li>\n          <li><b><code>a</code></b> trước <b>âm phụ âm</b>: <i>a book, <b>a university</b> (/juː.../), <b>a European</b> city (/jʊə.../), <b>a one-way</b> street (/wʌn/)</i>.</li>\n        </ul>"
       },
       {
-        "t": "3. Phối hợp thì trong Mệnh đề thời gian (Time Clauses)",
-        "tag": "Hay sai",
-        "html": "<ul>\n          <li><b>Quy tắc vàng:</b> Trong mệnh đề thời gian bắt đầu bằng <code>when, until, as soon as, once, before, after, by the time</code> nói về tương lai, <b>tuyệt đối không dùng <code>will</code></b> — phải dùng <b>Hiện tại đơn</b> hoặc <b>Hiện tại hoàn thành</b>.<br>\n            ✅ <i>Once the new metro line <b>opens / has opened</b>, congestion <b>will decline</b>.</i> (❌ <s>Once it will open</s>).</li>\n          <li><b>Mốc <code>By + thời gian</code> / <code>By the time</code>:</b>\n            <ul>\n              <li><code>By 2015 / By the time + S + V2</code> → Mệnh đề chính chia <b>Quá khứ hoàn thành (had V3)</b>.</li>\n              <li><code>By 2040 / By the time + S + V1</code> → Mệnh đề chính chia <b>Tương lai hoàn thành (will have V3)</b>.</li>\n            </ul>\n          </li>\n        </ul>"
+        "t": "3. Mạo từ THE (Khi nào BẮT BUỘC dùng THE?)",
+        "tag": "Hay thi",
+        "html": "<ul>\n          <li><b>Đã nhắc đến trước đó hoặc cả hai đều biết:</b> <i>I bought a shirt. <b>The</b> shirt was on sale.</i> · <i>Please close <b>the</b> door.</i></li>\n          <li><b>Vật duy nhất:</b> <i><b>the</b> sun, <b>the</b> moon, <b>the</b> internet, <b>the</b> environment</i>.</li>\n          <li><b>So sánh nhất &amp; số thứ tự:</b> <i><b>the</b> best, <b>the</b> first, <b>the</b> only</i>.</li>\n          <li><b>Nhạc cụ &amp; Nhóm người (<code>the + Adj</code>):</b> <i>play <b>the</b> piano</i> · <i><b>the</b> elderly, <b>the</b> poor, <b>the</b> rich</i> (chia số nhiều!).</li>\n          <li><b>Địa danh đặc biệt:</b> sông, biển, đại dương, dãy núi (<i><b>the</b> Nile, <b>the</b> Pacific, <b>the</b> Alps</i>) và tên nước có số nhiều/chính thể (<i><b>the</b> US, <b>the</b> UK, <b>the</b> Philippines, <b>the</b> Netherlands</i>).</li>\n        </ul>"
       },
       {
-        "t": "4. Hòa hợp chủ – vị khi Chủ ngữ dài (Bẫy cực hay sai)",
-        "tag": "Rất hay thi",
-        "html": "<ul>\n          <li><b>Bỏ qua cụm giới từ chen giữa:</b> Động từ chia theo <b>danh từ trung tâm (Head Noun)</b> đứng TRƯỚC giới từ.<br>\n            VD: <i><b>The impact</b> of rising fuel prices on rural households <b>is</b> severe.</i> (Head noun = <i>impact</i>, số ít).</li>\n          <li><b>Cụm xen ngang (<code>along with, as well as, together with, accompanied by, in addition to</code>):</b> Động từ luôn chia theo <b>chủ ngữ đứng ĐẦU</b>.<br>\n            VD: <i><b>The CEO</b>, along with three senior managers, <b>was</b> questioned.</i></li>\n          <li><b>Chủ ngữ là V-ing hoặc Mệnh đề danh từ:</b> Luôn chia <b>số ít</b>.<br>\n            VD: <i><b>Investing</b> in renewable grids <b>creates</b> jobs.</i> · <i><b>What concerns</b> policymakers <b>is</b> rising debt.</i></li>\n        </ul>"
+        "t": "4. Zero Article (Khi nào KHÔNG dùng mạo từ?)",
+        "tag": "Rất hay nhầm",
+        "html": "<ul>\n          <li><b>Nói chung chung</b> với danh từ số nhiều hoặc không đếm được:<br>\n            ✅ <i><b>Dogs</b> are loyal pets.</i> · ✅ <i><b>Music</b> helps me relax.</i> (❌ <s>The dogs... / The music...</s>).</li>\n          <li><b>Bữa ăn, môn thể thao, môn học, ngôn ngữ:</b> <i>have breakfast, play tennis, study biology, speak French</i>.</li>\n          <li><b>Tên hầu hết quốc gia, thành phố, đường phố, núi đơn lẻ:</b> <i>Vietnam, Tokyo, Mount Fuji, Lake Geneva</i>.</li>\n          <li><b>Phương tiện sau <code>by</code>:</b> <i>by bus, by train, by plane</i> (nhưng: <i>on <b>the</b> bus, in <b>a</b> taxi</i>).</li>\n        </ul>"
       },
       {
-        "t": "5. Quy tắc đặc biệt: Neither/Either, The number of, Phần trăm & One of",
+        "t": "5. Lượng từ: Some/Any · Much/Many · Few/A few · Little/A little",
+        "tag": "Cực hay thi",
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Đi với N đếm được số nhiều</th><th>Đi với N không đếm được</th><th>Đi với CẢ HAI</th></tr></thead>\n          <tbody>\n            <tr><td><code>many</code> · <code>several</code> · <code>a few</code> (một vài — đủ dùng) · <code>few</code> (rất ít — gần như không)</td><td><code>much</code> · <code>a little</code> (một chút — đủ dùng) · <code>little</code> (rất ít — không đủ)</td><td><code>a lot of / lots of</code> · <code>some</code> (khẳng định &amp; lời mời) · <code>any</code> (phủ định &amp; câu hỏi) · <code>plenty of</code></td></tr>\n          </tbody>\n        </table>\n        <p class=\"np-tip\"><b>⚠️ Bẫy <code>some</code> trong câu hỏi:</b> Khi <b>mời / đề nghị lịch sự</b>, dùng <code>some</code> thay vì <code>any</code> → ✅ <i>Would you like <b>some</b> tea?</i> · <i>Could I have <b>some</b> water?</i></p>"
+      },
+      {
+        "t": "6. Bẫy nâng cao: Most vs. Most of the · Every vs. Each · Cả cặp số nhiều",
         "tag": "Nâng cao",
-        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Cấu trúc</th><th>Chia động từ</th><th>Ví dụ chuẩn</th></tr></thead>\n          <tbody>\n            <tr><td><code>The number of + N số nhiều</code></td><td><b>Số ít</b></td><td><i>The number of applicants <b>has</b> risen.</i></td></tr>\n            <tr><td><code>A number of + N số nhiều</code></td><td><b>Số nhiều</b></td><td><i>A number of applicants <b>have</b> withdrawn.</i></td></tr>\n            <tr><td><code>Either A or B / Neither A nor B / Not only A but also B</code></td><td>Theo <b>B (gần V nhất)</b></td><td><i>Neither the teacher nor <b>the students were</b> notified.</i></td></tr>\n            <tr><td><code>Each / Every / Neither of / Either of</code></td><td><b>Số ít</b></td><td><i>Each of the proposals <b>has</b> merit.</i></td></tr>\n            <tr><td><code>X% / Majority / Half / Most + of + N</code></td><td>Theo <b>N sau of</b></td><td><i>40% of <b>the budget goes</b>...</i> vs. <i>40% of <b>voters support</b>...</i></td></tr>\n            <tr><td><code>One of the + N số nhiều + who/that</code></td><td><b>Số nhiều</b> (nhưng <code><b>The only one</b> of...</code> → <b>Số ít</b>!)</td><td><i>She is one of the experts who <b>argue</b>...</i> vs. <i>She is the only one of the experts who <b>argues</b>...</i></td></tr>\n          </tbody>\n        </table>"
-      },
-      {
-        "t": "6. Cấu trúc dự báo tương lai & Phối hợp Quá khứ hoàn thành",
-        "tag": "Thực tế",
-        "html": "<ul>\n          <li>Khi nói về dự báo tương lai (VD: 2030, 2050), thay vì chỉ lặp lại <code>will</code>, hãy nâng cấp bằng các cấu trúc dự báo: <code>is projected to + V1</code> · <code>is forecast to + V1</code> · <code>is expected to + V1</code> · <code>is anticipated to + V1</code>.</li>\n          <li><b>Quá khứ đơn vs. Quá khứ hoàn thành:</b> <i>In 2005, enrollment stood at 1,000, whereas <b>by 2015</b> it <b>had tripled</b> to 3,000.</i></li>\n        </ul>"
+        "html": "<ul>\n          <li><b><code>most + N</code></b> (hầu hết nói chung) vs. <b><code>most of the + N</code></b> (hầu hết trong nhóm cụ thể):<br>\n            ✅ <i><b>Most</b> people like music.</i> · ✅ <i><b>Most of the</b> people in this room speak English.</i> (❌ <s>Most of people</s>).</li>\n          <li><b>Danh từ luôn ở dạng số nhiều (có 2 phần):</b> <code>glasses, scissors, trousers/pants, jeans, headphones</code> → đi với <code>are / a pair of</code>.</li>\n          <li><b>Danh từ số nhiều bất quy tắc học thuật:</b> <code>criterion → criteria</code> · <code>phenomenon → phenomena</code> · <code>analysis → analyses</code> · <code>species / means / series</code> (số ít = số nhiều).</li>\n        </ul>"
       }
     ],
     "exercises": [
       {
-        "id": "tn_001",
+        "id": "art_001",
         "type": "mc",
-        "q": "By 2018, the city's solar capacity ___ threefold compared with its 2008 level.",
+        "q": "My sister wants to become ___ architect after she graduates.",
         "opts": [
-          "tripled",
-          "has tripled",
-          "had tripled",
-          "was tripling"
+          "a",
+          "an",
+          "the",
+          "Ø (no article)"
+        ],
+        "ans": 1,
+        "exp": "Nói nghề nghiệp + \"architect\" bắt đầu bằng âm nguyên âm /ɑː/ → an architect."
+      },
+      {
+        "id": "art_002",
+        "type": "mc",
+        "q": "He waited for ___ hour in the rain before the taxi arrived.",
+        "opts": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "ans": 1,
+        "exp": "\"hour\" có âm h câm (/aʊər/) → an hour."
+      },
+      {
+        "id": "art_003",
+        "type": "mc",
+        "q": "She studies at ___ university in southern Germany.",
+        "opts": [
+          "a",
+          "an",
+          "the",
+          "Ø"
+        ],
+        "ans": 0,
+        "exp": "\"university\" đọc /juː.../ (bắt đầu bằng âm phụ âm /j/) → a university."
+      },
+      {
+        "id": "art_004",
+        "type": "mc",
+        "q": "Can you pass me ___ salt? It's right next to your plate.",
+        "opts": [
+          "a",
+          "an",
+          "the",
+          "Ø"
         ],
         "ans": 2,
-        "exp": "Mốc \"By + năm quá khứ (2018)\" nhấn mạnh sự hoàn tất trước thời điểm đó → Past Perfect (had tripled)."
+        "exp": "Cả người nói và người nghe đều biết rõ lọ muối cụ thể trên bàn → the salt."
       },
       {
-        "id": "tn_002",
+        "id": "art_005",
         "type": "mc",
-        "q": "By 2040, renewable sources ___ for over 60% of national electricity generation.",
+        "q": "___ coffee is one of Vietnam's most famous exports.",
         "opts": [
-          "account",
-          "will account",
-          "will have accounted",
-          "have accounted"
+          "A",
+          "An",
+          "The",
+          "Ø (no article)"
+        ],
+        "ans": 3,
+        "exp": "Nói về cà phê nói chung (danh từ không đếm được) → không dùng mạo từ."
+      },
+      {
+        "id": "art_006",
+        "type": "mc",
+        "q": "We usually have ___ breakfast at 7:00 AM before heading to work.",
+        "opts": [
+          "a",
+          "an",
+          "the",
+          "Ø (no article)"
+        ],
+        "ans": 3,
+        "exp": "Trước tên các bữa ăn nói chung (breakfast, lunch, dinner) không dùng mạo từ."
+      },
+      {
+        "id": "art_007",
+        "type": "mc",
+        "q": "She has been learning to play ___ violin since she was eight.",
+        "opts": [
+          "a",
+          "an",
+          "the",
+          "Ø"
         ],
         "ans": 2,
-        "exp": "\"By 2040\" (trước mốc tương lai) → Future Perfect (will have accounted)."
+        "exp": "Trước tên nhạc cụ dùng với \"play\" → play the violin."
       },
       {
-        "id": "tn_003",
+        "id": "art_008",
         "type": "mc",
-        "q": "Once the new desalination plant ___ operational, water shortages will ease considerably.",
+        "q": "My friends and I play ___ badminton every Sunday morning.",
         "opts": [
-          "will become",
-          "becomes",
-          "became",
-          "is becoming"
+          "a",
+          "the",
+          "an",
+          "Ø (no article)"
+        ],
+        "ans": 3,
+        "exp": "Trước tên môn thể thao KHÔNG dùng mạo từ → play badminton."
+      },
+      {
+        "id": "art_009",
+        "type": "mc",
+        "q": "Could you give me ___ advice on how to prepare for the interview?",
+        "opts": [
+          "an",
+          "some",
+          "many",
+          "a few"
         ],
         "ans": 1,
-        "exp": "Mệnh đề thời gian sau \"Once\" nói về tương lai dùng Hiện tại đơn (becomes), KHÔNG dùng \"will\"."
+        "exp": "\"advice\" là danh từ không đếm được → không dùng an/many/a few; dùng \"some\"."
       },
       {
-        "id": "tn_004",
+        "id": "art_010",
         "type": "mc",
-        "q": "By the time the rescue team ___ the village, the floodwaters had already receded.",
+        "q": "How ___ luggage are you taking on the flight to Bangkok?",
         "opts": [
-          "has reached",
-          "had reached",
-          "reached",
-          "was reaching"
+          "many",
+          "much",
+          "few",
+          "a lot"
+        ],
+        "ans": 1,
+        "exp": "\"luggage\" không đếm được → How much luggage."
+      },
+      {
+        "id": "art_011",
+        "type": "mc",
+        "q": "Would you like ___ orange juice with your pancakes?",
+        "opts": [
+          "any",
+          "some",
+          "many",
+          "a few"
+        ],
+        "ans": 1,
+        "exp": "Câu mời lịch sự (\"Would you like...\") dùng \"some\" thay vì \"any\"."
+      },
+      {
+        "id": "art_012",
+        "type": "mc",
+        "q": "There aren't ___ seats left in the front row.",
+        "opts": [
+          "some",
+          "any",
+          "much",
+          "little"
+        ],
+        "ans": 1,
+        "exp": "Câu phủ định + danh từ đếm được số nhiều → any."
+      },
+      {
+        "id": "art_013",
+        "type": "mc",
+        "q": "The airline lost all of our ___ during the layover in Doha.",
+        "opts": [
+          "luggages",
+          "luggage",
+          "a luggage",
+          "many luggage"
+        ],
+        "ans": 1,
+        "exp": "\"luggage\" không đếm được → không thêm -s."
+      },
+      {
+        "id": "art_014",
+        "type": "mc",
+        "q": "Do you go to work by ___ bus or by motorbike?",
+        "opts": [
+          "a",
+          "the",
+          "an",
+          "Ø (no article)"
+        ],
+        "ans": 3,
+        "exp": "Sau \"by\" chỉ phương tiện giao thông không dùng mạo từ → by bus."
+      },
+      {
+        "id": "art_015",
+        "type": "fill",
+        "q": "He is ___ honest colleague whom everyone trusts. (a / an)",
+        "hint": "\"honest\" câm âm h",
+        "ans": [
+          "an"
+        ],
+        "exp": "an honest colleague (/ˈɒnɪst/)."
+      },
+      {
+        "id": "art_016",
+        "type": "fill",
+        "q": "They live on ___ one-way street near the central market. (a / an)",
+        "hint": "\"one\" đọc /wʌn/",
+        "ans": [
+          "a"
+        ],
+        "exp": "a one-way street."
+      },
+      {
+        "id": "art_017",
+        "type": "fill",
+        "q": "The teacher gave us a lot of useful (information / informations) ___ about the exam.",
+        "hint": "Danh từ không đếm được",
+        "ans": [
+          "information"
+        ],
+        "exp": "\"information\" không có dạng số nhiều."
+      },
+      {
+        "id": "art_018",
+        "type": "fill",
+        "q": "How (much / many) ___ cups of coffee do you drink a day?",
+        "hint": "\"cups\" đếm được số nhiều",
+        "ans": [
+          "many"
+        ],
+        "exp": "How many cups..."
+      },
+      {
+        "id": "art_019",
+        "type": "fill",
+        "q": "I need to buy a new pair of (scissor / scissors) ___ for the kitchen.",
+        "hint": "Danh từ 2 phần luôn ở số nhiều",
+        "ans": [
+          "scissors"
+        ],
+        "exp": "a pair of scissors."
+      },
+      {
+        "id": "art_020",
+        "type": "fill",
+        "q": "___ sun rises in the east. (A / An / The)",
+        "hint": "Thực thể duy nhất",
+        "ans": [
+          "The"
+        ],
+        "exp": "The sun."
+      },
+      {
+        "id": "art_021",
+        "type": "mc",
+        "q": "Hurry up! We have very ___ time left before the train departs.",
+        "opts": [
+          "a little",
+          "little",
+          "few",
+          "a few"
+        ],
+        "ans": 1,
+        "exp": "\"time\" không đếm được + nghĩa tiêu cực (rất ít, gần như không đủ) → little."
+      },
+      {
+        "id": "art_022",
+        "type": "mc",
+        "q": "Don't worry, I still have ___ money left, so I can pay for dinner.",
+        "opts": [
+          "little",
+          "a little",
+          "few",
+          "a few"
+        ],
+        "ans": 1,
+        "exp": "\"money\" không đếm được + nghĩa tích cực (còn một ít, đủ trả) → a little."
+      },
+      {
+        "id": "art_023",
+        "type": "mc",
+        "q": "Sadly, ___ people attended the charity concert because of the heavy storm.",
+        "opts": [
+          "a few",
+          "few",
+          "little",
+          "a little"
+        ],
+        "ans": 1,
+        "exp": "\"Sadly\" báo nghĩa tiêu cực (rất ít người đến) + N đếm được → few."
+      },
+      {
+        "id": "art_024",
+        "type": "mc",
+        "q": "I've made ___ close friends since I moved to Da Nang last year.",
+        "opts": [
+          "few",
+          "a few",
+          "little",
+          "a little"
+        ],
+        "ans": 1,
+        "exp": "Nghĩa tích cực (đã kết được vài người bạn thân) + N đếm được → a few."
+      },
+      {
+        "id": "art_025",
+        "type": "mc",
+        "q": "___ music they played at the wedding was way too loud.",
+        "opts": [
+          "Ø (no article)",
+          "A",
+          "The",
+          "An"
         ],
         "ans": 2,
-        "exp": "Cấu trúc \"By the time + S + V2, S + had + V3\" → reached."
+        "exp": "Âm nhạc đã xác định cụ thể (\"they played at the wedding\") → The music."
       },
       {
-        "id": "tn_005",
+        "id": "art_026",
         "type": "mc",
-        "q": "The committee will not finalize the budget until all departments ___ their audits.",
+        "q": "We plan to visit ___ Philippines and ___ Japan next spring.",
         "opts": [
-          "will submit",
-          "have submitted",
-          "submitted",
-          "are submitting"
+          "Ø / Ø",
+          "the / Ø",
+          "the / the",
+          "Ø / the"
         ],
         "ans": 1,
-        "exp": "Sau \"until\" chỉ điều kiện hoàn tất ở tương lai → Hiện tại hoàn thành (have submitted) hoặc Hiện tại đơn."
+        "exp": "Tên nước dạng quần đảo/số nhiều dùng \"the\" (the Philippines); tên nước bình thường không dùng (Japan)."
       },
       {
-        "id": "tn_006",
+        "id": "art_027",
         "type": "mc",
-        "q": "At present, the curriculum ___ three compulsory modules and two electives.",
+        "q": "___ Mount Fansipan is the highest peak in Vietnam.",
         "opts": [
-          "is consisting of",
-          "consists of",
-          "has consisted",
-          "is consisted of"
+          "The",
+          "A",
+          "An",
+          "Ø (no article)"
         ],
-        "ans": 1,
-        "exp": "\"consist of\" là stative verb (không chia tiếp diễn) và là nội động từ (không chia bị động)."
+        "ans": 3,
+        "exp": "Tên một ngọn núi đơn lẻ KHÔNG dùng \"the\" (khác dãy núi: the Himalayas, the Alps)."
       },
       {
-        "id": "tn_007",
+        "id": "art_028",
         "type": "mc",
-        "q": "I ___ about switching careers lately, though I still ___ stability is important.",
+        "q": "The charity provides free meals for ___ homeless every winter.",
         "opts": [
-          "think / am believing",
-          "am thinking / believe",
-          "am thinking / am believing",
-          "think / believe"
-        ],
-        "ans": 1,
-        "exp": "\"think about\" (đang cân nhắc → dùng tiếp diễn: am thinking); \"believe\" (stative verb → believe)."
-      },
-      {
-        "id": "tn_008",
-        "type": "mc",
-        "q": "While the population of Town A grew steadily, that of Town B ___ throughout the 1990s.",
-        "opts": [
-          "has declined",
-          "declined",
-          "declines",
-          "had been declined"
-        ],
-        "ans": 1,
-        "exp": "Mốc quá khứ đã kết thúc (\"throughout the 1990s\") → Past Simple (declined)."
-      },
-      {
-        "id": "tn_009",
-        "type": "mc",
-        "q": "Electricity consumption ___ to surpass 500 terawatt-hours by the end of the decade.",
-        "opts": [
-          "projects",
-          "is projected",
-          "will projected",
-          "has projected"
-        ],
-        "ans": 1,
-        "exp": "Cấu trúc dự báo bị động trang trọng: is projected to + V1."
-      },
-      {
-        "id": "tn_010",
-        "type": "mc",
-        "q": "When the factory closed in 2012, it ___ over 800 local residents for three decades.",
-        "opts": [
-          "employed",
-          "has employed",
-          "had been employing",
-          "was employing"
+          "a",
+          "an",
+          "the",
+          "Ø"
         ],
         "ans": 2,
-        "exp": "Hành động kéo dài suốt 3 thập kỷ TRƯỚC mốc quá khứ 2012 → Past Perfect Continuous (had been employing)."
+        "exp": "\"the + Adj\" chỉ nhóm người trong xã hội → the homeless."
       },
       {
-        "id": "tn_011",
+        "id": "art_029",
         "type": "mc",
-        "q": "This rare manuscript ___ to the national archive since 1954.",
+        "q": "___ students in my class prefer studying in the morning.",
+        "opts": [
+          "Most of",
+          "Most of the",
+          "The most of",
+          "Almost"
+        ],
+        "ans": 1,
+        "exp": "Nhóm sinh viên xác định (\"in my class\") → Most of the students (không nói \"Most of students\")."
+      },
+      {
+        "id": "art_030",
+        "type": "mc",
+        "q": "___ teenagers spend at least two hours a day on their phones.",
+        "opts": [
+          "Most of",
+          "The most",
+          "Most",
+          "Almost of"
+        ],
+        "ans": 2,
+        "exp": "Nói chung chung \"hầu hết thanh thiếu niên\" → Most + N số nhiều."
+      },
+      {
+        "id": "art_031",
+        "type": "mc",
+        "q": "The news about the flight delay ___ everyone at the gate frustrated.",
+        "opts": [
+          "have made",
+          "has made",
+          "are making",
+          "were making"
+        ],
+        "ans": 1,
+        "exp": "\"news\" không đếm được, luôn chia động từ số ít → has made."
+      },
+      {
+        "id": "art_032",
+        "type": "mc",
+        "q": "We bought three new ___ of furniture for the living room.",
+        "opts": [
+          "furnitures",
+          "pieces",
+          "items of a",
+          "counts"
+        ],
+        "ans": 1,
+        "exp": "Đơn vị đếm của \"furniture\" là \"piece\" → three pieces of furniture."
+      },
+      {
+        "id": "art_033",
+        "type": "fill",
+        "q": "She speaks ___ little Spanish, enough to order food and ask for directions. (a / Ø)",
+        "hint": "Nghĩa tích cực \"một chút đủ dùng\"",
+        "ans": [
+          "a"
+        ],
+        "exp": "a little = một chút (đủ dùng)."
+      },
+      {
+        "id": "art_034",
+        "type": "fill",
+        "q": "___ Netherlands is famous for its cycling culture and tulips. (The / Ø)",
+        "hint": "Tên quốc gia dạng số nhiều",
+        "ans": [
+          "The"
+        ],
+        "exp": "The Netherlands."
+      },
+      {
+        "id": "art_035",
+        "type": "fill",
+        "q": "She earned ___ MBA before launching her own design studio. (a / an)",
+        "hint": "MBA đọc /em-bi-ei/",
+        "ans": [
+          "an"
+        ],
+        "exp": "an MBA."
+      },
+      {
+        "id": "art_036",
+        "type": "fill",
+        "q": "We crossed ___ Pacific Ocean on a 12-hour flight to San Francisco. (the / Ø)",
+        "hint": "Tên đại dương",
+        "ans": [
+          "the"
+        ],
+        "exp": "Tên đại dương/biển/sông bắt buộc dùng \"the\" → the Pacific Ocean."
+      },
+      {
+        "id": "art_037",
+        "type": "fill",
+        "q": "He has very (few / a few) ___ patience left after waiting in line for two hours? (chọn từ đúng: little / few)",
+        "hint": "\"patience\" không đếm được + nghĩa tiêu cực",
+        "ans": [
+          "little"
+        ],
+        "exp": "\"patience\" (sự kiên nhẫn) không đếm được → very little patience."
+      },
+      {
+        "id": "art_038",
+        "type": "fill",
+        "q": "My glasses (is / are) ___ on the kitchen counter.",
+        "hint": "\"glasses\" là danh từ 2 phần → số nhiều",
+        "ans": [
+          "are"
+        ],
+        "exp": "glasses luôn chia số nhiều → are."
+      },
+      {
+        "id": "art_039",
+        "type": "mc",
+        "q": "Which sentence is grammatically CORRECT?",
+        "opts": [
+          "She gave me a very good advice.",
+          "We made a rapid progress this month.",
+          "The modern equipment in this gym is very well maintained.",
+          "Heavy traffics made me miss the opening speech."
+        ],
+        "ans": 2,
+        "exp": "advice, progress, traffic đều không đếm được (không dùng a/an hay -s). C dùng \"equipment ... is\" chuẩn."
+      },
+      {
+        "id": "art_040",
+        "type": "mc",
+        "q": "What is the difference between \"He went to hospital\" and \"He went to THE hospital\" (in British English)?",
+        "opts": [
+          "No difference at all.",
+          "\"to hospital\" = nhập viện (làm bệnh nhân); \"to the hospital\" = đến thăm/có việc ở đó.",
+          "\"to the hospital\" means he is a doctor.",
+          "\"to hospital\" is grammatically wrong."
+        ],
+        "ans": 1,
+        "exp": "Với school, hospital, prison, church: KHÔNG \"the\" = dùng đúng mục đích chính (học sinh/bệnh nhân); CÓ \"the\" = đến thăm/tòa nhà cụ thể."
+      },
+      {
+        "id": "art_041",
+        "type": "mc",
+        "q": "Several strict ___ must be met to qualify for the scholarship.",
+        "opts": [
+          "criterion",
+          "criterions",
+          "criteria",
+          "a criteria"
+        ],
+        "ans": 2,
+        "exp": "Số nhiều bất quy tắc của \"criterion\" là \"criteria\"."
+      },
+      {
+        "id": "art_042",
+        "type": "mc",
+        "q": "The northern lights are a breathtaking natural ___.",
+        "opts": [
+          "phenomena",
+          "phenomenon",
+          "phenomenons",
+          "phenomenas"
+        ],
+        "ans": 1,
+        "exp": "Có \"a\" (số ít) → phenomenon (số nhiều là phenomena)."
+      },
+      {
+        "id": "art_043",
+        "type": "mc",
+        "q": "Cycling is an affordable ___ of getting around a crowded city.",
+        "opts": [
+          "mean",
+          "means",
+          "meaning",
+          "meant"
+        ],
+        "ans": 1,
+        "exp": "\"a means of\" (một phương tiện) luôn có \"-s\" ở cả số ít và số nhiều."
+      },
+      {
+        "id": "art_044",
+        "type": "mc",
+        "q": "Find the ERROR: \"Most of people in my neighborhood recycle plastic bottles.\"",
+        "opts": [
+          "Most of people",
+          "in my neighborhood",
+          "recycle",
+          "plastic bottles"
+        ],
+        "ans": 0,
+        "exp": "Phải dùng \"Most people\" hoặc \"Most of the people\" (cấm viết \"Most of people\")."
+      },
+      {
+        "id": "art_045",
+        "type": "mc",
+        "q": "___ European Union introduced new rules for smartphone chargers.",
+        "opts": [
+          "A",
+          "An",
+          "The",
+          "Ø"
+        ],
+        "ans": 2,
+        "exp": "Tên tổ chức/liên minh cụ thể (Union) dùng \"The\" → The European Union."
+      },
+      {
+        "id": "art_046",
+        "type": "mc",
+        "q": "There was ___ evidence to prove who had broken the window, so the case was closed.",
+        "opts": [
+          "a few",
+          "few",
+          "little",
+          "many"
+        ],
+        "ans": 2,
+        "exp": "\"evidence\" không đếm được + \"so the case was closed\" (không đủ bằng chứng) → little."
+      },
+      {
+        "id": "art_047",
+        "type": "fill",
+        "q": "Sửa lỗi: \"I have a lot of homeworks tonight.\" → gõ danh từ đúng:",
+        "hint": "homework không đếm được",
+        "ans": [
+          "homework"
+        ],
+        "exp": "Bỏ -s → homework."
+      },
+      {
+        "id": "art_048",
+        "type": "fill",
+        "q": "Over 30 endangered (species) ___ live in this national park.",
+        "hint": "Số nhiều của species",
+        "ans": [
+          "species"
+        ],
+        "exp": "species giữ nguyên ở số nhiều."
+      },
+      {
+        "id": "art_049",
+        "type": "fill",
+        "q": "___ rich should not ignore the struggles of ___ poor. (điền 2 từ giống nhau cách nhau dấu cách)",
+        "hint": "Nhóm người: ___ + Adj",
+        "ans": [
+          "The the"
+        ],
+        "exp": "The rich ... the poor."
+      },
+      {
+        "id": "art_050",
+        "type": "fill",
+        "q": "Two independent (analysis) ___ reached the exact same conclusion.",
+        "hint": "Số nhiều của analysis",
+        "ans": [
+          "analyses"
+        ],
+        "exp": "analysis → analyses."
+      }
+    ]
+  },
+  {
+    "id": "tense_basic",
+    "title": "Các thì Hiện tại & Quá khứ (Present & Past Tenses)",
+    "lessons": [
+      {
+        "t": "1. Hiện tại đơn (Present Simple)",
+        "tag": "Cốt lõi",
+        "html": "<p><b>Công thức:</b> <code>S + V1 / V-s/es</code> · Phủ định: <code>don't / doesn't + V1</code> · Hỏi: <code>Do / Does + S + V1?</code></p>\n        <ul>\n          <li><b>Cách dùng:</b> Thói quen lặp lại (<i>I <b>drink</b> coffee every morning</i>), sự thật hiển nhiên (<i>Water <b>boils</b> at 100°C</i>), lịch trình cố định (<i>The train <b>leaves</b> at 8 AM</i>).</li>\n          <li><b>Dấu hiệu:</b> <code>always, usually, often, sometimes, rarely, never, every day/week, once a month</code>.</li>\n          <li><b>Quy tắc thêm <code>-es</code> (ngôi 3 số ít he/she/it):</b> tận cùng <code>-o, -s, -x, -z, -ch, -sh</code> → thêm <code>-es</code> (<i>goes, watches</i>); phụ âm + <code>y</code> → <code>-ies</code> (<i>studies</i>).</li>\n        </ul>"
+      },
+      {
+        "t": "2. Hiện tại tiếp diễn (Present Continuous) & Động từ trạng thái",
+        "tag": "Hay nhầm",
+        "html": "<p><b>Công thức:</b> <code>S + am / is / are (+ not) + V-ing</code></p>\n        <ul>\n          <li><b>Cách dùng:</b> Đang xảy ra ngay lúc nói (<i>now, right now, at the moment, Look!</i>), tình huống tạm thời (<i>I'm staying with my aunt this week</i>), kế hoạch đã chốt lịch gần (<i>We're meeting at 6</i>).</li>\n          <li><b>Bẫy Động từ trạng thái (Stative Verbs — KHÔNG chia tiếp diễn):</b> <code>know, believe, understand, want, need, like, love, hate, own, belong, consist of, seem, contain</code>.<br>\n            ✅ <i>I <b>know</b> the answer.</i> (❌ <s>I am knowing</s>).</li>\n          <li><b>Ngoại lệ đổi nghĩa:</b> <i>I <b>think</b> it's great</i> (quan điểm) vs. <i>I <b>am thinking</b> about moving</i> (đang cân nhắc) · <i>She <b>has</b> a car</i> (sở hữu) vs. <i>She <b>is having</b> lunch</i> (đang ăn).</li>\n        </ul>"
+      },
+      {
+        "t": "3. Quá khứ đơn (Past Simple)",
+        "tag": "Cốt lõi",
+        "html": "<p><b>Công thức:</b> <code>S + V2 / V-ed</code> · Phủ định: <code>didn't + V1</code> · Hỏi: <code>Did + S + V1?</code> · Với <code>be</code>: <code>was / were</code></p>\n        <ul>\n          <li><b>Cách dùng:</b> Hành động đã xảy ra và <b>kết thúc hoàn toàn</b> tại 1 mốc thời gian trong quá khứ; chuỗi hành động kể chuyện liên tiếp.</li>\n          <li><b>Dấu hiệu:</b> <code>yesterday, last night/week/year, ... ago, in 2018, when I was a child</code>.</li>\n          <li><b>⚠️ Bẫy phổ biến:</b> Sau <code>did / didn't</code> động từ phải quay về <b>V1 nguyên mẫu</b>! ❌ <s>Did you went?</s> → ✅ <i>Did you <b>go</b>?</i></li>\n        </ul>"
+      },
+      {
+        "t": "4. Quá khứ tiếp diễn (Past Continuous) & WHEN vs. WHILE",
+        "tag": "Hay thi",
+        "html": "<p><b>Công thức:</b> <code>S + was / were (+ not) + V-ing</code></p>\n        <ul>\n          <li><b>Hành động đang diễn ra tại 1 giờ cụ thể trong quá khứ:</b> <i>At 9 PM last night, I <b>was studying</b>.</i></li>\n          <li><b>Hành động ĐANG diễn ra (QKTD) thì hành động khác XEN VÀO (QKĐ):</b><br>\n            ✅ <i>I <b>was cooking</b> dinner <b>when</b> the lights <b>went</b> out.</i><br>\n            ✅ <i><b>While</b> I <b>was walking</b> home, it <b>started</b> to rain.</i></li>\n          <li><b>Hai hành động diễn ra song song cùng lúc:</b> <i>While he <b>was driving</b>, she <b>was checking</b> the map.</i></li>\n        </ul>"
+      },
+      {
+        "t": "5. Quá khứ hoàn thành (Past Perfect — Quá khứ của quá khứ)",
+        "tag": "Quan trọng",
+        "html": "<p><b>Công thức:</b> <code>S + had (+ not) + V3</code></p>\n        <ul>\n          <li><b>Cách dùng:</b> Khi có <b>2 hành động trong quá khứ</b>, hành động xảy ra <b>TRƯỚC</b> chia <code>had + V3</code>, hành động xảy ra <b>SAU</b> chia Quá khứ đơn (<code>V2</code>).</li>\n          <li>VD: <i>When we arrived at the cinema, the movie <b>had already started</b>.</i> (Phim chiếu trước → chúng tôi mới tới).</li>\n          <li><b>Cấu trúc hay gặp:</b> <code>By the time + S + V2, S + had + V3</code> · <code>By + năm quá khứ (By 2015), S + had + V3</code> · <code>Before + V2, had V3</code> · <code>After + had V3, V2</code>.</li>\n        </ul>"
+      },
+      {
+        "t": "6. Bảng phân biệt nhanh & Used to (Thói quen quá khứ)",
+        "tag": "Tổng hợp",
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Tình huống</th><th>Chọn thì</th><th>Ví dụ</th></tr></thead>\n          <tbody>\n            <tr><td>Thói quen hiện tại vs. Đang làm lúc này</td><td>HTĐ vs. HTTD</td><td><i>She <b>works</b> in IT, but today she <b>is working</b> from a café.</i></td></tr>\n            <tr><td>Đang làm thì bị cắt ngang</td><td>QKTD + QKĐ</td><td><i>I <b>was sleeping</b> when my phone <b>rang</b>.</i></td></tr>\n            <tr><td>Xảy ra xong TRƯỚC 1 mốc quá khứ</td><td>QKHT + QKĐ</td><td><i>She <b>had left</b> before I <b>got</b> there.</i></td></tr>\n            <tr><td>Thói quen cũ nay không còn nữa</td><td><code>used to + V1</code></td><td><i>I <b>used to</b> hate coffee, but now I love it.</i> (Phủ định: <code>didn't use to</code>)</td></tr>\n          </tbody>\n        </table>"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "tb_001",
+        "type": "mc",
+        "q": "My sister usually ___ to work by train, but today she ___ her bike.",
+        "opts": [
+          "goes / rides",
+          "is going / rides",
+          "goes / is riding",
+          "went / is riding"
+        ],
+        "ans": 2,
+        "exp": "Thói quen (\"usually\") → Hiện tại đơn (goes); tạm thời hôm nay (\"today\") → Hiện tại tiếp diễn (is riding)."
+      },
+      {
+        "id": "tb_002",
+        "type": "mc",
+        "q": "Listen! Someone ___ the piano in the apartment upstairs.",
+        "opts": [
+          "plays",
+          "is playing",
+          "played",
+          "was playing"
+        ],
+        "ans": 1,
+        "exp": "\"Listen!\" báo hiệu hành động đang diễn ra ngay lúc nói → is playing."
+      },
+      {
+        "id": "tb_003",
+        "type": "mc",
+        "q": "Did you ___ the email I sent you last night?",
+        "opts": [
+          "saw",
+          "seen",
+          "see",
+          "seeing"
+        ],
+        "ans": 2,
+        "exp": "Sau trợ động từ \"Did\" luôn dùng động từ nguyên mẫu V1 → see."
+      },
+      {
+        "id": "tb_004",
+        "type": "mc",
+        "q": "Water ___ at 0 degrees Celsius.",
+        "opts": [
+          "is freezing",
+          "freezes",
+          "froze",
+          "was freezing"
+        ],
+        "ans": 1,
+        "exp": "Sự thật khoa học hiển nhiên → Hiện tại đơn (freezes)."
+      },
+      {
+        "id": "tb_005",
+        "type": "mc",
+        "q": "I ___ really sorry, I ___ what you mean right now.",
+        "opts": [
+          "am / am not understanding",
+          "am / don't understand",
+          "am being / don't understand",
+          "was / didn't understood"
+        ],
+        "ans": 1,
+        "exp": "\"understand\" là động từ trạng thái (stative verb) — không chia tiếp diễn → don't understand."
+      },
+      {
+        "id": "tb_006",
+        "type": "mc",
+        "q": "We ___ to Da Lat with my college friends two summers ago.",
+        "opts": [
+          "go",
+          "have gone",
+          "went",
+          "were going"
+        ],
+        "ans": 2,
+        "exp": "Có mốc quá khứ xác định \"two summers ago\" → Quá khứ đơn (went)."
+      },
+      {
+        "id": "tb_007",
+        "type": "mc",
+        "q": "He ___ eat spicy food when he was a kid, so he always ordered mild noodles.",
+        "opts": [
+          "didn't",
+          "wasn't",
+          "doesn't",
+          "didn't ate"
+        ],
+        "ans": 0,
+        "exp": "Phủ định quá khứ đơn của động từ thường \"eat\" → didn't eat."
+      },
+      {
+        "id": "tb_008",
+        "type": "mc",
+        "q": "What time ___ the museum open on Sundays?",
+        "opts": [
+          "is",
+          "do",
+          "does",
+          "did"
+        ],
+        "ans": 2,
+        "exp": "Lịch trình cố định + chủ ngữ số ít \"the museum\" → does."
+      },
+      {
+        "id": "tb_009",
+        "type": "mc",
+        "q": "This backpack ___ to my cousin; he left it here yesterday.",
         "opts": [
           "is belonging",
-          "has belonged",
-          "has been belonging",
-          "belonged"
+          "belongs",
+          "belong",
+          "was belonging"
         ],
         "ans": 1,
-        "exp": "\"belong\" là stative verb (không chia tiếp diễn) + \"since 1954\" → has belonged."
+        "exp": "\"belong\" là stative verb (không chia tiếp diễn) → belongs."
       },
       {
-        "id": "tn_012",
+        "id": "tb_010",
         "type": "mc",
-        "q": "As soon as the data ___ verified, the researchers will publish their findings.",
+        "q": "Where ___ you at 8 PM yesterday? I called twice!",
         "opts": [
-          "will be",
-          "are",
+          "did",
+          "was",
           "were",
-          "will have been"
-        ],
-        "ans": 1,
-        "exp": "Mệnh đề thời gian sau \"As soon as\" (tương lai) dùng Hiện tại đơn bị động → are verified (không dùng will)."
-      },
-      {
-        "id": "tn_013",
-        "type": "mc",
-        "q": "She was exhausted because she ___ on the architectural blueprint since dawn.",
-        "opts": [
-          "worked",
-          "has been working",
-          "had been working",
-          "was working"
+          "are"
         ],
         "ans": 2,
-        "exp": "Nguyên nhân kéo dài trước một thời điểm quá khứ (\"was exhausted\") → had been working."
+        "exp": "Quá khứ đơn của \"be\" đi với \"you\" → were."
       },
       {
-        "id": "tn_014",
+        "id": "tb_011",
         "type": "mc",
-        "q": "Between 2000 and 2010, coal usage fell, whereas gas consumption ___ a sharp rise.",
+        "q": "Right now, I ___ at my friend's place until my apartment is painted.",
         "opts": [
-          "has seen",
-          "saw",
-          "sees",
-          "was seen"
+          "stay",
+          "am staying",
+          "stayed",
+          "have stayed"
         ],
         "ans": 1,
-        "exp": "Giai đoạn quá khứ xác định (2000–2010) + chủ động (\"consumption saw a rise\") → saw."
+        "exp": "Tình huống tạm thời ở hiện tại → Hiện tại tiếp diễn (am staying)."
       },
       {
-        "id": "tn_015",
+        "id": "tb_012",
         "type": "mc",
-        "q": "By next June, the engineers ___ the underground tunnel for exactly five years.",
+        "q": "She ___ her keys on the table, grabbed her coat, and rushed out.",
         "opts": [
-          "will build",
-          "have been building",
-          "will have been building",
-          "are building"
+          "puts",
+          "put",
+          "was putting",
+          "putted"
         ],
-        "ans": 2,
-        "exp": "\"By next June\" + \"for five years\" nhấn mạnh quá trình kéo dài tới mốc tương lai → Future Perfect Continuous."
+        "ans": 1,
+        "exp": "Chuỗi hành động quá khứ liên tiếp (put – put – put) → put."
       },
       {
-        "id": "tn_016",
+        "id": "tb_013",
         "type": "fill",
-        "q": "By 2015, smartphone ownership (exceed) ___ 70% in all surveyed countries.",
-        "hint": "By + năm quá khứ → Quá khứ hoàn thành",
+        "q": "My dad (not / drink) ___ coffee after 4 PM because it keeps him awake.",
+        "hint": "Thói quen hiện tại đơn phủ định",
         "ans": [
-          "had exceeded"
+          "doesn't drink",
+          "does not drink"
         ],
-        "exp": "By 2015 → had exceeded."
+        "exp": "He/My dad + doesn't drink."
       },
       {
-        "id": "tn_017",
+        "id": "tb_014",
         "type": "fill",
-        "q": "By the time he retires in 2035, he (work) ___ at the hospital for 30 years.",
-        "hint": "Tương lai hoàn thành",
+        "q": "Shh! The baby (sleep) ___ in the next room.",
+        "hint": "Đang xảy ra lúc nói",
         "ans": [
-          "will have worked",
-          "will have been working"
+          "is sleeping"
         ],
-        "exp": "By the time + Hiện tại đơn → Tương lai hoàn thành (will have worked / will have been working)."
+        "exp": "Hiện tại tiếp diễn: is sleeping."
       },
       {
-        "id": "tn_018",
+        "id": "tb_015",
         "type": "fill",
-        "q": "We will begin the trial as soon as the ethics board (approve) ___ the protocol.",
-        "hint": "Mệnh đề thời gian tương lai — KHÔNG dùng will",
+        "q": "Yesterday evening, we (watch) ___ a great documentary about penguins.",
+        "hint": "Quá khứ đơn",
         "ans": [
-          "approves",
-          "has approved"
+          "watched"
         ],
-        "exp": "Sau \"as soon as\" dùng Hiện tại đơn (approves) hoặc Hiện tại hoàn thành (has approved)."
+        "exp": "Yesterday evening → watched."
       },
       {
-        "id": "tn_019",
+        "id": "tb_016",
         "type": "fill",
-        "q": "Global demand for lithium (forecast) ___ to quadruple over the next fifteen years.",
-        "hint": "Cấu trúc dự báo bị động hiện tại đơn (is + V3)",
+        "q": "I (not / buy) ___ that jacket last week because it was too expensive.",
+        "hint": "Quá khứ đơn phủ định",
         "ans": [
-          "is forecast",
-          "is forecasted"
+          "didn't buy",
+          "did not buy"
         ],
-        "exp": "is forecast to + V1 (forecast – forecast – forecast)."
+        "exp": "didn't + V1 → didn't buy."
       },
       {
-        "id": "tn_020",
+        "id": "tb_017",
         "type": "fill",
-        "q": "When I arrived at the venue, the keynote speaker (already / start) ___.",
-        "hint": "Xảy ra trước lúc tôi đến",
-        "ans": [
-          "had already started"
-        ],
-        "exp": "Quá khứ hoàn thành: had already started."
-      },
-      {
-        "id": "tn_021",
-        "type": "fill",
-        "q": "Right now, the board (have) ___ an emergency meeting to discuss the deficit.",
-        "hint": "\"have a meeting\" là hành động → chia tiếp diễn",
-        "ans": [
-          "is having"
-        ],
-        "exp": "\"have a meeting\" là dynamic verb → is having."
-      },
-      {
-        "id": "tn_022",
-        "type": "fill",
-        "q": "That parcel (contain) ___ fragile laboratory instruments, so handle it carefully.",
+        "q": "This box (contain) ___ old family photos from the 1990s.",
         "hint": "Stative verb → Hiện tại đơn",
         "ans": [
           "contains"
         ],
-        "exp": "\"contain\" là stative verb → contains."
+        "exp": "contain không chia tiếp diễn → contains."
       },
       {
-        "id": "tn_023",
+        "id": "tb_018",
+        "type": "fill",
+        "q": "___ (you / enjoy) the concert last Saturday?",
+        "hint": "Câu hỏi Quá khứ đơn",
+        "ans": [
+          "Did you enjoy"
+        ],
+        "exp": "Did + you + V1 → Did you enjoy."
+      },
+      {
+        "id": "tb_019",
         "type": "mc",
-        "q": "The long-term impact of microplastics on marine ecosystems ___ still poorly understood.",
+        "q": "I ___ a shower when the doorbell suddenly ___.",
         "opts": [
-          "are",
-          "is",
-          "were",
-          "have been"
+          "took / was ringing",
+          "was taking / rang",
+          "was taking / was ringing",
+          "took / rang"
         ],
         "ans": 1,
-        "exp": "Danh từ trung tâm là \"The long-term impact\" (số ít) → is."
+        "exp": "Đang tắm (QKTD: was taking) thì chuông reo xen vào (QKĐ: rang)."
       },
       {
-        "id": "tn_024",
+        "id": "tb_020",
         "type": "mc",
-        "q": "The lead scientist, along with her four assistants, ___ presenting at the summit today.",
+        "q": "At 10 o'clock last night, we ___ for our math exam.",
         "opts": [
-          "are",
-          "is",
-          "were",
-          "have been"
+          "studied",
+          "were studying",
+          "have studied",
+          "are studying"
         ],
         "ans": 1,
-        "exp": "Cụm \"along with...\" không làm thay đổi chủ ngữ chính (\"The lead scientist\" — số ít) → is."
+        "exp": "Giờ cụ thể trong quá khứ (\"At 10 o'clock last night\") → Quá khứ tiếp diễn (were studying)."
       },
       {
-        "id": "tn_025",
+        "id": "tb_021",
         "type": "mc",
-        "q": "Neither the ministry nor the regional authorities ___ willing to fund the bridge.",
+        "q": "While Maya ___ dinner, her brother ___ the table.",
         "opts": [
-          "is",
-          "was",
-          "are",
-          "has been"
+          "cooked / set",
+          "was cooking / was setting",
+          "cooked / was setting",
+          "was cooking / had set"
+        ],
+        "ans": 1,
+        "exp": "Hai hành động diễn ra song song cùng lúc trong quá khứ → cả 2 chia Quá khứ tiếp diễn."
+      },
+      {
+        "id": "tb_022",
+        "type": "mc",
+        "q": "When we got to the station, the bus ___ five minutes earlier.",
+        "opts": [
+          "left",
+          "has left",
+          "had already left",
+          "was leaving"
         ],
         "ans": 2,
-        "exp": "\"Neither A nor B\" chia theo B (\"the regional authorities\" — số nhiều) → are."
+        "exp": "Xe buýt rời đi TRƯỚC lúc chúng tôi tới (quá khứ của quá khứ) → had already left."
       },
       {
-        "id": "tn_026",
+        "id": "tb_023",
         "type": "mc",
-        "q": "Neither the regional authorities nor the ministry ___ willing to fund the bridge.",
+        "q": "She was nervous on the plane because she ___ before.",
         "opts": [
-          "are",
-          "were",
-          "is",
-          "have been"
+          "never flew",
+          "has never flown",
+          "had never flown",
+          "was never flying"
         ],
         "ans": 2,
-        "exp": "\"Neither A nor B\" chia theo B (\"the ministry\" — số ít) → is."
+        "exp": "Tính đến thời điểm quá khứ (\"was nervous\"), cô ấy chưa từng bay trước đó → had never flown."
       },
       {
-        "id": "tn_027",
+        "id": "tb_024",
         "type": "mc",
-        "q": "The number of graduates pursuing careers in AI ___ surged since 2021.",
+        "q": "By the time the firefighters arrived, the neighbors ___ out most of the fire.",
         "opts": [
-          "have",
-          "has",
-          "are",
-          "were"
-        ],
-        "ans": 1,
-        "exp": "\"The number of + N\" (= con số) luôn chia số ít → has."
-      },
-      {
-        "id": "tn_028",
-        "type": "mc",
-        "q": "A growing number of graduates ___ opting for remote freelance roles.",
-        "opts": [
-          "is",
-          "was",
-          "are",
-          "has been"
+          "put",
+          "have put",
+          "had put",
+          "were putting"
         ],
         "ans": 2,
-        "exp": "\"A (growing) number of + N số nhiều\" (= nhiều sinh viên) luôn chia số nhiều → are."
+        "exp": "By the time + S + V2, S + had + V3 → had put."
       },
       {
-        "id": "tn_029",
+        "id": "tb_025",
         "type": "mc",
-        "q": "Investing heavily in early childhood education ___ substantial long-term returns.",
+        "q": "I ___ live near the beach, so I went swimming almost every day.",
         "opts": [
-          "yield",
-          "yields",
-          "are yielding",
-          "have yielded"
+          "use to",
+          "used to",
+          "am used to",
+          "was using to"
         ],
         "ans": 1,
-        "exp": "Chủ ngữ là cụm danh động từ (\"Investing...\") luôn chia số ít → yields."
+        "exp": "Thói quen trong quá khứ nay không còn → used to + V1."
       },
       {
-        "id": "tn_030",
+        "id": "tb_026",
         "type": "mc",
-        "q": "What worries urban planners most ___ the rapid depletion of groundwater.",
+        "q": "He ___ like vegetables when he was little, but now he loves salads.",
         "opts": [
-          "are",
-          "is",
-          "were",
-          "have been"
+          "didn't used to",
+          "didn't use to",
+          "wasn't used to",
+          "doesn't use to"
         ],
         "ans": 1,
-        "exp": "Mệnh đề danh từ (\"What worries...\") làm chủ ngữ chia số ít → is."
+        "exp": "Phủ định của \"used to\" là \"didn't use to + V1\" (bỏ -d sau didn't!)."
       },
       {
-        "id": "tn_031",
+        "id": "tb_027",
         "type": "mc",
-        "q": "Over 65% of the municipal budget ___ allocated to healthcare and transit.",
+        "q": "After they ___ all the museums in the old quarter, they stopped for pho.",
         "opts": [
-          "are",
-          "is",
-          "were",
-          "have been"
+          "visited",
+          "had visited",
+          "were visiting",
+          "have visited"
         ],
         "ans": 1,
-        "exp": "Phần trăm chia theo danh từ sau \"of\": \"the municipal budget\" (số ít) → is."
+        "exp": "Hành động tham quan xong TRƯỚC khi dừng ăn phở → After + had visited."
       },
       {
-        "id": "tn_032",
+        "id": "tb_028",
         "type": "mc",
-        "q": "Nearly 70% of the respondents ___ that remote work improved their productivity.",
+        "q": "I ___ my ankle while I ___ down the stairs.",
         "opts": [
-          "reports",
-          "report",
-          "has reported",
-          "is reporting"
-        ],
-        "ans": 1,
-        "exp": "Danh từ sau \"of\" là \"respondents\" (số nhiều) → report."
-      },
-      {
-        "id": "tn_033",
-        "type": "mc",
-        "q": "She is one of the few economists who ___ predicted the housing correction.",
-        "opts": [
-          "has",
-          "have",
-          "is",
-          "was"
-        ],
-        "ans": 1,
-        "exp": "\"one of the [plural N] who + V số nhiều\" (mệnh đề quan hệ bổ nghĩa cho \"few economists\") → have."
-      },
-      {
-        "id": "tn_034",
-        "type": "mc",
-        "q": "She is the only one of the economists who ___ predicted the housing correction.",
-        "opts": [
-          "have",
-          "has",
-          "are",
-          "were"
-        ],
-        "ans": 1,
-        "exp": "Có \"the only one\" → nhấn mạnh duy nhất 1 người → chia số ít (has)!"
-      },
-      {
-        "id": "tn_035",
-        "type": "mc",
-        "q": "Each of the proposed reforms ___ been scrutinized by independent auditors.",
-        "opts": [
-          "have",
-          "has",
-          "are",
-          "were"
-        ],
-        "ans": 1,
-        "exp": "\"Each of + N số nhiều\" luôn chia số ít → has."
-      },
-      {
-        "id": "tn_036",
-        "type": "mc",
-        "q": "Not only the outdated machinery but also poor training ___ to the decline in output.",
-        "opts": [
-          "have contributed",
-          "contribute",
-          "has contributed",
-          "are contributing"
+          "twisted / ran",
+          "was twisting / ran",
+          "twisted / was running",
+          "had twisted / ran"
         ],
         "ans": 2,
-        "exp": "\"Not only A but also B\" chia theo B (\"poor training\" — không đếm được, số ít) → has contributed."
+        "exp": "Đang chạy xuống cầu thang (was running) thì bị trẹo chân xen vào (twisted)."
       },
       {
-        "id": "tn_037",
+        "id": "tb_029",
         "type": "mc",
-        "q": "Five years ___ a relatively short span in demographic research.",
+        "q": "He couldn't get into his house because he ___ his keys at the office.",
         "opts": [
-          "are",
-          "were",
-          "is",
-          "have been"
+          "left",
+          "has left",
+          "had left",
+          "was leaving"
         ],
         "ans": 2,
-        "exp": "Khoảng thời gian / số tiền / khoảng cách xem như một đơn vị tổng thể → chia số ít (is)."
+        "exp": "Quên chìa khóa xảy ra TRƯỚC lúc không vào được nhà → had left."
       },
       {
-        "id": "tn_038",
+        "id": "tb_030",
         "type": "mc",
-        "q": "Every citizen and every corporation ___ a responsibility to minimize waste.",
+        "q": "By 2019, the small bakery ___ into a chain of twelve shops.",
         "opts": [
-          "have",
-          "has",
-          "are having",
-          "were having"
-        ],
-        "ans": 1,
-        "exp": "\"Every A and (every) B\" luôn chia số ít → has."
-      },
-      {
-        "id": "tn_039",
-        "type": "mc",
-        "q": "The elderly ___ disproportionately affected by extreme summer temperatures.",
-        "opts": [
-          "is",
-          "was",
-          "are",
-          "has been"
+          "grew",
+          "has grown",
+          "had grown",
+          "was growing"
         ],
         "ans": 2,
-        "exp": "\"The + Adj\" chỉ nhóm người (the elderly) luôn chia số nhiều → are."
+        "exp": "\"By + năm quá khứ (By 2019)\" → Quá khứ hoàn thành (had grown)."
       },
       {
-        "id": "tn_040",
+        "id": "tb_031",
+        "type": "fill",
+        "q": "I (walk) ___ to the bus stop when I bumped into an old classmate.",
+        "hint": "Hành động đang diễn ra trong quá khứ",
+        "ans": [
+          "was walking"
+        ],
+        "exp": "Quá khứ tiếp diễn: was walking."
+      },
+      {
+        "id": "tb_032",
+        "type": "fill",
+        "q": "When I opened the fridge, I realized someone (eat) ___ the last slice of cake.",
+        "hint": "Xảy ra trước lúc mở tủ lạnh (QKHT)",
+        "ans": [
+          "had eaten"
+        ],
+        "exp": "eat – ate – eaten → had eaten."
+      },
+      {
+        "id": "tb_033",
+        "type": "fill",
+        "q": "Before she moved to Seoul, she (study) ___ Korean for two years.",
+        "hint": "Xảy ra trước khi chuyển đi",
+        "ans": [
+          "had studied",
+          "had been studying"
+        ],
+        "exp": "had studied / had been studying."
+      },
+      {
+        "id": "tb_034",
+        "type": "fill",
+        "q": "Did you (use / used) ___ to play video games after school?",
+        "hint": "Sau \"Did\" bỏ -d",
+        "ans": [
+          "use"
+        ],
+        "exp": "Did you use to + V1?"
+      },
+      {
+        "id": "tb_035",
+        "type": "fill",
+        "q": "While the guests (chat) ___ in the living room, the host was preparing dessert.",
+        "hint": "Hai việc song song trong quá khứ",
+        "ans": [
+          "were chatting"
+        ],
+        "exp": "were chatting."
+      },
+      {
+        "id": "tb_036",
+        "type": "fill",
+        "q": "By the time the taxi (arrive) ___, we had already carried our bags outside.",
+        "hint": "Sau \"By the time\" chia Quá khứ đơn",
+        "ans": [
+          "arrived"
+        ],
+        "exp": "By the time + V2 → arrived."
+      },
+      {
+        "id": "tb_037",
         "type": "mc",
-        "q": "Statistics ___ a mandatory subject for all sociology undergraduates.",
+        "q": "I ___ about adopting a rescue dog, though I ___ apartments are a bit small for pets.",
         "opts": [
-          "are",
-          "were",
-          "is",
-          "have been"
+          "think / am thinking",
+          "am thinking / think",
+          "am thinking / am thinking",
+          "think / think"
+        ],
+        "ans": 1,
+        "exp": "\"am thinking about\" = đang cân nhắc (động); \"think\" = có quan điểm rằng (tĩnh, không chia tiếp diễn)."
+      },
+      {
+        "id": "tb_038",
+        "type": "mc",
+        "q": "The chef ___ the sauce to see if it needs more salt, and it ___ great already.",
+        "opts": [
+          "tastes / is tasting",
+          "is tasting / tastes",
+          "is tasting / is tasting",
+          "tastes / tasted"
+        ],
+        "ans": 1,
+        "exp": "\"is tasting\" = đang nếm thử (hành động); \"tastes great\" = có vị ngon (trạng thái)."
+      },
+      {
+        "id": "tb_039",
+        "type": "mc",
+        "q": "Her eyes were red because she ___ onions for twenty minutes.",
+        "opts": [
+          "chopped",
+          "has been chopping",
+          "had been chopping",
+          "was chopping"
         ],
         "ans": 2,
-        "exp": "\"Statistics\" nghĩa là môn Thống kê học → chia số ít (is). (Nếu nghĩa là \"các số liệu thống kê\" mới chia số nhiều)."
+        "exp": "Hành động kéo dài 20 phút dẫn đến kết quả trong quá khứ (\"were red\") → Past Perfect Continuous (had been chopping)."
       },
       {
-        "id": "tn_041",
+        "id": "tb_040",
         "type": "mc",
-        "q": "The statistics presented in the appendix ___ a clear correlation with income.",
+        "q": "We ___ for over an hour before the mechanic finally showed up.",
         "opts": [
-          "shows",
-          "show",
-          "is showing",
-          "has shown"
-        ],
-        "ans": 1,
-        "exp": "Ở đây \"The statistics\" = các số liệu thống kê → chia số nhiều (show)."
-      },
-      {
-        "id": "tn_042",
-        "type": "mc",
-        "q": "A variety of factors, including diet and stress, ___ to chronic hypertension.",
-        "opts": [
-          "contributes",
-          "contribute",
-          "is contributing",
-          "has contributed"
-        ],
-        "ans": 1,
-        "exp": "\"A variety of + N số nhiều\" (= nhiều yếu tố) chia số nhiều → contribute."
-      },
-      {
-        "id": "tn_043",
-        "type": "mc",
-        "q": "There ___ a significant discrepancy between reported earnings and actual tax filings.",
-        "opts": [
-          "are",
-          "were",
-          "is",
-          "have been"
+          "waited",
+          "have been waiting",
+          "had been waiting",
+          "are waiting"
         ],
         "ans": 2,
-        "exp": "Sau \"There is/are\" chia theo danh từ thật đứng sau (\"a significant discrepancy\" — số ít) → is."
+        "exp": "Nhấn mạnh thời lượng (\"for over an hour\") trước 1 mốc quá khứ (\"showed up\") → had been waiting."
       },
       {
-        "id": "tn_044",
+        "id": "tb_041",
         "type": "mc",
-        "q": "The CEO, as well as the board members, ___ opposed to hostile takeovers.",
+        "q": "Why ___ so impatient today? You are usually the calmest person here!",
         "opts": [
-          "are",
-          "is",
-          "were",
-          "have been"
+          "are you",
+          "are you being",
+          "do you be",
+          "were you"
         ],
         "ans": 1,
-        "exp": "Chia theo chủ ngữ đứng trước \"as well as\" (\"The CEO\" — số ít) → is."
+        "exp": "\"am/is/are being + Adj\" diễn tả cách cư xử TẠM THỜI khác thường ngay lúc này → are you being."
       },
       {
-        "id": "tn_045",
+        "id": "tb_042",
         "type": "mc",
-        "q": "Neither of the two policy drafts ___ sufficient detail on enforcement.",
+        "q": "My roommate ___ leaving dirty dishes in the sink — it drives me crazy!",
         "opts": [
-          "contain",
-          "contains",
-          "are containing",
-          "have contained"
+          "always is",
+          "is always",
+          "always was",
+          "has always"
         ],
         "ans": 1,
-        "exp": "Chuẩn học thuật tiếng Anh: \"Neither of + N số nhiều\" chia động từ số ít → contains."
+        "exp": "\"be always + V-ing\" dùng để phàn nàn về 1 thói quen gây khó chịu → is always leaving."
       },
       {
-        "id": "tn_046",
+        "id": "tb_043",
         "type": "mc",
-        "q": "The majority of freshwater on Earth ___ locked in glaciers and ice caps.",
+        "q": "Which sentence is grammatically WRONG?",
         "opts": [
-          "are",
-          "is",
-          "were",
-          "have been"
+          "She is having a wonderful time in Japan.",
+          "He is having two brothers and one sister.",
+          "I am seeing my dentist tomorrow afternoon.",
+          "I see what you mean now."
         ],
         "ans": 1,
-        "exp": "\"freshwater\" không đếm được → chia số ít (is)."
+        "exp": "\"have\" mang nghĩa SỞ HỮU (có 2 anh trai) là stative verb → không chia tiếp diễn (phải là \"He has...\")."
       },
       {
-        "id": "tn_047",
+        "id": "tb_044",
         "type": "mc",
-        "q": "Which sentence has a Subject–Verb Agreement ERROR?",
+        "q": "Hardly ___ the office when a sudden thunderstorm broke out.",
         "opts": [
-          "One of the key challenges is funding.",
-          "The benefits of bilingualism extend well into old age.",
-          "High levels of air pollution poses a threat to public health.",
-          "Developing sustainable cities requires cross-sector cooperation."
+          "I had left",
+          "had I left",
+          "did I left",
+          "I left"
         ],
-        "ans": 2,
-        "exp": "Head noun là \"High levels\" (số nhiều) → phải là \"pose\", không phải \"poses\"."
+        "ans": 1,
+        "exp": "Cấu trúc đảo ngữ nâng cao \"Hardly + had + S + V3 + when + S + V2\" (= Vừa mới... thì...)."
       },
       {
-        "id": "tn_048",
-        "type": "fill",
-        "q": "The rise in tuition fees, combined with stagnant wages, (have) ___ deterred many applicants.",
-        "hint": "Head noun là \"The rise\"",
-        "ans": [
-          "has"
+        "id": "tb_045",
+        "type": "mc",
+        "q": "No sooner had the train pulled out ___ I remembered my umbrella on the bench.",
+        "opts": [
+          "when",
+          "than",
+          "that",
+          "then"
         ],
-        "exp": "Chủ ngữ chính \"The rise\" (số ít) → has."
+        "ans": 1,
+        "exp": "Cặp cố định: No sooner had + S + V3 + THAN + S + V2."
       },
       {
-        "id": "tn_049",
-        "type": "fill",
-        "q": "A large number of commuters (rely) ___ on the coastal rail line daily.",
-        "hint": "A number of = số nhiều",
-        "ans": [
-          "rely"
+        "id": "tb_046",
+        "type": "mc",
+        "q": "What is the difference between \"When he arrived, she made tea\" and \"When he arrived, she had made tea\"?",
+        "opts": [
+          "No difference.",
+          "Sentence 1: cô ấy pha trà SAU khi anh ấy tới; Sentence 2: trà ĐÃ pha sẵn TRƯỚC khi anh ấy tới.",
+          "Sentence 1: trà đã pha sẵn trước; Sentence 2: pha sau.",
+          "Sentence 2 is incorrect."
         ],
-        "exp": "A number of + N số nhiều → rely."
+        "ans": 1,
+        "exp": "2 QKĐ = nối tiếp nhau; QKHT = xảy ra xong trước."
       },
       {
-        "id": "tn_050",
+        "id": "tb_047",
         "type": "fill",
-        "q": "The number of electric buses in operation (have) ___ doubled since 2022.",
-        "hint": "The number of = số ít",
+        "q": "Sửa lỗi: \"I am knowing her since high school.\" → gõ cụm động từ đúng (HTHT):",
+        "hint": "know không chia tiếp diễn",
         "ans": [
-          "has"
+          "have known",
+          "'ve known"
         ],
-        "exp": "The number of → has."
+        "exp": "have known (know – knew – known)."
       },
       {
-        "id": "tn_051",
+        "id": "tb_048",
         "type": "fill",
-        "q": "Either the manager or the technicians (be) ___ responsible for calibrating the sensors.",
-        "hint": "Chia theo chủ ngữ gần nhất (technicians)",
+        "q": "They were exhausted because they (drive) ___ non-stop since 5 AM.",
+        "hint": "Quá khứ hoàn thành tiếp diễn (3 từ)",
         "ans": [
-          "are",
-          "were"
+          "had been driving"
         ],
-        "exp": "Either A or B chia theo B (\"technicians\" — số nhiều) → are."
+        "exp": "had been driving."
       },
       {
-        "id": "tn_052",
+        "id": "tb_049",
         "type": "fill",
-        "q": "Ten million dollars (be) ___ allocated to flood defenses last year.",
-        "hint": "Khoản tiền như 1 tổng thể (quá khứ)",
+        "q": "Right now we (have) ___ lunch at a little noodle shop near the river.",
+        "hint": "\"have lunch\" là hành động → tiếp diễn",
         "ans": [
-          "was"
+          "are having"
         ],
-        "exp": "Khoản tiền xem như 1 đơn vị → was."
+        "exp": "are having lunch."
       },
       {
-        "id": "tn_053",
+        "id": "tb_050",
         "type": "fill",
-        "q": "Every policy and regulation (need) ___ periodic review to stay relevant.",
-        "hint": "Every A and B → số ít",
+        "q": "No sooner (have) ___ she sat down than the phone rang again.",
+        "hint": "Đảo ngữ Quá khứ hoàn thành (1 từ)",
         "ans": [
-          "needs"
+          "had"
         ],
-        "exp": "Every + N and N → số ít (needs)."
-      },
-      {
-        "id": "tn_054",
-        "type": "fill",
-        "q": "One-third of the forest cover (have) ___ disappeared over the past fifty years.",
-        "hint": "\"forest cover\" không đếm được",
-        "ans": [
-          "has"
-        ],
-        "exp": "Phân số + of + N không đếm được → has."
-      },
-      {
-        "id": "tn_055",
-        "type": "fill",
-        "q": "One-third of the surveyed hospitals (lack) ___ adequate emergency beds.",
-        "hint": "\"hospitals\" số nhiều",
-        "ans": [
-          "lack"
-        ],
-        "exp": "Phân số + of + N số nhiều → lack."
-      },
-      {
-        "id": "tn_056",
-        "type": "fill",
-        "q": "That many young adults delay homeownership (reflect) ___ soaring property prices.",
-        "hint": "Mệnh đề \"That...\" làm chủ ngữ → số ít",
-        "ans": [
-          "reflects"
-        ],
-        "exp": "Mệnh đề danh từ làm chủ ngữ luôn chia số ít → reflects."
-      },
-      {
-        "id": "tn_057",
-        "type": "fill",
-        "q": "Physics (require) ___ a strong foundation in calculus.",
-        "hint": "Tên môn học → số ít",
-        "ans": [
-          "requires"
-        ],
-        "exp": "Tên môn học đuôi -ics chia số ít → requires."
-      },
-      {
-        "id": "tn_058",
-        "type": "fill",
-        "q": "The disadvantaged often (face) ___ systemic barriers to higher education.",
-        "hint": "The + Adj chỉ nhóm người → số nhiều",
-        "ans": [
-          "face"
-        ],
-        "exp": "The disadvantaged = những người yếu thế (số nhiều) → face."
-      },
-      {
-        "id": "tn_059",
-        "type": "fill",
-        "q": "Dr. Patel is the only one of the researchers who (disagree) ___ with the findings.",
-        "hint": "Chú ý \"the only one\"",
-        "ans": [
-          "disagrees"
-        ],
-        "exp": "\"the only one of... who\" → chia số ít (disagrees)."
-      },
-      {
-        "id": "tn_060",
-        "type": "fill",
-        "q": "Accompanied by two translators, the ambassador (be) ___ greeted at the airport yesterday.",
-        "hint": "Chủ ngữ chính là \"the ambassador\"",
-        "ans": [
-          "was"
-        ],
-        "exp": "Chủ ngữ chính số ít + yesterday → was."
+        "exp": "No sooner HAD she sat down than..."
       }
     ]
   },
@@ -3980,665 +4384,1478 @@ window.KH_NP = [
     ]
   },
   {
-    "id": "complex",
-    "title": "Câu phức & Liên từ (Complex Sentences & Conjunctions)",
+    "id": "future",
+    "title": "Các thì Tương lai (Future Tenses: Will, Going to & More)",
     "lessons": [
       {
-        "t": "1. Ba nhóm từ nối bắt buộc phải phân biệt (Cấu trúc + Dấu câu)",
+        "t": "1. Tương lai đơn (Will + V1): Quyết định tức thì, Lời hứa & Dự đoán",
         "tag": "Cốt lõi",
-        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Nhóm</th><th>Theo sau là gì?</th><th>Từ tiêu biểu &amp; Dấu câu</th></tr></thead>\n          <tbody>\n            <tr><td><b>Liên từ phụ thuộc</b><br>(Subordinating)</td><td><b>Mệnh đề (S + V)</b></td><td><code>although, even though, whereas, while, because, since, as, so that</code><br><i>Although S + V, S + V.</i> (<b>Cấm</b> dùng thêm <code>but</code>!)</td></tr>\n            <tr><td><b>Giới từ nối</b><br>(Prepositions)</td><td><b>Cụm danh từ / V-ing</b></td><td><code>despite, in spite of, because of, due to, owing to, in addition to</code><br>Nếu muốn đi với mệnh đề: <code>despite <b>the fact that</b> + S + V</code>.</td></tr>\n            <tr><td><b>Trạng từ liên kết</b><br>(Conjunctive Adverbs)</td><td>Đứng đầu câu mới hoặc sau <b>dấu chấm phẩy (;)</b></td><td><code>however, nevertheless, nonetheless, therefore, consequently, moreover, furthermore</code><br>✅ <i>S + V; <b>however,</b> S + V.</i> · ❌ <s>S + V, however, S + V.</s></td></tr>\n          </tbody>\n        </table>"
+        "html": "<p><b>Công thức:</b> <code>S + will / won't + V1</code> · Hỏi: <code>Will + S + V1?</code></p>\n        <ul>\n          <li><b>Quyết định ngay lúc nói:</b> <i>\"The phone is ringing.\" — \"I<b>'ll get</b> it!\"</i></li>\n          <li><b>Lời hứa, lời đề nghị giúp đỡ:</b> <i>I <b>won't tell</b> anyone your secret.</i> · <i>I<b>'ll help</b> you carry that box.</i></li>\n          <li><b>Dự đoán theo cảm tính / ý kiến cá nhân</b> (hay đi với <code>I think, probably, maybe, I'm sure</code>): <i>I think it <b>will rain</b> tomorrow.</i></li>\n        </ul>"
       },
       {
-        "t": "2. Lỗi Comma Splice & Run-on Sentences (Lỗi sai rất phổ biến)",
+        "t": "2. Be going to + V1: Dự định có sẵn & Dự đoán có bằng chứng",
+        "tag": "Cốt lõi",
+        "html": "<p><b>Công thức:</b> <code>S + am / is / are (+ not) + going to + V1</code></p>\n        <ul>\n          <li><b>Kế hoạch / Dự định đã nghĩ từ trước lúc nói:</b> <i>I<b>'m going to</b> learn Spanish this summer.</i></li>\n          <li><b>Dự đoán có dấu hiệu rõ ràng ngay trước mắt:</b> <i>Look at those dark clouds! It<b>'s going to</b> rain!</i> · <i>Watch out! You<b>'re going to</b> drop that cup!</i></li>\n        </ul>"
+      },
+      {
+        "t": "3. Hiện tại tiếp diễn & Hiện tại đơn nói về Tương lai",
+        "tag": "Hay nhầm",
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Thì</th><th>Khi nào dùng cho tương lai?</th><th>Ví dụ</th></tr></thead>\n          <tbody>\n            <tr><td><b>Hiện tại tiếp diễn</b><br>(<code>am/is/are + V-ing</code>)</td><td>Lịch hẹn cá nhân đã <b>chốt ngày giờ / đặt vé / hẹn người</b></td><td><i>I<b>'m meeting</b> Lan for dinner at 7 PM tonight.</i><br><i>We<b>'re flying</b> to Hue on Friday.</i></td></tr>\n            <tr><td><b>Hiện tại đơn</b><br>(<code>V1 / V-s/es</code>)</td><td><b>Lịch trình cố định</b> của tàu xe, máy bay, giờ phim, giờ học</td><td><i>The train <b>leaves</b> at 6:30 AM tomorrow.</i><br><i>The semester <b>starts</b> on September 5th.</i></td></tr>\n          </tbody>\n        </table>"
+      },
+      {
+        "t": "4. Tương lai tiếp diễn (Will be V-ing) & Tương lai hoàn thành (Will have V3)",
+        "tag": "Trung cấp",
+        "html": "<ul>\n          <li><b>Tương lai tiếp diễn (<code>will be + V-ing</code>):</b> Hành động <b>đang diễn ra tại một thời điểm cụ thể</b> trong tương lai.<br>\n            VD: <i>This time tomorrow, I <b>will be lying</b> on the beach in Phu Quoc.</i></li>\n          <li><b>Tương lai hoàn thành (<code>will have + V3</code>):</b> Hành động sẽ <b>hoàn tất TRƯỚC một mốc thời gian</b> trong tương lai (hay đi với <code>by + thời gian</code>, <code>by the time</code>).<br>\n            VD: <i><b>By</b> next Friday, we <b>will have finished</b> all our exams.</i></li>\n        </ul>"
+      },
+      {
+        "t": "5. Bẫy Mệnh đề thời gian tương lai (CẤM dùng WILL!)",
         "tag": "Rất hay sai",
-        "html": "<p><b>Comma splice</b> = nối 2 mệnh đề độc lập chỉ bằng dấu phẩy (hoặc kèm <code>however / therefore</code> mà không có dấu chấm/chấm phẩy).</p>\n        <ul>\n          <li>❌ <s>Remote work reduces commuting time, however, it can cause isolation.</s></li>\n          <li>✅ <i>Remote work reduces commuting time<b>; however,</b> it can cause isolation.</i></li>\n          <li>✅ <i>Remote work reduces commuting time<b>. However,</b> it can cause isolation.</i></li>\n          <li>✅ <i><b>Although</b> remote work reduces commuting time<b>,</b> it can cause isolation.</i></li>\n          <li>✅ <i>Remote work reduces commuting time<b>, but</b> it can cause isolation.</i> (dùng FANBOYS: <code>for, and, nor, but, or, yet, so</code>).</li>\n        </ul>"
+        "html": "<p>Sau các từ nối thời gian <code>when, until, as soon as, before, after, once, by the time</code> nói về tương lai, <b>KHÔNG dùng <code>will</code></b> — phải dùng <b>Hiện tại đơn</b> (hoặc Hiện tại hoàn thành)!</p>\n        <ul>\n          <li>❌ <s>I'll call you when I <b>will arrive</b> home.</s></li>\n          <li>✅ <i>I'll call you when I <b>arrive</b> home.</i></li>\n          <li>✅ <i>We won't start eating until everyone <b>gets / has got</b> here.</i></li>\n        </ul>"
       },
       {
-        "t": "3. Nguyên nhân – Kết quả (Cause & Effect) & So...that / Such...that",
+        "t": "6. Bảng chọn nhanh 4 cách nói Tương lai",
+        "tag": "Tổng hợp",
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Tình huống</th><th>Chọn ngay</th></tr></thead>\n          <tbody>\n            <tr><td>Vừa nảy ra ý định / hứa / giúp ngay lúc nói</td><td><code>will + V1</code></td></tr>\n            <tr><td>Có kế hoạch trước / thấy dấu hiệu sắp xảy ra</td><td><code>be going to + V1</code></td></tr>\n            <tr><td>Đã đặt lịch hẹn cụ thể với ai / có vé</td><td><code>am/is/are + V-ing</code></td></tr>\n            <tr><td>Giờ tàu, máy bay, rạp chiếu phim, thời khóa biểu</td><td><code>Hiện tại đơn</code></td></tr>\n          </tbody>\n        </table>"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "ft_001",
+        "type": "mc",
+        "q": "\"Oh no, I left my wallet at home!\" — \"Don't worry, I ___ for lunch today.\"",
+        "opts": [
+          "am paying",
+          "will pay",
+          "am going to pay",
+          "pay"
+        ],
+        "ans": 1,
+        "exp": "Quyết định giúp đỡ ngay tại lúc nói → will pay."
+      },
+      {
+        "id": "ft_002",
+        "type": "mc",
+        "q": "Look at that boy climbing the tall tree — he ___ fall!",
+        "opts": [
+          "will",
+          "is going to",
+          "is falling",
+          "falls"
+        ],
+        "ans": 1,
+        "exp": "Dự đoán có dấu hiệu rõ ràng ngay trước mắt → is going to fall."
+      },
+      {
+        "id": "ft_003",
+        "type": "mc",
+        "q": "I promise I ___ you as soon as I land in Tokyo.",
+        "opts": [
+          "text",
+          "am texting",
+          "will text",
+          "am going to text"
+        ],
+        "ans": 2,
+        "exp": "Lời hứa (\"I promise...\") → will text."
+      },
+      {
+        "id": "ft_004",
+        "type": "mc",
+        "q": "The express train to Da Nang ___ at 7:15 AM tomorrow.",
+        "opts": [
+          "will leave",
+          "is going to leave",
+          "leaves",
+          "is leaving"
+        ],
+        "ans": 2,
+        "exp": "Lịch trình cố định của tàu xe → Hiện tại đơn (leaves)."
+      },
+      {
+        "id": "ft_005",
+        "type": "mc",
+        "q": "We ___ dinner with our neighbors at 7 PM tonight — we booked a table yesterday.",
+        "opts": [
+          "will have",
+          "have",
+          "are having",
+          "will be have"
+        ],
+        "ans": 2,
+        "exp": "Lịch hẹn đã chốt giờ & đặt bàn sẵn → Hiện tại tiếp diễn (are having)."
+      },
+      {
+        "id": "ft_006",
+        "type": "mc",
+        "q": "I think our team ___ the tournament this year.",
+        "opts": [
+          "is winning",
+          "wins",
+          "will win",
+          "is going to won"
+        ],
+        "ans": 2,
+        "exp": "Dự đoán theo ý kiến cá nhân (\"I think...\") → will win."
+      },
+      {
+        "id": "ft_007",
+        "type": "mc",
+        "q": "Why did you buy all that paint? — Because I ___ my bedroom this weekend.",
+        "opts": [
+          "will paint",
+          "am going to paint",
+          "paint",
+          "will have painted"
+        ],
+        "ans": 1,
+        "exp": "Dự định đã có kế hoạch từ trước (đã mua sẵn sơn) → am going to paint."
+      },
+      {
+        "id": "ft_008",
+        "type": "mc",
+        "q": "___ you help me move this sofa to the corner, please?",
+        "opts": [
+          "Are",
+          "Will",
+          "Do",
+          "Shall"
+        ],
+        "ans": 1,
+        "exp": "Lời nhờ vả lịch sự → Will you...?"
+      },
+      {
+        "id": "ft_009",
+        "type": "mc",
+        "q": "What time ___ the movie start tonight?",
+        "opts": [
+          "will",
+          "is",
+          "does",
+          "do"
+        ],
+        "ans": 2,
+        "exp": "Lịch chiếu phim cố định → Hiện tại đơn (does ... start)."
+      },
+      {
+        "id": "ft_010",
+        "type": "mc",
+        "q": "\"It's freezing in here!\" — \"I ___ the window right away.\"",
+        "opts": [
+          "am closing",
+          "close",
+          "will close",
+          "am going to close"
+        ],
+        "ans": 2,
+        "exp": "Quyết định ngay lúc nói → will close."
+      },
+      {
+        "id": "ft_011",
+        "type": "mc",
+        "q": "She has already bought her ticket; she ___ to London next Tuesday.",
+        "opts": [
+          "will fly",
+          "flies",
+          "is flying",
+          "fly"
+        ],
+        "ans": 2,
+        "exp": "Đã mua vé, lịch trình cá nhân chắc chắn → is flying."
+      },
+      {
+        "id": "ft_012",
+        "type": "mc",
+        "q": "Don't worry about the exam — I'm sure you ___ great!",
+        "opts": [
+          "are doing",
+          "will do",
+          "do",
+          "will have done"
+        ],
+        "ans": 1,
+        "exp": "\"I'm sure...\" (dự đoán/động viên) → will do."
+      },
+      {
+        "id": "ft_013",
+        "type": "mc",
+        "q": "Look at the traffic jam ahead — we ___ be late for the meeting!",
+        "opts": [
+          "will",
+          "are going to",
+          "are",
+          "will have"
+        ],
+        "ans": 1,
+        "exp": "Có bằng chứng rõ ràng ngay trước mắt (\"Look at the traffic jam\") → are going to."
+      },
+      {
+        "id": "ft_014",
+        "type": "mc",
+        "q": "I ___ tell anyone about the surprise party, I swear!",
+        "opts": [
+          "don't",
+          "won't",
+          "am not",
+          "am not going"
+        ],
+        "ans": 1,
+        "exp": "Lời hứa phủ định → won't tell."
+      },
+      {
+        "id": "ft_015",
+        "type": "fill",
+        "q": "\"I'm so thirsty.\" — \"Wait here, I (get) ___ you a glass of cold water.\"",
+        "hint": "Quyết định tức thì",
+        "ans": [
+          "will get",
+          "'ll get"
+        ],
+        "exp": "will get / 'll get."
+      },
+      {
+        "id": "ft_016",
+        "type": "fill",
+        "q": "Look at those black clouds! It (go) ___ to pour any minute now.",
+        "hint": "be going to (dự đoán có dấu hiệu)",
+        "ans": [
+          "is going",
+          "'s going"
+        ],
+        "exp": "is going to pour."
+      },
+      {
+        "id": "ft_017",
+        "type": "fill",
+        "q": "Our flight to Singapore (depart) ___ at 10:40 AM tomorrow.",
+        "hint": "Lịch bay cố định → Hiện tại đơn",
+        "ans": [
+          "departs"
+        ],
+        "exp": "Lịch trình cố định → departs."
+      },
+      {
+        "id": "ft_018",
+        "type": "fill",
+        "q": "I (meet) ___ my dentist at 3 PM tomorrow; it's already on my calendar.",
+        "hint": "Lịch hẹn đã chốt → Hiện tại tiếp diễn",
+        "ans": [
+          "am meeting",
+          "'m meeting"
+        ],
+        "exp": "am meeting."
+      },
+      {
+        "id": "ft_019",
+        "type": "fill",
+        "q": "Probably she (not / join) ___ us tonight because she has a fever.",
+        "hint": "Dự đoán với \"probably\" → won't + V1",
+        "ans": [
+          "won't join",
+          "will not join"
+        ],
+        "exp": "won't join."
+      },
+      {
+        "id": "ft_020",
+        "type": "fill",
+        "q": "We (go) ___ to renovate the kitchen next month — we've already saved up for it.",
+        "hint": "Kế hoạch có sẵn (be going to)",
+        "ans": [
+          "are going",
+          "'re going"
+        ],
+        "exp": "are going to renovate."
+      },
+      {
+        "id": "ft_021",
+        "type": "mc",
+        "q": "I will call you as soon as I ___ at the hotel.",
+        "opts": [
+          "will arrive",
+          "arrive",
+          "arrived",
+          "am arriving"
+        ],
+        "ans": 1,
+        "exp": "Sau \"as soon as\" (mệnh đề thời gian tương lai) CẤM dùng \"will\" → dùng Hiện tại đơn (arrive)."
+      },
+      {
+        "id": "ft_022",
+        "type": "mc",
+        "q": "Don't leave the office until the manager ___ the final report.",
+        "opts": [
+          "will sign",
+          "signs",
+          "signed",
+          "will have signed"
+        ],
+        "ans": 1,
+        "exp": "Sau \"until\" dùng Hiện tại đơn (signs), không dùng \"will\"."
+      },
+      {
+        "id": "ft_023",
+        "type": "mc",
+        "q": "At 8 PM tomorrow, I ___ my favorite football match on TV, so please don't call then.",
+        "opts": [
+          "will watch",
+          "will be watching",
+          "watch",
+          "will have watched"
+        ],
+        "ans": 1,
+        "exp": "Hành động ĐANG diễn ra tại 1 giờ cụ thể trong tương lai (\"At 8 PM tomorrow\") → will be watching."
+      },
+      {
+        "id": "ft_024",
+        "type": "mc",
+        "q": "By the end of this year, she ___ over twenty English novels.",
+        "opts": [
+          "will read",
+          "will be reading",
+          "will have read",
+          "reads"
+        ],
+        "ans": 2,
+        "exp": "\"By the end of this year\" (trước 1 mốc tương lai) → Tương lai hoàn thành (will have read)."
+      },
+      {
+        "id": "ft_025",
+        "type": "mc",
+        "q": "This time next week, we ___ across the Pacific on our way to Sydney.",
+        "opts": [
+          "will fly",
+          "will be flying",
+          "fly",
+          "will have flown"
+        ],
+        "ans": 1,
+        "exp": "\"This time next week\" → Tương lai tiếp diễn (will be flying)."
+      },
+      {
+        "id": "ft_026",
+        "type": "mc",
+        "q": "When you ___ home tonight, dinner will already be on the table.",
+        "opts": [
+          "will get",
+          "get",
+          "got",
+          "are going to get"
+        ],
+        "ans": 1,
+        "exp": "Sau \"When\" chỉ tương lai → Hiện tại đơn (get)."
+      },
+      {
+        "id": "ft_027",
+        "type": "mc",
+        "q": "By 2030, electric cars ___ much more common on city streets.",
+        "opts": [
+          "will become",
+          "will have become",
+          "become",
+          "are becoming"
+        ],
+        "ans": 1,
+        "exp": "\"By 2030\" nhấn mạnh kết quả hoàn tất trước mốc 2030 → will have become."
+      },
+      {
+        "id": "ft_028",
+        "type": "mc",
+        "q": "Once the rain ___, we will go out for a walk.",
+        "opts": [
+          "will stop",
+          "stops",
+          "stopped",
+          "is going to stop"
+        ],
+        "ans": 1,
+        "exp": "Sau \"Once\" (một khi) nói về tương lai dùng Hiện tại đơn (stops) hoặc HTHT (has stopped)."
+      },
+      {
+        "id": "ft_029",
+        "type": "mc",
+        "q": "By the time you wake up tomorrow, I ___ for the airport.",
+        "opts": [
+          "will leave",
+          "will be leaving",
+          "will have left",
+          "leave"
+        ],
+        "ans": 2,
+        "exp": "By the time + S + V1, S + will have + V3 → will have left."
+      },
+      {
+        "id": "ft_030",
+        "type": "mc",
+        "q": "Before you ___ the contract, make sure you read the fine print.",
+        "opts": [
+          "will sign",
+          "sign",
+          "signed",
+          "will have signed"
+        ],
+        "ans": 1,
+        "exp": "Sau \"Before\" không dùng \"will\" → Hiện tại đơn (sign)."
+      },
+      {
+        "id": "ft_031",
+        "type": "mc",
+        "q": "Will you ___ the car tomorrow morning? I'd like to borrow it if not.",
+        "opts": [
+          "use",
+          "be using",
+          "have used",
+          "used"
+        ],
+        "ans": 1,
+        "exp": "Dùng Tương lai tiếp diễn (\"Will you be using...?\") để hỏi lịch sự về kế hoạch của người khác."
+      },
+      {
+        "id": "ft_032",
+        "type": "mc",
+        "q": "We won't know the results until the lab ___ all the samples.",
+        "opts": [
+          "will test",
+          "has tested",
+          "tested",
+          "will have tested"
+        ],
+        "ans": 1,
+        "exp": "Sau \"until\" có thể dùng Hiện tại hoàn thành (\"has tested\") để nhấn mạnh việc hoàn tất trước."
+      },
+      {
+        "id": "ft_033",
+        "type": "fill",
+        "q": "Please text me when your bus (reach) ___ the station.",
+        "hint": "Sau \"when\" không dùng will",
+        "ans": [
+          "reaches"
+        ],
+        "exp": "Hiện tại đơn ngôi 3 số ít → reaches."
+      },
+      {
+        "id": "ft_034",
+        "type": "fill",
+        "q": "This time tomorrow, they (celebrate) ___ their wedding anniversary in Hoi An.",
+        "hint": "Tương lai tiếp diễn (will be + V-ing)",
+        "ans": [
+          "will be celebrating",
+          "'ll be celebrating"
+        ],
+        "exp": "will be celebrating."
+      },
+      {
+        "id": "ft_035",
+        "type": "fill",
+        "q": "By Friday afternoon, I (finish) ___ all three chapters of the report.",
+        "hint": "Tương lai hoàn thành (will have + V3)",
+        "ans": [
+          "will have finished",
+          "'ll have finished"
+        ],
+        "exp": "will have finished."
+      },
+      {
+        "id": "ft_036",
+        "type": "fill",
+        "q": "I'll stay here until you (come) ___ back.",
+        "hint": "Sau \"until\" dùng Hiện tại đơn",
+        "ans": [
+          "come"
+        ],
+        "exp": "until you come back."
+      },
+      {
+        "id": "ft_037",
+        "type": "fill",
+        "q": "By the time we arrive at the theater, the previews (already / end) ___.",
+        "hint": "will have already + V3",
+        "ans": [
+          "will have already ended",
+          "'ll have already ended"
+        ],
+        "exp": "will have already ended."
+      },
+      {
+        "id": "ft_038",
+        "type": "fill",
+        "q": "As soon as the kettle (boil) ___, pour the water over the tea leaves.",
+        "hint": "Sau \"As soon as\" dùng Hiện tại đơn",
+        "ans": [
+          "boils"
+        ],
+        "exp": "the kettle boils."
+      },
+      {
+        "id": "ft_039",
+        "type": "mc",
+        "q": "By next August, my parents ___ married for thirty years.",
+        "opts": [
+          "will be",
+          "will have been",
+          "are",
+          "will have being"
+        ],
+        "ans": 1,
+        "exp": "\"By next August\" + \"for thirty years\" → Tương lai hoàn thành (will have been)."
+      },
+      {
+        "id": "ft_040",
+        "type": "mc",
+        "q": "Which sentence is grammatically WRONG?",
+        "opts": [
+          "I will let you know when I get the news.",
+          "I don't know when he will arrive.",
+          "We'll start the meeting as soon as she will arrive.",
+          "By 6 PM, the painters will have finished the hallway."
+        ],
+        "ans": 2,
+        "exp": "C sai vì dùng \"will\" sau \"as soon as\". (Câu B đúng vì \"when he will arrive\" là mệnh đề danh từ làm tân ngữ của \"know\", không phải mệnh đề thời gian!)."
+      },
+      {
+        "id": "ft_041",
+        "type": "mc",
+        "q": "I'm not sure when the package ___, because the courier didn't give a time.",
+        "opts": [
+          "arrives",
+          "will arrive",
+          "arrived",
+          "has arrived"
+        ],
+        "ans": 1,
+        "exp": "Bẫy cực hay! Ở đây \"when the package will arrive\" là mệnh đề danh từ (câu hỏi gián tiếp sau \"not sure\"), nên DÙNG \"will arrive\"!"
+      },
+      {
+        "id": "ft_042",
+        "type": "mc",
+        "q": "Hurry up! The plane is ___ take off in five minutes!",
+        "opts": [
+          "about to",
+          "going",
+          "will",
+          "due"
+        ],
+        "ans": 0,
+        "exp": "\"be about to + V1\" = sắp sửa xảy ra ngay tức thì."
+      },
+      {
+        "id": "ft_043",
+        "type": "mc",
+        "q": "The new bridge is ___ to open to traffic next spring.",
+        "opts": [
+          "due",
+          "about",
+          "will",
+          "going for"
+        ],
+        "ans": 0,
+        "exp": "\"be due to + V1\" = theo lịch dự kiến sẽ..."
+      },
+      {
+        "id": "ft_044",
+        "type": "mc",
+        "q": "By the end of the marathon, the runners ___ for nearly four hours.",
+        "opts": [
+          "will run",
+          "will have been running",
+          "will be run",
+          "have been running"
+        ],
+        "ans": 1,
+        "exp": "\"By the end of...\" + \"for nearly four hours\" nhấn mạnh thời lượng liên tục → Future Perfect Continuous (will have been running)."
+      },
+      {
+        "id": "ft_045",
+        "type": "mc",
+        "q": "What is the difference between \"I'll call him\" and \"I'm going to call him\"?",
+        "opts": [
+          "No difference at all.",
+          "\"I'll call him\" = quyết định ngay lúc nói; \"I'm going to call him\" = đã định gọi từ trước.",
+          "\"I'm going to call him\" is more polite.",
+          "\"I'll call him\" is for past habits."
+        ],
+        "ans": 1,
+        "exp": "will = quyết định tức thì; be going to = dự định sẵn."
+      },
+      {
+        "id": "ft_046",
+        "type": "mc",
+        "q": "___ we order some pizza for dinner? Nobody feels like cooking tonight.",
+        "opts": [
+          "Will",
+          "Shall",
+          "Are",
+          "Do"
+        ],
+        "ans": 1,
+        "exp": "Gợi ý / rủ rê với \"I / we\" dùng \"Shall we...?\""
+      },
+      {
+        "id": "ft_047",
+        "type": "fill",
+        "q": "Sửa lỗi: \"Call me as soon as you will finish the interview.\" → gõ động từ đúng:",
+        "hint": "Bỏ \"will\" sau \"as soon as\"",
+        "ans": [
+          "finish",
+          "have finished"
+        ],
+        "exp": "as soon as you finish / have finished."
+      },
+      {
+        "id": "ft_048",
+        "type": "fill",
+        "q": "Quiet! The play is ___ to begin! (1 từ: about / due)",
+        "hint": "Sắp sửa diễn ra ngay lập tức",
+        "ans": [
+          "about"
+        ],
+        "exp": "is about to begin."
+      },
+      {
+        "id": "ft_049",
+        "type": "fill",
+        "q": "By next month, she (work) ___ at this studio for five full years.",
+        "hint": "Tương lai hoàn thành / hoàn thành tiếp diễn",
+        "ans": [
+          "will have worked",
+          "will have been working"
+        ],
+        "exp": "will have worked / will have been working."
+      },
+      {
+        "id": "ft_050",
+        "type": "fill",
+        "q": "___ we take a short break before moving to the next section? (gợi ý lịch sự với \"we\")",
+        "hint": "Will / Shall",
+        "ans": [
+          "Shall"
+        ],
+        "exp": "Shall we...?"
+      }
+    ]
+  },
+  {
+    "id": "sva",
+    "title": "Hòa hợp Chủ ngữ – Động từ (Subject–Verb Agreement)",
+    "lessons": [
+      {
+        "t": "1. Nguyên tắc gốc & Đại từ bất định (Everyone, Somebody, Nothing...)",
+        "tag": "Cốt lõi",
+        "html": "<ul>\n          <li><b>Chủ ngữ số ít → Động từ số ít</b> (<code>is, was, has, V-s/es</code>) · <b>Chủ ngữ số nhiều → Động từ số nhiều</b> (<code>are, were, have, V1</code>).</li>\n          <li><b>Đại từ bất định LUÔN chia SỐ ÍT:</b> <code>everyone, everybody, everything, someone, somebody, something, anyone, anybody, anything, no one, nobody, nothing</code>.<br>\n            ✅ <i><b>Everyone</b> in the room <b>was</b> surprised.</i> (❌ <s>Everyone were</s>).</li>\n          <li><b><code>Each / Every</code> luôn chia SỐ ÍT:</b> <i><b>Every</b> student and teacher <b>has</b> an ID card.</i> · <i><b>Each</b> of the books <b>is</b> signed.</i></li>\n        </ul>"
+      },
+      {
+        "t": "2. Bẫy Cụm giới từ & Cụm xen ngang (Along with, As well as...)",
+        "tag": "Rất hay sai",
+        "html": "<ul>\n          <li><b>Tìm Danh từ trung tâm (Head Noun) TRƯỚC giới từ <code>of / in / on / with / for</code>:</b><br>\n            VD: <i><b>The box</b> of old letters <b>is</b> on the shelf.</i> (Chủ ngữ chính là <i>The box</i> — số ít, KHÔNG phải <i>letters</i>!).</li>\n          <li><b>Cụm xen ngang (<code>along with, together with, as well as, accompanied by</code>):</b> bỏ qua cụm này, chia động từ theo <b>chủ ngữ ĐỨNG ĐẦU</b>!<br>\n            VD: <i><b>My sister</b>, along with her two friends, <b>is</b> coming over tonight.</i></li>\n        </ul>"
+      },
+      {
+        "t": "3. Quy tắc AND · OR · EITHER...OR · NEITHER...NOR",
         "tag": "Hay thi",
-        "html": "<ul>\n          <li><b><code>Because / Since / As</code> + S + V</b> vs. <b><code>Because of / Due to / Owing to / On account of</code> + N / V-ing</b>.<br>\n            ⚠️ <i>Due to</i> chuẩn học thuật thường đi sau <i>be</i> (<i>The delay was due to...</i>) hoặc đầu câu kèm cụm danh từ; tránh viết <s>due to + S + V</s>!</li>\n          <li><b><code>so + Adj/Adv + that + S + V</code></b> vs. <b><code>such + (a/an) + Adj + N + that + S + V</code></b>.<br>\n            ⚠️ Ngoại lệ đặc biệt: <code>so <b>many / much / few / little</b> + N + that</code> (VD: <i><b>so much</b> traffic that...</i>, KHÔNG dùng <i>such much</i>).</li>\n          <li><b>Đảo ngữ nhấn mạnh (Nâng cao):</b> <code>So + Adj + be + S + that...</code> · <code>Such + be + N + that...</code><br>\n            VD: <i><b>So severe was</b> the drought that crop yields halved.</i></li>\n        </ul>"
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Cấu trúc</th><th>Cách chia động từ</th><th>Ví dụ</th></tr></thead>\n          <tbody>\n            <tr><td><code>A and B</code></td><td><b>Số nhiều</b> (trừ khi chỉ cùng 1 món/người)</td><td><i>Tom and Anna <b>are</b> here.</i><br>(Nhưng: <i>Bread and butter <b>is</b> my breakfast.</i>)</td></tr>\n            <tr><td><code>Either A or B</code><br><code>Neither A nor B</code><br><code>Not only A but also B</code></td><td>Chia theo <b>B (chủ ngữ gần động từ nhất!)</b></td><td><i>Neither the coach nor <b>the players were</b> happy.</i><br><i>Neither the players nor <b>the coach was</b> happy.</i></td></tr>\n          </tbody>\n        </table>"
       },
       {
-        "t": "4. Tương phản & Nhượng bộ nâng cao (Concession & Contrast)",
+        "t": "4. There is / There are · Chủ ngữ V-ing · Tiền / Thời gian / Khoảng cách",
+        "tag": "Cốt lõi",
+        "html": "<ul>\n          <li><b><code>There is / There are</code>:</b> chia theo <b>danh từ đứng SAU</b> động từ.<br>\n            VD: <i>There <b>is</b> a cafe and two banks on this street.</i> · <i>There <b>are</b> two banks on this street.</i></li>\n          <li><b>Chủ ngữ là <code>V-ing</code> hoặc <code>To-V</code>:</b> luôn chia <b>số ít</b>.<br>\n            VD: <i><b>Swimming</b> every morning <b>keeps</b> me energetic.</i></li>\n          <li><b>Khoảng thời gian, số tiền, khoảng cách, cân nặng (xem như 1 tổng thể):</b> chia <b>số ít</b>.<br>\n            VD: <i><b>Ten kilometers is</b> too far to walk.</i> · <i><b>Fifty dollars was</b> enough for dinner.</i></li>\n        </ul>"
+      },
+      {
+        "t": "5. A number of vs. The number of · Phần trăm & Phân số",
+        "tag": "Cực hay thi",
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Cấu trúc</th><th>Nghĩa</th><th>Chia động từ</th></tr></thead>\n          <tbody>\n            <tr><td><b><code>A number of + N số nhiều</code></b></td><td>Nhiều (= many)</td><td><b>Số nhiều:</b> <i>A number of flights <b>were</b> delayed.</i></td></tr>\n            <tr><td><b><code>The number of + N số nhiều</code></b></td><td>Con số / số lượng</td><td><b>Số ít:</b> <i>The number of tourists <b>has</b> grown.</i></td></tr>\n            <tr><td><b><code>X% / Half / Most / All + of + N</code></b></td><td>Phụ thuộc vào <b>N sau of</b></td><td><i>50% of <b>the cake is</b> gone.</i> vs. <i>50% of <b>the apples are</b> ripe.</i></td></tr>\n          </tbody>\n        </table>"
+      },
+      {
+        "t": "6. Bẫy nâng cao: Danh từ đuôi -s số ít, The + Adj & One of the... who",
         "tag": "Nâng cao",
-        "html": "<ul>\n          <li><b><code>Whereas / While</code></b>: so sánh 2 vế đối lập song song (rất hay dùng khi đối chiếu 2 vế).<br>\n            VD: <i>Urban areas enjoy fast broadband, <b>whereas</b> rural towns often lag behind.</i></li>\n          <li><b>Đảo tính từ / trạng từ với <code>as / though</code>:</b> <code>Adj/Adv + as/though + S + V, S + V</code> (= Mặc dù...).<br>\n            VD: <i><b>Attractive as</b> the proposal may seem, it is financially unviable.</i></li>\n          <li><b><code>Much as + S + V</code></b> (= Mặc dù rất...): <i><b>Much as</b> I admire his ambition, I disagree with his method.</i></li>\n          <li><b><code>No matter + how/what/who/where</code></b> = <b><code>However / Whatever / Whoever</code></b>:<br>\n            VD: <i><b>However</b> costly the transition may be, delaying climate action will cost far more.</i></li>\n        </ul>"
+        "html": "<ul>\n          <li><b>Có đuôi <code>-s</code> nhưng là SỐ ÍT:</b> <code>news, mathematics, physics, economics, politics, gymnastics</code> → <i>Physics <b>is</b> fascinating.</i></li>\n          <li><b><code>The + Tính từ</code> chỉ nhóm người → luôn SỐ NHIỀU:</b> <i>The elderly <b>need</b> regular check-ups.</i></li>\n          <li><b><code>One of the + N số nhiều + who/that</code> → SỐ NHIỀU</b> (bổ nghĩa cho N số nhiều), nhưng <b><code>The only one of the + N số nhiều + who</code> → SỐ ÍT</b>!<br>\n            VD: <i>He is one of the chefs who <b>work</b> here.</i> vs. <i>He is <b>the only one</b> of the chefs who <b>speaks</b> French.</i></li>\n        </ul>"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "sv_001",
+        "type": "mc",
+        "q": "Everyone in my office ___ forward to the long holiday weekend.",
+        "opts": [
+          "are looking",
+          "is looking",
+          "look",
+          "were looking"
+        ],
+        "ans": 1,
+        "exp": "\"Everyone\" luôn chia động từ số ít → is looking."
       },
       {
-        "t": "5. Mục đích (Purpose) & Cảnh báo (Lest / For fear of)",
-        "tag": "Nâng cao",
-        "html": "<ul>\n          <li><b>Cùng chủ ngữ:</b> <code>in order (not) to / so as (not) to + V1</code> (VD: <i>Policies were tightened <b>so as not to</b> trigger inflation.</i>)</li>\n          <li><b>Khác chủ ngữ:</b> <code>so that / in order that + S + can/could/may/might/will/would + V1</code>.</li>\n          <li><b><code>lest + S + (should) + V1</code></b> (= để khỏi, sợ rằng — Bẫy ngữ pháp): <i>The bank raised rates <b>lest</b> inflation <b>spiral</b> out of control.</i></li>\n          <li><b><code>for fear of + N/V-ing</code></b> vs. <b><code>for fear that + S + might/should + V1</code></b>.</li>\n        </ul>"
+        "id": "sv_002",
+        "type": "mc",
+        "q": "Nobody ___ why the elevator stopped working this morning.",
+        "opts": [
+          "know",
+          "knows",
+          "are knowing",
+          "have known"
+        ],
+        "ans": 1,
+        "exp": "\"Nobody\" là đại từ bất định → chia số ít (knows)."
       },
       {
-        "t": "6. Cấu trúc song song (Parallelism) với Liên từ tương quan",
+        "id": "sv_003",
+        "type": "mc",
+        "q": "There ___ three new messages waiting in your inbox.",
+        "opts": [
+          "is",
+          "are",
+          "was",
+          "has been"
+        ],
+        "ans": 1,
+        "exp": "Danh từ sau \"There\" là \"three new messages\" (số nhiều) → are."
+      },
+      {
+        "id": "sv_004",
+        "type": "mc",
+        "q": "Learning a foreign language ___ patience and daily practice.",
+        "opts": [
+          "take",
+          "takes",
+          "are taking",
+          "have taken"
+        ],
+        "ans": 1,
+        "exp": "Chủ ngữ là cụm V-ing (\"Learning...\") luôn chia số ít → takes."
+      },
+      {
+        "id": "sv_005",
+        "type": "mc",
+        "q": "The keys to my apartment ___ on the dining table.",
+        "opts": [
+          "is",
+          "are",
+          "was",
+          "has been"
+        ],
+        "ans": 1,
+        "exp": "Chủ ngữ chính là \"The keys\" (số nhiều, trước giới từ \"to\") → are."
+      },
+      {
+        "id": "sv_006",
+        "type": "mc",
+        "q": "Each of the rooms in this guesthouse ___ its own balcony.",
+        "opts": [
+          "have",
+          "has",
+          "are having",
+          "were having"
+        ],
+        "ans": 1,
+        "exp": "\"Each of + N số nhiều\" luôn chia số ít → has."
+      },
+      {
+        "id": "sv_007",
+        "type": "mc",
+        "q": "Two hours ___ a long time to wait for a table at a restaurant.",
+        "opts": [
+          "are",
+          "were",
+          "is",
+          "have been"
+        ],
+        "ans": 2,
+        "exp": "Khoảng thời gian xem như 1 đơn vị → chia số ít (is)."
+      },
+      {
+        "id": "sv_008",
+        "type": "mc",
+        "q": "Something in the refrigerator ___ really strange — let's check the milk.",
+        "opts": [
+          "smell",
+          "smells",
+          "are smelling",
+          "have smelled"
+        ],
+        "ans": 1,
+        "exp": "\"Something\" luôn chia số ít → smells."
+      },
+      {
+        "id": "sv_009",
+        "type": "mc",
+        "q": "My favorite pair of jeans ___ in the laundry basket.",
+        "opts": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "ans": 1,
+        "exp": "Chủ ngữ chính là \"My favorite PAIR\" (số ít) → is. (Nếu chỉ có \"My jeans\" mới chia \"are\")."
+      },
+      {
+        "id": "sv_010",
+        "type": "mc",
+        "q": "Both of my cousins ___ in Melbourne now.",
+        "opts": [
+          "lives",
+          "live",
+          "is living",
+          "has lived"
+        ],
+        "ans": 1,
+        "exp": "\"Both of...\" luôn chia số nhiều → live."
+      },
+      {
+        "id": "sv_011",
+        "type": "mc",
+        "q": "Mathematics ___ always been my sister's strongest subject.",
+        "opts": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "ans": 1,
+        "exp": "Tên môn học đuôi -ics chia số ít → has."
+      },
+      {
+        "id": "sv_012",
+        "type": "mc",
+        "q": "Every child in the village ___ a free bicycle from the charity.",
+        "opts": [
+          "receive",
+          "receives",
+          "are receiving",
+          "have received"
+        ],
+        "ans": 1,
+        "exp": "\"Every + N\" luôn chia số ít → receives."
+      },
+      {
+        "id": "sv_013",
+        "type": "fill",
+        "q": "Everybody (love) ___ a good story.",
+        "hint": "Everybody → số ít",
+        "ans": [
+          "loves"
+        ],
+        "exp": "Everybody loves..."
+      },
+      {
+        "id": "sv_014",
+        "type": "fill",
+        "q": "There (be) ___ a pharmacy and two coffee shops across the street. (hiện tại)",
+        "hint": "Chia theo danh từ đứng gần nhất (\"a pharmacy\")",
+        "ans": [
+          "is"
+        ],
+        "exp": "There is a pharmacy and..."
+      },
+      {
+        "id": "sv_015",
+        "type": "fill",
+        "q": "Running five kilometers every morning (make) ___ me feel energized.",
+        "hint": "Chủ ngữ V-ing → số ít",
+        "ans": [
+          "makes"
+        ],
+        "exp": "makes."
+      },
+      {
+        "id": "sv_016",
+        "type": "fill",
+        "q": "Twenty dollars (be) ___ enough to cover lunch for both of us. (hiện tại)",
+        "hint": "Số tiền như 1 tổng thể",
+        "ans": [
+          "is"
+        ],
+        "exp": "Twenty dollars is..."
+      },
+      {
+        "id": "sv_017",
+        "type": "fill",
+        "q": "The news from our hometown (be) ___ very encouraging today.",
+        "hint": "\"news\" luôn chia số ít",
+        "ans": [
+          "is"
+        ],
+        "exp": "The news is..."
+      },
+      {
+        "id": "sv_018",
+        "type": "fill",
+        "q": "My sunglasses (be) ___ still on the dashboard of the car.",
+        "hint": "sunglasses → số nhiều",
+        "ans": [
+          "are"
+        ],
+        "exp": "My sunglasses are..."
+      },
+      {
+        "id": "sv_019",
+        "type": "mc",
+        "q": "The teacher, along with her twenty students, ___ visiting the science museum today.",
+        "opts": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "ans": 1,
+        "exp": "Cụm \"along with...\" bỏ qua; chủ ngữ chính là \"The teacher\" (số ít) → is."
+      },
+      {
+        "id": "sv_020",
+        "type": "mc",
+        "q": "Neither the manager nor the employees ___ informed about the sudden schedule change.",
+        "opts": [
+          "was",
+          "is",
+          "were",
+          "has been"
+        ],
+        "ans": 2,
+        "exp": "\"Neither A nor B\" chia theo B (\"the employees\" — số nhiều) → were."
+      },
+      {
+        "id": "sv_021",
+        "type": "mc",
+        "q": "Neither the employees nor the manager ___ informed about the sudden schedule change.",
+        "opts": [
+          "were",
+          "are",
+          "was",
+          "have been"
+        ],
+        "ans": 2,
+        "exp": "\"Neither A nor B\" chia theo B (\"the manager\" — số ít) → was."
+      },
+      {
+        "id": "sv_022",
+        "type": "mc",
+        "q": "A large number of tourists ___ visiting Hoi An during the lantern festival.",
+        "opts": [
+          "is",
+          "are",
+          "was",
+          "has been"
+        ],
+        "ans": 1,
+        "exp": "\"A number of + N số nhiều\" (= nhiều du khách) → chia số nhiều (are)."
+      },
+      {
+        "id": "sv_023",
+        "type": "mc",
+        "q": "The number of tourists visiting Hoi An ___ increased every year since 2022.",
+        "opts": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "ans": 1,
+        "exp": "\"The number of + N\" (= con số) → luôn chia số ít (has)."
+      },
+      {
+        "id": "sv_024",
+        "type": "mc",
+        "q": "Half of the orange juice ___ already been poured into glasses.",
+        "opts": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "ans": 1,
+        "exp": "Sau \"of\" là \"orange juice\" (không đếm được) → chia số ít (has)."
+      },
+      {
+        "id": "sv_025",
+        "type": "mc",
+        "q": "Half of the oranges in that basket ___ still too sour to eat.",
+        "opts": [
+          "is",
+          "are",
+          "was",
+          "has been"
+        ],
+        "ans": 1,
+        "exp": "Sau \"of\" là \"oranges\" (số nhiều) → chia số nhiều (are)."
+      },
+      {
+        "id": "sv_026",
+        "type": "mc",
+        "q": "The quality of the vegetables at this local market ___ much better than at the supermarket.",
+        "opts": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "ans": 1,
+        "exp": "Head noun là \"The quality\" (số ít, đứng trước \"of\") → is."
+      },
+      {
+        "id": "sv_027",
+        "type": "mc",
+        "q": "Either you or your brother ___ to pick up Mom from the train station.",
+        "opts": [
+          "have",
+          "has",
+          "are having",
+          "were"
+        ],
+        "ans": 1,
+        "exp": "\"Either A or B\" chia theo B (\"your brother\" — số ít) → has."
+      },
+      {
+        "id": "sv_028",
+        "type": "mc",
+        "q": "My best friend, as well as his parents, ___ moving to Da Nang next month.",
+        "opts": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "ans": 1,
+        "exp": "Chia theo chủ ngữ đứng trước \"as well as\" (\"My best friend\" — số ít) → is."
+      },
+      {
+        "id": "sv_029",
+        "type": "mc",
+        "q": "Sixty percent of the students in our school ___ to school by bicycle.",
+        "opts": [
+          "commutes",
+          "commute",
+          "is commuting",
+          "has commuted"
+        ],
+        "ans": 1,
+        "exp": "Danh từ sau \"of\" là \"students\" (số nhiều) → commute."
+      },
+      {
+        "id": "sv_030",
+        "type": "mc",
+        "q": "The police ___ currently interviewing several witnesses outside the bank.",
+        "opts": [
+          "is",
+          "are",
+          "was",
+          "has been"
+        ],
+        "ans": 1,
+        "exp": "\"The police\" luôn là danh từ tập hợp chia SỐ NHIỀU → are."
+      },
+      {
+        "id": "sv_031",
+        "type": "fill",
+        "q": "The price of fresh fruits (have) ___ gone up this winter.",
+        "hint": "Head noun là \"The price\"",
+        "ans": [
+          "has"
+        ],
+        "exp": "The price (số ít) → has."
+      },
+      {
+        "id": "sv_032",
+        "type": "fill",
+        "q": "A number of guests (have) ___ already arrived for the wedding.",
+        "hint": "A number of → số nhiều",
+        "ans": [
+          "have"
+        ],
+        "exp": "A number of + N số nhiều → have."
+      },
+      {
+        "id": "sv_033",
+        "type": "fill",
+        "q": "The number of participants in this workshop (be) ___ limited to twenty. (hiện tại)",
+        "hint": "The number of → số ít",
+        "ans": [
+          "is"
+        ],
+        "exp": "The number of → is."
+      },
+      {
+        "id": "sv_034",
+        "type": "fill",
+        "q": "Not only the salad but also the soups (be) ___ freshly made every morning.",
+        "hint": "Chia theo chủ ngữ gần nhất (\"the soups\")",
+        "ans": [
+          "are"
+        ],
+        "exp": "Not only A but also B chia theo B (the soups) → are."
+      },
+      {
+        "id": "sv_035",
+        "type": "fill",
+        "q": "Most of the furniture in this cabin (be) ___ handmade from pine wood. (hiện tại)",
+        "hint": "\"furniture\" không đếm được",
+        "ans": [
+          "is"
+        ],
+        "exp": "Most of + N không đếm được → is."
+      },
+      {
+        "id": "sv_036",
+        "type": "fill",
+        "q": "The captain, together with the entire crew, (be) ___ cheered by the crowd yesterday.",
+        "hint": "Chia theo \"The captain\" (quá khứ)",
+        "ans": [
+          "was"
+        ],
+        "exp": "The captain (số ít) + yesterday → was."
+      },
+      {
+        "id": "sv_037",
+        "type": "mc",
+        "q": "She is one of the few students who ___ spoken at the national conference.",
+        "opts": [
+          "has",
+          "have",
+          "is",
+          "was"
+        ],
+        "ans": 1,
+        "exp": "\"one of the [N số nhiều] who + V số nhiều\" (bổ nghĩa cho \"few students\") → have."
+      },
+      {
+        "id": "sv_038",
+        "type": "mc",
+        "q": "She is the only one of the students who ___ spoken at the national conference.",
+        "opts": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "ans": 1,
+        "exp": "Có \"the only one\" → chỉ duy nhất 1 người → chia số ít (has)!"
+      },
+      {
+        "id": "sv_039",
+        "type": "mc",
+        "q": "The elderly ___ often more sensitive to sudden temperature drops.",
+        "opts": [
+          "is",
+          "was",
+          "are",
+          "has been"
+        ],
+        "ans": 2,
+        "exp": "\"The + Adj\" chỉ nhóm người (the elderly) luôn chia số nhiều → are."
+      },
+      {
+        "id": "sv_040",
+        "type": "mc",
+        "q": "What we need right now ___ a clear plan and a calm head.",
+        "opts": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "ans": 1,
+        "exp": "Mệnh đề danh từ (\"What we need...\") làm chủ ngữ chia số ít → is."
+      },
+      {
+        "id": "sv_041",
+        "type": "mc",
+        "q": "Neither of the two routes ___ completely free of traffic during rush hour.",
+        "opts": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "ans": 1,
+        "exp": "Chuẩn ngữ pháp: \"Neither of + N số nhiều\" chia số ít → is."
+      },
+      {
+        "id": "sv_042",
+        "type": "mc",
+        "q": "Every man, woman, and child in the building ___ evacuated safely.",
+        "opts": [
+          "were",
+          "was",
+          "are",
+          "have been"
+        ],
+        "ans": 1,
+        "exp": "\"Every A, B, and C\" luôn chia số ít → was."
+      },
+      {
+        "id": "sv_043",
+        "type": "mc",
+        "q": "The statistics in this report ___ a clear rise in online learning.",
+        "opts": [
+          "shows",
+          "show",
+          "is showing",
+          "has shown"
+        ],
+        "ans": 1,
+        "exp": "\"The statistics\" = các con số thống kê → số nhiều (show). (Chỉ khi là môn Thống kê học mới chia số ít)."
+      },
+      {
+        "id": "sv_044",
+        "type": "mc",
+        "q": "Which sentence has a Subject–Verb Agreement ERROR?",
+        "opts": [
+          "A variety of local dishes are served at the night market.",
+          "The main cause of these delays is bad weather.",
+          "High levels of stress causes poor sleep quality.",
+          "Five hundred dollars is too much for a pair of sneakers."
+        ],
+        "ans": 2,
+        "exp": "Head noun là \"High levels\" (số nhiều) → phải là \"cause\", không phải \"causes\"."
+      },
+      {
+        "id": "sv_045",
+        "type": "mc",
+        "q": "More than one passenger ___ complained about the broken air conditioner.",
+        "opts": [
+          "have",
+          "has",
+          "are",
+          "were"
+        ],
+        "ans": 1,
+        "exp": "Bẫy! \"More than one + N số ít\" tuy nghĩa nhiều hơn 1 nhưng ngữ pháp vẫn chia SỐ ÍT → has!"
+      },
+      {
+        "id": "sv_046",
+        "type": "mc",
+        "q": "The singer and songwriter ___ releasing a brand-new acoustic album this Friday. (1 người đảm nhận cả 2 vai trò)",
+        "opts": [
+          "are",
+          "is",
+          "were",
+          "have been"
+        ],
+        "ans": 1,
+        "exp": "Chỉ có 1 mạo từ \"The\" → chỉ cùng 1 người vừa là ca sĩ vừa là nhạc sĩ → chia số ít (is)."
+      },
+      {
+        "id": "sv_047",
+        "type": "fill",
+        "q": "Sửa lỗi: \"One of my best friends are getting married in May.\" → gõ động từ đúng:",
+        "hint": "Chủ ngữ chính là \"One\"",
+        "ans": [
+          "is"
+        ],
+        "exp": "One of + N số nhiều → chia số ít (is)."
+      },
+      {
+        "id": "sv_048",
+        "type": "fill",
+        "q": "The unemployed (deserve) ___ better access to job-training programs.",
+        "hint": "The + Adj chỉ nhóm người → số nhiều",
+        "ans": [
+          "deserve"
+        ],
+        "exp": "The unemployed = số nhiều → deserve."
+      },
+      {
+        "id": "sv_049",
+        "type": "fill",
+        "q": "He is the only one of my colleagues who (own) ___ an electric car.",
+        "hint": "Chú ý \"the only one\"",
+        "ans": [
+          "owns"
+        ],
+        "exp": "the only one of... who → chia số ít (owns)."
+      },
+      {
+        "id": "sv_050",
+        "type": "fill",
+        "q": "That she remembered everyone's birthday (show) ___ how thoughtful she is.",
+        "hint": "Mệnh đề \"That...\" làm chủ ngữ → số ít",
+        "ans": [
+          "shows"
+        ],
+        "exp": "Mệnh đề danh từ làm chủ ngữ chia số ít → shows."
+      }
+    ]
+  },
+  {
+    "id": "complex",
+    "title": "Liên từ & Câu ghép / Câu phức (Conjunctions & Complex Sentences)",
+    "lessons": [
+      {
+        "t": "1. Câu đơn, Câu ghép (FANBOYS) & Câu phức là gì?",
+        "tag": "Cốt lõi",
+        "html": "<ul>\n          <li><b>Câu đơn (Simple):</b> 1 mệnh đề độc lập (<i>It rained heavily.</i>)</li>\n          <li><b>Câu ghép (Compound):</b> nối 2 mệnh đề ngang hàng bằng <b>FANBOYS</b> (<code>for, and, nor, but, or, yet, so</code>) kèm dấu phẩy phía trước:<br>\n            VD: <i>It rained heavily<b>, so</b> we stayed indoors.</i></li>\n          <li><b>Câu phức (Complex):</b> 1 mệnh đề chính + 1 mệnh đề phụ bắt đầu bằng liên từ (<code>because, although, when, if, while, whereas</code>):<br>\n            VD: <i><b>Although</b> it rained heavily<b>,</b> we still went hiking.</i> (Đưa mệnh đề phụ lên đầu thì có dấu phẩy giữa 2 vế).</li>\n        </ul>"
+      },
+      {
+        "t": "2. Nhóm Nguyên nhân – Kết quả: Because vs. Because of / Due to",
         "tag": "Hay sai",
-        "html": "<p>Các cặp <code>not only... but also</code>, <code>both... and</code>, <code>either... or</code>, <code>neither... nor</code>, <code>whether... or</code> đòi hỏi 2 vế phải <b>cùng dạng từ loại / cấu trúc ngữ pháp</b>.</p>\n        <ul>\n          <li>❌ <s>The policy not only reduces congestion <b>but also</b> air quality improves.</s> (V vs. Clause — lệch cấu trúc!)</li>\n          <li>✅ <i>The policy <b>not only reduces</b> congestion <b>but also improves</b> air quality.</i> (V + V)</li>\n          <li><b>Đảo ngữ <code>Not only</code> đầu câu:</b> <code>Not only + trợ ĐT + S + V, but S + also + V.</code><br>\n            VD: <i><b>Not only does</b> cycling cut emissions, <b>but</b> it <b>also</b> lowers healthcare costs.</i></li>\n        </ul>"
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>+ Mệnh đề (S + V)</th><th>+ Cụm danh từ / V-ing</th><th>Trạng từ nối kết quả (sau <code>;</code> hoặc <code>.</code>)</th></tr></thead>\n          <tbody>\n            <tr><td><code>because, since, as</code></td><td><code>because of, due to, owing to</code></td><td><code>therefore, consequently, as a result</code></td></tr>\n          </tbody>\n        </table>\n        <p class=\"np-tip\"><b>⚠️ Cấm dùng lặp:</b> KHÔNG viết <s><b>Because</b> I was tired<b>, so</b> I went to bed early.</s> → chỉ chọn <b>1 trong 2</b>: ✅ <i><b>Because</b> I was tired, I went to bed early</i> HOẶC ✅ <i>I was tired<b>, so</b> I went to bed early.</i></p>"
+      },
+      {
+        "t": "3. Nhóm Tương phản: Although vs. Despite / In spite of vs. However",
+        "tag": "Rất hay nhầm",
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Từ nối</th><th>Theo sau là gì?</th><th>Ví dụ chuẩn</th></tr></thead>\n          <tbody>\n            <tr><td><code>although / even though / though</code></td><td><b>Mệnh đề (S + V)</b></td><td><i><b>Although</b> he was tired, he finished the book.</i> (❌ cấm thêm <i>but</i>!)</td></tr>\n            <tr><td><code>despite / in spite of</code></td><td><b>Cụm danh từ / V-ing</b></td><td><i><b>Despite</b> the rain, they played on.</i> · <i><b>Despite</b> being tired...</i><br>Muốn đi với mệnh đề: <code>despite <b>the fact that</b> + S + V</code>.</td></tr>\n            <tr><td><code>however / nevertheless</code></td><td>Đứng đầu câu mới hoặc sau <b><code>;</code></b></td><td><i>It was expensive<b>; however,</b> it lasted for years.</i></td></tr>\n            <tr><td><code>while / whereas</code></td><td><b>Mệnh đề đối lập</b></td><td><i>I love coffee, <b>whereas</b> my sister prefers tea.</i></td></tr>\n          </tbody>\n        </table>"
+      },
+      {
+        "t": "4. Mục đích (In order to / So that) & Kết quả (So...that / Such...that)",
+        "tag": "Hay thi",
+        "html": "<ul>\n          <li><b>Mục đích cùng chủ ngữ:</b> <code>to / in order (not) to / so as (not) to + V1</code><br>\n            VD: <i>She left early <b>in order not to</b> miss the train.</i> (❌ <s>in order to not</s>).</li>\n          <li><b>Mục đích có mệnh đề sau:</b> <code>so that + S + can/could/will/would + V1</code><br>\n            VD: <i>Speak louder <b>so that</b> everyone in the back <b>can</b> hear you.</i></li>\n          <li><b>Quá... đến nỗi mà:</b> <code>so + Adj/Adv + that</code> vs. <code>such + (a/an) + Adj + N + that</code>.<br>\n            ⚠️ <b>Ngoại lệ:</b> <code>so many / much / few / little + N + that</code> (VD: <i><b>so much</b> traffic that...</i>).</li>\n        </ul>"
+      },
+      {
+        "t": "5. Lỗi dấu câu hay gặp: Comma Splice (Nối 2 câu chỉ bằng dấu phẩy)",
+        "tag": "Bẫy ngữ pháp",
+        "html": "<p>Không được nối 2 mệnh đề độc lập chỉ bằng dấu phẩy (kể cả khi có <code>however</code> hoặc <code>therefore</code>)!</p>\n        <ul>\n          <li>❌ <s>I studied hard, however, I still felt nervous.</s></li>\n          <li>✅ <i>I studied hard<b>; however,</b> I still felt nervous.</i></li>\n          <li>✅ <i>I studied hard<b>. However,</b> I still felt nervous.</i></li>\n          <li>✅ <i>I studied hard<b>, but</b> I still felt nervous.</i></li>\n        </ul>"
+      },
+      {
+        "t": "6. Mở rộng nâng cao: Cặp tương quan & Đảo ngữ nhấn mạnh",
+        "tag": "Nâng cao",
+        "html": "<ul>\n          <li><b>Cặp liên từ song song (2 vế phải cùng dạng từ):</b> <code>both... and</code> · <code>either... or</code> · <code>neither... nor</code> · <code>not only... but also</code> · <code>whether... or</code>.</li>\n          <li><b>Đảo ngữ với <code>Not only</code> đầu câu:</b> <code>Not only + trợ ĐT + S + V, but S + also + V.</code><br>\n            VD: <i><b>Not only does</b> cycling save money, <b>but</b> it <b>also</b> keeps you fit.</i></li>\n          <li><b>Nhượng bộ nâng cao:</b> <code>No matter how / However + Adj + S + V</code> (<i><b>However</b> hard I tried, I couldn't open the jar.</i>) · <code>Adj + as/though + S + V</code> (<i><b>Tired as</b> she was, she kept smiling.</i>).</li>\n        </ul>"
       }
     ],
     "exercises": [
       {
         "id": "cx_001",
         "type": "mc",
-        "q": "___ stringent regulations have been enacted, illegal logging persists in remote regions.",
+        "q": "We canceled the picnic ___ it started pouring rain.",
         "opts": [
-          "Despite",
-          "In spite of",
-          "Although",
-          "However"
+          "because of",
+          "because",
+          "despite",
+          "so"
         ],
-        "ans": 2,
-        "exp": "Theo sau là mệnh đề đầy đủ (\"stringent regulations have been enacted\") → Although."
+        "ans": 1,
+        "exp": "Theo sau là mệnh đề (\"it started pouring rain\") chỉ nguyên nhân → because."
       },
       {
         "id": "cx_002",
         "type": "mc",
-        "q": "___ the substantial rise in tuition fees, university enrollment continued to grow.",
+        "q": "We canceled the picnic ___ the heavy rain.",
         "opts": [
-          "Although",
-          "Even though",
-          "Despite",
-          "Whereas"
+          "because",
+          "since",
+          "because of",
+          "although"
         ],
         "ans": 2,
-        "exp": "Theo sau là cụm danh từ (\"the substantial rise...\") → Despite."
+        "exp": "Theo sau là cụm danh từ (\"the heavy rain\") → because of."
       },
       {
         "id": "cx_003",
         "type": "mc",
-        "q": "___ having limited natural resources, Singapore achieved remarkable economic prosperity.",
+        "q": "___ he studied all night, he still looked cheerful the next morning.",
         "opts": [
-          "Although",
           "Despite",
-          "However",
-          "Whereas"
+          "In spite of",
+          "Although",
+          "Because of"
         ],
-        "ans": 1,
-        "exp": "Sau giới từ nối \"Despite\" dùng V-ing (\"having...\") → Despite having."
+        "ans": 2,
+        "exp": "Theo sau là mệnh đề (\"he studied all night\") chỉ tương phản → Although."
       },
       {
         "id": "cx_004",
         "type": "mc",
-        "q": "The new subway line eased congestion downtown; ___, suburban commuters saw little improvement.",
+        "q": "___ the long flight, she didn't feel jet-lagged at all.",
         "opts": [
-          "although",
-          "whereas",
-          "nevertheless",
-          "despite"
+          "Although",
+          "Even though",
+          "Despite",
+          "Whereas"
         ],
         "ans": 2,
-        "exp": "Giữa dấu chấm phẩy (;) và dấu phẩy (,) cần trạng từ liên kết → nevertheless."
+        "exp": "Theo sau là cụm danh từ (\"the long flight\") → Despite."
       },
       {
         "id": "cx_005",
         "type": "mc",
-        "q": "___ the fact that automation eliminates routine jobs, it also creates demand for technical specialists.",
+        "q": "I wanted to buy those sneakers, ___ they were out of my size.",
         "opts": [
-          "Although",
-          "Despite",
-          "However",
-          "Even though"
+          "so",
+          "but",
+          "because",
+          "although"
         ],
         "ans": 1,
-        "exp": "Cấu trúc cố định: Despite the fact that + S + V (không nói \"Although the fact that\")."
+        "exp": "Nối 2 mệnh đề tương phản sau dấu phẩy (FANBOYS) → but."
       },
       {
         "id": "cx_006",
         "type": "mc",
-        "q": "Flight cancellations spiked across Europe ___ an unprecedented shortage of air-traffic controllers.",
-        "opts": [
-          "because",
-          "since",
-          "owing to",
-          "as"
-        ],
-        "ans": 2,
-        "exp": "Theo sau là cụm danh từ (\"an unprecedented shortage...\") → owing to / due to / because of."
-      },
-      {
-        "id": "cx_007",
-        "type": "mc",
-        "q": "The experiment failed to produce conclusive results; ___, the team had to redesign the protocol.",
-        "opts": [
-          "because",
-          "consequently",
-          "due to",
-          "so that"
-        ],
-        "ans": 1,
-        "exp": "Giữa \";\" và \",\" chỉ kết quả cần trạng từ liên kết → consequently / therefore."
-      },
-      {
-        "id": "cx_008",
-        "type": "mc",
-        "q": "Solar energy output peaks in summer, ___ wind power tends to be stronger during winter months.",
-        "opts": [
-          "despite",
-          "however",
-          "whereas",
-          "therefore"
-        ],
-        "ans": 2,
-        "exp": "Nối 2 mệnh đề đối lập sau dấu phẩy (không có chấm phẩy) → liên từ phụ thuộc \"whereas\"."
-      },
-      {
-        "id": "cx_009",
-        "type": "mc",
-        "q": "___ the vaccine was developed rapidly, it still underwent rigorous clinical trials.",
-        "opts": [
-          "Despite",
-          "In spite of",
-          "Even though",
-          "Nevertheless"
-        ],
-        "ans": 2,
-        "exp": "Theo sau là mệnh đề (\"the vaccine was developed...\") → Even though."
-      },
-      {
-        "id": "cx_010",
-        "type": "mc",
-        "q": "The coastal highway was closed for three days ___ severe landslides.",
-        "opts": [
-          "because",
-          "due to",
-          "since",
-          "therefore"
-        ],
-        "ans": 1,
-        "exp": "Trước cụm danh từ \"severe landslides\" → due to."
-      },
-      {
-        "id": "cx_011",
-        "type": "mc",
-        "q": "___ some argue that zoos protect endangered species, others contend that captivity causes distress.",
-        "opts": [
-          "Despite",
-          "However",
-          "While",
-          "Owing to"
-        ],
-        "ans": 2,
-        "exp": "Mở đầu mệnh đề tương phản (S + V) → While / Whereas / Although."
-      },
-      {
-        "id": "cx_012",
-        "type": "fill",
-        "q": "___ the heavy investment in broadband, rural speeds remain sluggish. (Although / Despite)",
-        "hint": "Theo sau là cụm danh từ",
-        "ans": [
-          "Despite"
-        ],
-        "exp": "Cụm danh từ \"the heavy investment...\" → Despite."
-      },
-      {
-        "id": "cx_013",
-        "type": "fill",
-        "q": "The project ran over budget; ___, the municipality decided to pause phase two. (therefore / because)",
-        "hint": "Giữa dấu ; và dấu , chỉ kết quả",
-        "ans": [
-          "therefore",
-          "consequently",
-          "thus",
-          "hence"
-        ],
-        "exp": "Trạng từ liên kết chỉ kết quả giữa \";\" và \",\" → therefore / consequently."
-      },
-      {
-        "id": "cx_014",
-        "type": "fill",
-        "q": "In ___ of strict penalties, cybercrime rates have climbed sharply.",
-        "hint": "Cụm giới từ đồng nghĩa với Despite",
-        "ans": [
-          "spite"
-        ],
-        "exp": "In spite of = Despite."
-      },
-      {
-        "id": "cx_015",
-        "type": "fill",
-        "q": "Several flights were diverted ___ to dense fog at the airport.",
-        "hint": "Cụm giới từ chỉ nguyên nhân (_ to)",
-        "ans": [
-          "due",
-          "owing"
-        ],
-        "exp": "due to / owing to + N."
-      },
-      {
-        "id": "cx_016",
-        "type": "fill",
-        "q": "Despite the ___ that housing costs have soared, young professionals still flock to megacities.",
-        "hint": "Cụm chuyển Despite + mệnh đề",
-        "ans": [
-          "fact"
-        ],
-        "exp": "Despite the fact that + S + V."
-      },
-      {
-        "id": "cx_017",
-        "type": "mc",
-        "q": "Which sentence is grammatically CORRECT (no comma splice or conjunction error)?",
-        "opts": [
-          "Although fossil fuels are cheap, but they cause severe pollution.",
-          "Fossil fuels are cheap, however, they cause severe pollution.",
-          "Fossil fuels are cheap; however, they cause severe pollution.",
-          "Despite fossil fuels are cheap, they cause severe pollution."
-        ],
-        "ans": 2,
-        "exp": "A thừa \"but\"; B lỗi comma splice với \"however\"; D dùng \"Despite + mệnh đề\" sai; C dùng \"; however,\" chuẩn."
-      },
-      {
-        "id": "cx_018",
-        "type": "mc",
-        "q": "Which sentence is grammatically CORRECT?",
-        "opts": [
-          "Tuition is expensive, therefore many students take loans.",
-          "Tuition is expensive; therefore, many students take loans.",
-          "Because tuition is expensive, so many students take loans.",
-          "Due to tuition is expensive, many students take loans."
-        ],
-        "ans": 1,
-        "exp": "A lỗi comma splice; C thừa \"so\" khi đã có \"Because\"; D sai \"Due to + mệnh đề\"; B đúng."
-      },
-      {
-        "id": "cx_019",
-        "type": "mc",
-        "q": "Which sentence contains a COMMA SPLICE error?",
-        "opts": [
-          "The city expanded its bus fleet, yet traffic congestion worsened.",
-          "While the city expanded its bus fleet, traffic congestion worsened.",
-          "The city expanded its bus fleet, traffic congestion still worsened.",
-          "The city expanded its bus fleet; nevertheless, traffic congestion worsened."
-        ],
-        "ans": 2,
-        "exp": "C nối 2 mệnh đề độc lập chỉ bằng dấu phẩy mà không có liên từ → lỗi comma splice."
-      },
-      {
-        "id": "cx_020",
-        "type": "mc",
-        "q": "Which sentence is grammatically CORRECT?",
-        "opts": [
-          "Even though the policy was unpopular, it reduced emissions.",
-          "Even though the policy was unpopular, but it reduced emissions.",
-          "In spite of the policy was unpopular, it reduced emissions.",
-          "The policy was unpopular, nonetheless, it reduced emissions."
-        ],
-        "ans": 0,
-        "exp": "A đúng chuẩn \"Even though + S + V, S + V\"."
-      },
-      {
-        "id": "cx_021",
-        "type": "mc",
-        "q": "Choose the best way to join: \"AI speeds up diagnosis.\" + \"Human oversight remains vital.\"",
-        "opts": [
-          "AI speeds up diagnosis, however, human oversight remains vital.",
-          "AI speeds up diagnosis, yet human oversight remains vital.",
-          "Although AI speeds up diagnosis, yet human oversight remains vital.",
-          "Despite AI speeding up diagnosis, but human oversight remains vital."
-        ],
-        "ans": 1,
-        "exp": "\"yet\" là liên từ kết hợp (FANBOYS) dùng đúng sau dấu phẩy để nối 2 mệnh đề độc lập."
-      },
-      {
-        "id": "cx_022",
-        "type": "mc",
-        "q": "Which sentence is grammatically CORRECT?",
-        "opts": [
-          "Since the budget was cut, therefore several clinics closed.",
-          "The budget was cut, consequently several clinics closed.",
-          "Because of the budget cut, several clinics closed.",
-          "Owing to the budget was cut, several clinics closed."
-        ],
-        "ans": 2,
-        "exp": "C dùng \"Because of + N\" chuẩn; A thừa \"therefore\"; B lỗi comma splice; D sai \"Owing to + clause\"."
-      },
-      {
-        "id": "cx_023",
-        "type": "mc",
-        "q": "Which sentence avoids a run-on / comma splice?",
-        "opts": [
-          "Online courses offer flexibility, they also require strong self-discipline.",
-          "Online courses offer flexibility; they also require strong self-discipline.",
-          "Online courses offer flexibility, moreover, they require strong self-discipline.",
-          "Although online courses offer flexibility; they require strong self-discipline."
-        ],
-        "ans": 1,
-        "exp": "Dấu chấm phẩy (;) nối đúng 2 mệnh đề độc lập có liên hệ chặt chẽ."
-      },
-      {
-        "id": "cx_024",
-        "type": "mc",
-        "q": "Which sentence is WRONG?",
-        "opts": [
-          "Urban density lowers transit costs; moreover, it preserves farmland.",
-          "Not only does urban density lower transit costs, but it also preserves farmland.",
-          "Urban density lowers transit costs, furthermore, it preserves farmland.",
-          "While urban density lowers transit costs, it can drive up rents."
-        ],
-        "ans": 2,
-        "exp": "C dùng \", furthermore,\" nối 2 mệnh đề độc lập → lỗi comma splice (phải dùng \"; furthermore,\")."
-      },
-      {
-        "id": "cx_025",
-        "type": "mc",
-        "q": "Select the sentence with CORRECT punctuation:",
-        "opts": [
-          "However, difficult the task is we must proceed.",
-          "However difficult the task is, we must proceed.",
-          "However, difficult the task is, we must proceed.",
-          "No matter how difficult is the task, we must proceed."
-        ],
-        "ans": 1,
-        "exp": "\"However + Adj + S + V, S + V\" (nghĩa là \"dù khó đến đâu\") KHÔNG có dấu phẩy sau However và không đảo \"is\" lên trước chủ ngữ."
-      },
-      {
-        "id": "cx_026",
-        "type": "mc",
-        "q": "Which sentence is grammatically CORRECT?",
-        "opts": [
-          "Because it was raining heavily, so the marathon was postponed.",
-          "Because of the heavy rain, the marathon was postponed.",
-          "It was raining heavily, therefore the marathon was postponed.",
-          "Due to it was raining heavily, the marathon was postponed."
-        ],
-        "ans": 1,
-        "exp": "B đúng chuẩn \"Because of + N, S + V\"."
-      },
-      {
-        "id": "cx_027",
-        "type": "fill",
-        "q": "Although the startup raised $10M, ___ failed to turn a profit. (điền 1 đại từ chủ ngữ — KHÔNG dùng but)",
-        "hint": "Không dùng \"but\" sau \"Although\"",
-        "ans": [
-          "it"
-        ],
-        "exp": "Sau mệnh đề \"Although...\" đi thẳng vào chủ ngữ \"it\" (tuyệt đối không thêm \"but\")."
-      },
-      {
-        "id": "cx_028",
-        "type": "fill",
-        "q": "Electric cars produce zero tailpipe emissions; ___, battery manufacturing remains carbon-intensive. (trạng từ liên kết tương phản)",
-        "hint": "Bắt đầu bằng h... hoặc n...",
-        "ans": [
-          "however",
-          "nevertheless",
-          "nonetheless"
-        ],
-        "exp": "Giữa \";\" và \",\" dùng however / nevertheless / nonetheless."
-      },
-      {
-        "id": "cx_029",
-        "type": "mc",
-        "q": "The typhoon caused ___ widespread devastation that international aid was requested immediately.",
-        "opts": [
-          "so",
-          "such",
-          "such a",
-          "too"
-        ],
-        "ans": 1,
-        "exp": "\"devastation\" là danh từ không đếm được → such + Adj + N không đếm được + that (không dùng \"such a\")."
-      },
-      {
-        "id": "cx_030",
-        "type": "mc",
-        "q": "There was ___ congestion on the ring road that deliveries were delayed by three hours.",
-        "opts": [
-          "such much",
-          "so much",
-          "such a lot",
-          "so many"
-        ],
-        "ans": 1,
-        "exp": "Ngoại lệ: \"so much + N không đếm được + that\" (không dùng \"such much\")."
-      },
-      {
-        "id": "cx_031",
-        "type": "mc",
-        "q": "___ was the public outcry that the ministry withdrew the tax bill within 48 hours.",
-        "opts": [
-          "Such intense",
-          "So intense",
-          "Too intense",
-          "As intense"
-        ],
-        "ans": 1,
-        "exp": "Đảo ngữ: So + Adj + be + S + that → So intense was the public outcry that..."
-      },
-      {
-        "id": "cx_032",
-        "type": "mc",
-        "q": "The report was written in plain language ___ non-specialists could easily grasp the policy.",
+        "q": "She turned down the music ___ her little brother could sleep.",
         "opts": [
           "in order to",
           "so as to",
           "so that",
-          "for"
+          "because of"
         ],
         "ans": 2,
-        "exp": "Theo sau là mệnh đề có chủ ngữ riêng (\"non-specialists could...\") → so that."
+        "exp": "Theo sau là mệnh đề (\"her little brother could sleep\") chỉ mục đích → so that."
       },
       {
-        "id": "cx_033",
+        "id": "cx_007",
         "type": "mc",
-        "q": "The central bank adjusted rates gradually ___ destabilize the housing market.",
-        "opts": [
-          "in order to not",
-          "so as not to",
-          "so that not to",
-          "lest not to"
-        ],
-        "ans": 1,
-        "exp": "Phủ định chỉ mục đích chuẩn: \"so as not to + V1\" hoặc \"in order not to + V1\" (KHÔNG đặt \"not\" sau \"to\")."
-      },
-      {
-        "id": "cx_034",
-        "type": "mc",
-        "q": "Authorities issued an early evacuation order ___ residents be trapped by rising floodwaters.",
+        "q": "He woke up at 5 AM ___ catch the first ferry to the island.",
         "opts": [
           "so that",
-          "in order that",
-          "lest",
-          "unless"
-        ],
-        "ans": 2,
-        "exp": "\"lest + S + (should) + V nguyên mẫu\" = để khỏi / phòng trường hợp xấu xảy ra."
-      },
-      {
-        "id": "cx_035",
-        "type": "mc",
-        "q": "Many small businesses hesitated to borrow ___ accumulating unsustainable debt.",
-        "opts": [
-          "for fear that",
-          "for fear of",
-          "lest",
-          "so that"
+          "in order to",
+          "because",
+          "for"
         ],
         "ans": 1,
-        "exp": "Trước V-ing (\"accumulating\") dùng \"for fear of\" (khác \"for fear that + S + V\")."
+        "exp": "Cùng chủ ngữ + V1 (\"catch\") → in order to."
       },
       {
-        "id": "cx_036",
+        "id": "cx_008",
         "type": "mc",
-        "q": "It was ___ complex an issue that no single department could resolve it alone.",
+        "q": "The coffee was ___ hot that I burned my tongue.",
         "opts": [
           "such",
           "so",
-          "such a",
+          "too",
           "very"
         ],
         "ans": 1,
-        "exp": "Cấu trúc học thuật nâng cao: \"so + Adj + a/an + N số ít + that\" (so complex an issue that...)."
+        "exp": "so + Adj (\"hot\") + that."
       },
       {
-        "id": "cx_037",
+        "id": "cx_009",
         "type": "mc",
-        "q": "___ was the demand for the scholarship that the application portal crashed.",
+        "q": "It was ___ a cozy café that we stayed there for three hours.",
         "opts": [
-          "So",
-          "Such",
-          "Too",
-          "Very"
+          "so",
+          "such",
+          "too",
+          "very"
         ],
         "ans": 1,
-        "exp": "Đảo ngữ với danh từ: Such + be + N + that → Such was the demand that..."
+        "exp": "such + a/an + Adj + N + that → such a cozy café that."
       },
       {
-        "id": "cx_038",
-        "type": "fill",
-        "q": "The noise levels were ___ high that nearby schools had to install soundproofing. (so / such)",
-        "hint": "Trước tính từ \"high\"",
-        "ans": [
-          "so"
-        ],
-        "exp": "so + Adj + that."
-      },
-      {
-        "id": "cx_039",
-        "type": "fill",
-        "q": "He presented ___ a compelling argument that the panel approved the grant immediately. (so / such)",
-        "hint": "Trước \"a + Adj + N\"",
-        "ans": [
-          "such"
-        ],
-        "exp": "such + a/an + Adj + N + that."
-      },
-      {
-        "id": "cx_040",
-        "type": "fill",
-        "q": "The company anonymized all records in order ___ to violate privacy laws.",
-        "hint": "Vị trí của \"not\" trong \"in order ... to\"",
-        "ans": [
-          "not"
-        ],
-        "exp": "in order NOT to + V1."
-      },
-      {
-        "id": "cx_041",
-        "type": "fill",
-        "q": "There were ___ few volunteers that the beach cleanup had to be rescheduled. (so / such)",
-        "hint": "Ngoại lệ với few / many / much / little",
-        "ans": [
-          "so"
-        ],
-        "exp": "so few + N số nhiều + that."
-      },
-      {
-        "id": "cx_042",
-        "type": "fill",
-        "q": "Subsidies were introduced ___ that low-income households could afford solar panels.",
-        "hint": "Liên từ chỉ mục đích (_ that)",
-        "ans": [
-          "so"
-        ],
-        "exp": "so that + S + could + V1."
-      },
-      {
-        "id": "cx_043",
+        "id": "cx_010",
         "type": "mc",
-        "q": "___ as the reform may appear on paper, its implementation faces bureaucratic hurdles.",
+        "q": "My brother loves spicy noodles, ___ I can't handle chili at all.",
         "opts": [
-          "Promising",
-          "Promisingly",
-          "Although promising",
-          "Despite promising"
-        ],
-        "ans": 0,
-        "exp": "Cấu trúc nhượng bộ đảo tính từ: Adj + as/though + S + V → Promising as the reform may appear..."
-      },
-      {
-        "id": "cx_044",
-        "type": "mc",
-        "q": "___ I respect traditional teaching methods, I believe digital tools enhance engagement.",
-        "opts": [
-          "As much",
-          "Much as",
-          "Despite much",
-          "Although much"
-        ],
-        "ans": 1,
-        "exp": "Cấu trúc \"Much as + S + V\" = Mặc dù tôi rất..."
-      },
-      {
-        "id": "cx_045",
-        "type": "mc",
-        "q": "___ rapidly technology advances, critical thinking will remain an irreplaceable human skill.",
-        "opts": [
-          "No matter",
-          "However",
-          "Whatever",
-          "Despite how"
-        ],
-        "ans": 1,
-        "exp": "\"However + Adv + S + V\" (= No matter how rapidly...) → However rapidly."
-      },
-      {
-        "id": "cx_046",
-        "type": "mc",
-        "q": "Not only ___ carbon emissions, but the new transit network also revitalized local commerce.",
-        "opts": [
-          "it reduced",
-          "did it reduce",
-          "it did reduce",
-          "reduced it"
-        ],
-        "ans": 1,
-        "exp": "\"Not only\" đứng đầu câu bắt buộc đảo ngữ: Not only + did + S + V1."
-      },
-      {
-        "id": "cx_047",
-        "type": "mc",
-        "q": "Which sentence maintains PROPER parallelism?",
-        "opts": [
-          "The program aims to lower dropout rates, improving literacy, and career readiness.",
-          "The program aims to lower dropout rates, improve literacy, and boost career readiness.",
-          "The program not only lowers dropout rates but also literacy is improved.",
-          "Students must choose either taking the exam or to submit a thesis."
-        ],
-        "ans": 1,
-        "exp": "B song song hoàn hảo 3 động từ nguyên mẫu sau \"to\": lower..., improve..., and boost..."
-      },
-      {
-        "id": "cx_048",
-        "type": "mc",
-        "q": "___ the policy succeeds or fails depends largely on local enforcement.",
-        "opts": [
-          "If",
-          "Whether",
-          "Either",
-          "Unless"
-        ],
-        "ans": 1,
-        "exp": "Đứng đầu câu làm chủ ngữ (và đi với \"or\") bắt buộc dùng \"Whether\", không dùng \"If\"."
-      },
-      {
-        "id": "cx_049",
-        "type": "mc",
-        "q": "Hard ___ they tried to negotiate a truce, both sides refused to compromise.",
-        "opts": [
-          "although",
-          "though",
           "despite",
-          "however"
+          "whereas",
+          "because of",
+          "therefore"
         ],
         "ans": 1,
-        "exp": "Cấu trúc đảo trạng từ nhượng bộ: Adv + as/though + S + V → Hard though they tried..."
+        "exp": "Đối chiếu 2 sở thích trái ngược → whereas / while."
       },
       {
-        "id": "cx_050",
+        "id": "cx_011",
         "type": "mc",
-        "q": "No matter ___ persuasive the advertisement is, consumers are increasingly skeptical.",
+        "q": "You can pay ___ by credit card ___ in cash.",
         "opts": [
-          "what",
-          "how",
-          "which",
-          "that"
+          "neither / or",
+          "either / or",
+          "both / or",
+          "not only / or"
         ],
         "ans": 1,
-        "exp": "Trước tính từ \"persuasive\" dùng \"No matter how\" (= However)."
+        "exp": "Cặp tương quan chuẩn: either A or B."
       },
       {
-        "id": "cx_051",
+        "id": "cx_012",
         "type": "mc",
-        "q": "The legislation affects neither small family farms ___ independent organic grocers.",
+        "q": "Neither Tom ___ his sister has ever been to Australia.",
         "opts": [
           "or",
           "and",
@@ -4649,220 +5866,641 @@ window.KH_NP = [
         "exp": "Cặp tương quan chuẩn: neither A nor B."
       },
       {
-        "id": "cx_052",
+        "id": "cx_013",
+        "type": "fill",
+        "q": "The match was postponed ___ to the thunderstorm. (due / because)",
+        "hint": "___ to + cụm danh từ",
+        "ans": [
+          "due",
+          "owing"
+        ],
+        "exp": "due to / owing to + N."
+      },
+      {
+        "id": "cx_014",
+        "type": "fill",
+        "q": "In ___ of her busy schedule, she always finds time to call her parents.",
+        "hint": "Cụm đồng nghĩa với Despite",
+        "ans": [
+          "spite"
+        ],
+        "exp": "In spite of."
+      },
+      {
+        "id": "cx_015",
+        "type": "fill",
+        "q": "She spoke slowly ___ that the new intern could take notes.",
+        "hint": "Cụm chỉ mục đích + mệnh đề",
+        "ans": [
+          "so"
+        ],
+        "exp": "so that."
+      },
+      {
+        "id": "cx_016",
+        "type": "fill",
+        "q": "The suitcase was ___ heavy that I couldn't lift it onto the rack. (so / such)",
+        "hint": "Trước tính từ \"heavy\"",
+        "ans": [
+          "so"
+        ],
+        "exp": "so + Adj + that."
+      },
+      {
+        "id": "cx_017",
+        "type": "fill",
+        "q": "They had ___ a great time in Da Lat that they extended their trip. (so / such)",
+        "hint": "Trước \"a great time\"",
+        "ans": [
+          "such"
+        ],
+        "exp": "such a great time that."
+      },
+      {
+        "id": "cx_018",
+        "type": "fill",
+        "q": "I checked the lock twice so as ___ to worry during the flight.",
+        "hint": "Phủ định mục đích: so as ___ to",
+        "ans": [
+          "not"
+        ],
+        "exp": "so as not to + V1."
+      },
+      {
+        "id": "cx_019",
         "type": "mc",
-        "q": "Not only ___ the deadline, but he also forgot to attach the financial appendix.",
+        "q": "___ having very little experience, she handled the client presentation brilliantly.",
         "opts": [
-          "he missed",
-          "did he miss",
-          "missed he",
-          "has he miss"
+          "Although",
+          "Despite",
+          "However",
+          "Whereas"
         ],
         "ans": 1,
-        "exp": "Đảo ngữ với \"Not only\" đầu câu quá khứ đơn → did he miss."
+        "exp": "Trước V-ing (\"having...\") dùng giới từ nối \"Despite\" (không dùng Although)."
       },
       {
-        "id": "cx_053",
-        "type": "fill",
-        "q": "Expensive ___ renewable infrastructure may be initially, it pays off in the long run. (as / despite)",
-        "hint": "Cấu trúc Adj + ___ + S + V",
-        "ans": [
-          "as",
-          "though"
+        "id": "cx_020",
+        "type": "mc",
+        "q": "___ the fact that the ticket was expensive, the concert hall was completely full.",
+        "opts": [
+          "Although",
+          "Even though",
+          "Despite",
+          "However"
         ],
-        "exp": "Adj + as/though + S + V (= Mặc dù đắt đỏ...)."
+        "ans": 2,
+        "exp": "Cụm cố định: Despite / In spite of the fact that + S + V."
       },
       {
-        "id": "cx_054",
-        "type": "fill",
-        "q": "___ as she wanted to accept the London offer, she stayed to care for her parents.",
-        "hint": "Cụm \"Mặc dù rất...\" (___ as + S + V)",
-        "ans": [
-          "Much"
+        "id": "cx_021",
+        "type": "mc",
+        "q": "The hotel was far from the beach; ___, the shuttle bus ran every fifteen minutes.",
+        "opts": [
+          "although",
+          "however",
+          "despite",
+          "whereas"
         ],
-        "exp": "Much as + S + V."
+        "ans": 1,
+        "exp": "Giữa dấu chấm phẩy (;) và dấu phẩy (,) cần trạng từ liên kết → however."
       },
       {
-        "id": "cx_055",
-        "type": "fill",
-        "q": "No matter ___ obstacles arise, the research team is committed to finishing the study.",
-        "hint": "Trước danh từ \"obstacles\" (what / how)",
-        "ans": [
-          "what"
+        "id": "cx_022",
+        "type": "mc",
+        "q": "Which sentence is grammatically CORRECT?",
+        "opts": [
+          "Although the weather was cold, but we went swimming.",
+          "Because he missed the alarm, so he arrived late.",
+          "Even though the traffic was awful, we arrived on time.",
+          "Despite it was raining, we walked to the station."
         ],
-        "exp": "No matter what + N (+ S + V)."
+        "ans": 2,
+        "exp": "A thừa \"but\"; B thừa \"so\"; D sai \"Despite + mệnh đề\"; C chuẩn."
       },
       {
-        "id": "cx_056",
-        "type": "fill",
-        "q": "Not only (do) ___ urban parks cool the air, but they also improve mental well-being.",
-        "hint": "Đảo ngữ Hiện tại đơn với chủ ngữ số nhiều \"urban parks\"",
-        "ans": [
-          "do"
+        "id": "cx_023",
+        "type": "mc",
+        "q": "There was ___ traffic on the bridge that we missed the opening act.",
+        "opts": [
+          "such much",
+          "so much",
+          "such a lot",
+          "so many"
         ],
-        "exp": "Not only do urban parks cool..."
+        "ans": 1,
+        "exp": "Ngoại lệ: so much + N không đếm được (\"traffic\") + that."
       },
       {
-        "id": "cx_057",
+        "id": "cx_024",
+        "type": "mc",
+        "q": "He missed the connecting flight; ___, he had to spend the night at an airport hotel.",
+        "opts": [
+          "because",
+          "therefore",
+          "although",
+          "due to"
+        ],
+        "ans": 1,
+        "exp": "Giữa \";\" và \",\" chỉ kết quả → therefore / consequently."
+      },
+      {
+        "id": "cx_025",
+        "type": "mc",
+        "q": "Which sentence contains a COMMA SPLICE error?",
+        "opts": [
+          "I love cooking, yet I rarely have time on weekdays.",
+          "I love cooking; however, I rarely have time on weekdays.",
+          "I love cooking, however, I rarely have time on weekdays.",
+          "Although I love cooking, I rarely have time on weekdays."
+        ],
+        "ans": 2,
+        "exp": "C nối 2 mệnh đề độc lập chỉ bằng \", however,\" (thiếu dấu chấm phẩy \";\")."
+      },
+      {
+        "id": "cx_026",
+        "type": "mc",
+        "q": "It was ___ warm weather in December that people went to the beach.",
+        "opts": [
+          "so",
+          "such",
+          "such a",
+          "too"
+        ],
+        "ans": 1,
+        "exp": "\"weather\" là danh từ không đếm được → such + Adj + N (KHÔNG dùng \"such a weather\")."
+      },
+      {
+        "id": "cx_027",
+        "type": "mc",
+        "q": "We left early ___ get stuck in Friday evening traffic.",
+        "opts": [
+          "in order to not",
+          "in order not to",
+          "so that not to",
+          "for not to"
+        ],
+        "ans": 1,
+        "exp": "Đặt \"not\" TRƯỚC \"to\": in order not to / so as not to."
+      },
+      {
+        "id": "cx_028",
+        "type": "mc",
+        "q": "___ you choose the window seat or the aisle seat, the ticket price is the same.",
+        "opts": [
+          "If",
+          "Whether",
+          "Either",
+          "Unless"
+        ],
+        "ans": 1,
+        "exp": "Đứng đầu câu đi với \"or\" → Whether ... or ..."
+      },
+      {
+        "id": "cx_029",
+        "type": "mc",
+        "q": "She packed a raincoat ___ it rained on the mountain trail.",
+        "opts": [
+          "in case",
+          "so that",
+          "unless",
+          "despite"
+        ],
+        "ans": 0,
+        "exp": "\"in case\" = phòng khi (làm sẵn trước)."
+      },
+      {
+        "id": "cx_030",
+        "type": "mc",
+        "q": "Find the ERROR: \"Although the soup looked simple, but it tasted incredible.\"",
+        "opts": [
+          "Although",
+          "looked simple",
+          "but",
+          "tasted incredible"
+        ],
+        "ans": 2,
+        "exp": "Đã có \"Although\" ở đầu câu thì CẤM dùng \"but\" ở vế sau."
+      },
+      {
+        "id": "cx_031",
         "type": "fill",
-        "q": "___ or not governments subsidize electric cars, battery prices are already falling. (If / Whether)",
+        "q": "___ being exhausted after the hike, everyone stayed up to watch the stars. (Although / Despite)",
+        "hint": "Trước V-ing (\"being\")",
+        "ans": [
+          "Despite"
+        ],
+        "exp": "Despite + V-ing."
+      },
+      {
+        "id": "cx_032",
+        "type": "fill",
+        "q": "There were ___ many people at the night market that we could barely walk. (so / such)",
+        "hint": "Trước \"many\"",
+        "ans": [
+          "so"
+        ],
+        "exp": "so many + N số nhiều + that."
+      },
+      {
+        "id": "cx_033",
+        "type": "fill",
+        "q": "Despite the ___ that he is only 19, he runs his own bakery.",
+        "hint": "Despite the ___ that + S + V",
+        "ans": [
+          "fact"
+        ],
+        "exp": "Despite the fact that."
+      },
+      {
+        "id": "cx_034",
+        "type": "fill",
+        "q": "The café was packed; ___, we decided to grab takeaway instead. (therefore / because)",
+        "hint": "Giữa \";\" và \",\" chỉ kết quả",
+        "ans": [
+          "therefore",
+          "consequently",
+          "thus"
+        ],
+        "exp": "; therefore, ..."
+      },
+      {
+        "id": "cx_035",
+        "type": "fill",
+        "q": "Sửa lỗi: \"Because it was snowing, so schools closed.\" → bỏ 1 từ thừa (gõ từ cần bỏ):",
+        "hint": "Because và so không đi chung",
+        "ans": [
+          "so",
+          "Because"
+        ],
+        "exp": "Chỉ giữ 1 trong 2: bỏ \"so\" (hoặc bỏ \"Because\")."
+      },
+      {
+        "id": "cx_036",
+        "type": "fill",
+        "q": "___ or not it rains tomorrow, the outdoor concert will go ahead. (If / Whether)",
         "hint": "Đứng trước \"or not\" đầu câu",
         "ans": [
           "Whether"
         ],
-        "exp": "Whether or not + S + V (không dùng \"If or not\")."
+        "exp": "Whether or not."
       },
       {
-        "id": "cx_058",
-        "type": "fill",
-        "q": "The committee will either expand the existing clinic ___ construct a new hospital.",
-        "hint": "Cặp liên từ tương quan với \"either\"",
-        "ans": [
-          "or"
+        "id": "cx_037",
+        "type": "mc",
+        "q": "Not only ___ the marathon, but she also set a new personal record.",
+        "opts": [
+          "she finished",
+          "did she finish",
+          "finished she",
+          "she did finish"
         ],
-        "exp": "either A or B."
+        "ans": 1,
+        "exp": "\"Not only\" đứng đầu câu bắt buộc đảo ngữ: Not only + did + S + V1."
       },
       {
-        "id": "cx_059",
-        "type": "fill",
-        "q": "Urban sprawl increases commute times, ___ compact cities promote walking. (liên từ tương phản 1 từ)",
-        "hint": "while / whereas",
-        "ans": [
-          "whereas",
-          "while"
+        "id": "cx_038",
+        "type": "mc",
+        "q": "___ hard I tried to stay awake, I fell asleep before the movie ended.",
+        "opts": [
+          "No matter",
+          "However",
+          "Whatever",
+          "Despite how"
         ],
-        "exp": "whereas / while nối 2 vế đối lập."
+        "ans": 1,
+        "exp": "\"However + Adv/Adj + S + V\" (= No matter how hard I tried) → However hard."
       },
       {
-        "id": "cx_060",
-        "type": "fill",
-        "q": "So severe (be) ___ the water shortage in 2022 that rationing was enforced.",
-        "hint": "Đảo ngữ quá khứ đơn với \"the water shortage\"",
-        "ans": [
-          "was"
+        "id": "cx_039",
+        "type": "mc",
+        "q": "___ as the puzzle looked at first glance, the kids solved it in ten minutes.",
+        "opts": [
+          "Tricky",
+          "Trickily",
+          "Although tricky",
+          "Despite tricky"
         ],
-        "exp": "So + Adj + was + S + that..."
+        "ans": 0,
+        "exp": "Cấu trúc nhượng bộ đảo tính từ: Adj + as/though + S + V → Tricky as the puzzle looked..."
+      },
+      {
+        "id": "cx_040",
+        "type": "mc",
+        "q": "___ I love living in a big city, I still miss the quiet mornings of my hometown.",
+        "opts": [
+          "As much",
+          "Much as",
+          "Despite much",
+          "However much of"
+        ],
+        "ans": 1,
+        "exp": "\"Much as + S + V\" = Mặc dù tôi rất thích..."
+      },
+      {
+        "id": "cx_041",
+        "type": "mc",
+        "q": "Which sentence has PROPER parallelism (cấu trúc song song)?",
+        "opts": [
+          "She likes hiking, swimming, and to bake bread.",
+          "She likes hiking, swimming, and baking bread.",
+          "Not only does he cook well, but also he is a great baker.",
+          "You can either call me tonight or texting me tomorrow."
+        ],
+        "ans": 1,
+        "exp": "B song song 3 V-ing: hiking, swimming, and baking."
+      },
+      {
+        "id": "cx_042",
+        "type": "mc",
+        "q": "___ was the storm that several old trees in the park were uprooted.",
+        "opts": [
+          "So fierce",
+          "Such fierce",
+          "Too fierce",
+          "Very fierce"
+        ],
+        "ans": 0,
+        "exp": "Đảo ngữ nhấn mạnh: So + Adj + be + S + that → So fierce was the storm that..."
+      },
+      {
+        "id": "cx_043",
+        "type": "mc",
+        "q": "No matter ___ excuse he makes, his boss won't accept another late submission.",
+        "opts": [
+          "how",
+          "what",
+          "which of",
+          "that"
+        ],
+        "ans": 1,
+        "exp": "Trước danh từ \"excuse\" dùng \"No matter what\" → No matter what excuse."
+      },
+      {
+        "id": "cx_044",
+        "type": "mc",
+        "q": "She lowered her voice ___ wake the sleeping baby.",
+        "opts": [
+          "for fear of",
+          "lest she",
+          "in order to",
+          "so that"
+        ],
+        "ans": 1,
+        "exp": "\"lest + S + (should) + V1\" = để khỏi / sợ rằng → lest she wake..."
+      },
+      {
+        "id": "cx_045",
+        "type": "mc",
+        "q": "Which sentence is grammatically CORRECT?",
+        "opts": [
+          "However, tired you feel, don't skip breakfast.",
+          "However tired are you, don't skip breakfast.",
+          "However tired you feel, don't skip breakfast.",
+          "No matter how tired do you feel, don't skip breakfast."
+        ],
+        "ans": 2,
+        "exp": "Không đặt dấu phẩy sau \"However\" và không đảo trợ động từ trong mệnh đề phụ → However tired you feel, ..."
+      },
+      {
+        "id": "cx_046",
+        "type": "mc",
+        "q": "Not only ___ great coffee, but that little bakery also makes amazing croissants.",
+        "opts": [
+          "it serves",
+          "does it serve",
+          "serves it",
+          "is it serve"
+        ],
+        "ans": 1,
+        "exp": "Đảo ngữ Hiện tại đơn sau \"Not only\" đầu câu → does it serve."
+      },
+      {
+        "id": "cx_047",
+        "type": "fill",
+        "q": "Tired ___ he was after the night shift, he still cooked breakfast for his kids. (as / despite)",
+        "hint": "Adj + ___ + S + V",
+        "ans": [
+          "as",
+          "though"
+        ],
+        "exp": "Tired as/though he was..."
+      },
+      {
+        "id": "cx_048",
+        "type": "fill",
+        "q": "Not only (do) ___ she speak French, but she also writes poetry in it.",
+        "hint": "Đảo ngữ Hiện tại đơn với \"she\"",
+        "ans": [
+          "does"
+        ],
+        "exp": "Not only does she speak..."
+      },
+      {
+        "id": "cx_049",
+        "type": "fill",
+        "q": "___ as I enjoy traveling alone, it's nice to have a friend along sometimes.",
+        "hint": "Cụm \"Mặc dù rất...\" (___ as + S + V)",
+        "ans": [
+          "Much"
+        ],
+        "exp": "Much as I enjoy..."
+      },
+      {
+        "id": "cx_050",
+        "type": "fill",
+        "q": "No matter ___ fast we ran, we still missed the last metro. (what / how)",
+        "hint": "Trước trạng từ \"fast\"",
+        "ans": [
+          "how"
+        ],
+        "exp": "No matter how fast..."
       }
     ]
   },
   {
     "id": "rel",
-    "title": "Mệnh đề quan hệ & Rút gọn (Relative Clauses & Reduction)",
+    "title": "Mệnh đề quan hệ & Rút gọn (Relative Clauses)",
     "lessons": [
       {
-        "t": "1. Mệnh đề quan hệ Xác định vs. Không xác định (Bẫy THAT)",
+        "t": "1. Đại từ quan hệ cơ bản: Who, Whom, Which, That, Whose",
         "tag": "Cốt lõi",
-        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Xác định (Defining)</th><th>Không xác định (Non-defining — có dấu phẩy)</th></tr></thead>\n          <tbody>\n            <tr><td>Bổ nghĩa thiết yếu, <b>không</b> có dấu phẩy</td><td>Thêm thông tin phụ, <b>bắt buộc có dấu phẩy</b></td></tr>\n            <tr><td>Được dùng <code>who, whom, which, that</code></td><td><b>CẤM dùng <code>that</code></b> sau dấu phẩy!</td></tr>\n            <tr><td>Có thể lược bỏ đại từ khi làm tân ngữ</td><td><b>Không</b> được lược bỏ đại từ quan hệ</td></tr>\n          </tbody>\n        </table>\n        <p class=\"np-tip\"><b>⚠️ Mệnh đề quan hệ nối cả câu (Sentential Relative Clause — cực hay dùng trong tiếng Anh):</b><br>\n        <code>Mệnh đề chính, <b>which</b> + V (số ít)...</code><br>\n        VD: <i>Many graduates struggle to find housing<b>, which forces</b> them to live with parents.</i> (❌ không dùng <i>that</i> hay <i>what</i>).</p>"
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Từ</th><th>Thay cho</th><th>Ví dụ dễ nhớ</th></tr></thead>\n          <tbody>\n            <tr><td><b><code>who</code></b></td><td>Người (Chủ ngữ / Tân ngữ)</td><td><i>The woman <b>who</b> lives next door is a baker.</i></td></tr>\n            <tr><td><b><code>whom</code></b></td><td>Người (chỉ làm Tân ngữ / sau giới từ)</td><td><i>The mentor <b>with whom</b> I studied retired last year.</i></td></tr>\n            <tr><td><b><code>which</code></b></td><td>Vật / Sự việc</td><td><i>The book <b>which</b> you lent me was amazing.</i></td></tr>\n            <tr><td><b><code>that</code></b></td><td>Người hoặc Vật (chỉ trong mệnh đề <b>không có dấu phẩy</b>)</td><td><i>The café <b>that</b> opened last week is always busy.</i></td></tr>\n            <tr><td><b><code>whose + N</code></b></td><td>Sở hữu (của người <b>và cả vật</b>!)</td><td><i>A friend <b>whose brother</b> is a pilot.</i> · <i>A phone <b>whose screen</b> is cracked.</i></td></tr>\n          </tbody>\n        </table>"
       },
       {
-        "t": "2. Bẫy WHERE / WHEN / WHY vs. WHICH (Sai nhiều nhất tiếng Anh)",
-        "tag": "Rất hay sai",
-        "html": "<p>Đừng thấy \"nơi chốn\" là chọn ngay <code>where</code>, thấy \"năm\" là chọn <code>when</code> — hãy kiểm tra xem mệnh đề sau <b>đã đủ chủ ngữ &amp; tân ngữ chưa</b>!</p>\n        <ul>\n          <li><b>Dùng <code>where / when</code> (= <code>in/at/on which</code>)</b> khi mệnh đề sau <b>đã đủ S + V (+ O)</b>:<br>\n            ✅ <i>The city <b>where</b> I grew up has doubled in size.</i> (I grew up <i>in the city</i>).</li>\n          <li><b>Dùng <code>which / that</code></b> khi chỗ trống làm <b>Chủ ngữ</b> hoặc <b>Tân ngữ trực tiếp</b> của động từ sau:<br>\n            ✅ <i>The city <b>which</b> attracts the most tourists is Bangkok.</i> (làm chủ ngữ của <i>attracts</i>).<br>\n            ✅ <i>2020 was the year <b>which</b> saw the sharpest drop in air travel.</i> (chủ ngữ của <i>saw</i> — ❌ <s>when saw</s>).<br>\n            ✅ <i>The museum <b>which</b> we visited was renovated.</i> (tân ngữ của <i>visited</i> — ❌ <s>where we visited</s>).</li>\n        </ul>"
+        "t": "2. Trạng từ quan hệ: Where, When, Why & Bẫy phân biệt với WHICH",
+        "tag": "Rất hay nhầm",
+        "html": "<ul>\n          <li><b><code>where</code></b> (= <i>in/at/on which</i>) · <b><code>when</code></b> (= <i>in/on/at which</i>) · <b><code>why</code></b> (= <i>for which</i>, đứng sau <i>the reason</i>).</li>\n          <li><b>Bẫy cực hay sai:</b> Chỉ dùng <code>where / when</code> khi mệnh đề sau <b>đã đủ Chủ ngữ &amp; Tân ngữ</b>. Nếu chỗ trống làm Chủ ngữ hoặc Tân ngữ trực tiếp của động từ sau, bắt buộc dùng <b><code>which / that</code></b>!<br>\n            ✅ <i>The café <b>where</b> we met is closing.</i> (we met <i>at the café</i> — đã đủ nghĩa).<br>\n            ✅ <i>The café <b>which</b> sells matcha cake is closing.</i> (làm chủ ngữ cho <i>sells</i> — ❌ <s>where sells</s>).<br>\n            ✅ <i>The museum <b>which</b> we visited was huge.</i> (tân ngữ của <i>visited</i> — ❌ <s>where we visited</s>).</li>\n        </ul>"
       },
       {
-        "t": "3. Giới từ + Đại từ quan hệ & Lượng từ + OF + WHOM/WHICH",
-        "tag": "Nâng cao",
-        "html": "<ul>\n          <li><b><code>Giới từ + which / whom</code></b> (<b>Cấm</b> dùng <code>that</code> hoặc <code>who</code> ngay sau giới từ!):<br>\n            VD: <i>the extent <b>to which</b>…</i> · <i>the policy <b>under which</b>…</i> · <i>the colleagues <b>with whom</b> she worked…</i></li>\n          <li><b><code>Lượng từ + of + whom / which</code></b> (văn phong trang trọng):<br>\n            ✅ <i>The survey polled 500 commuters, <b>most of whom</b> favored metro expansion.</i><br>\n            ❌ <s>The survey polled 500 commuters, <b>most of them</b> favored...</s> (Lỗi comma splice! Muốn dùng <i>them</i> phải có dấu chấm phẩy <code>;</code> hoặc <code>and</code>).</li>\n        </ul>"
-      },
-      {
-        "t": "4. WHOSE (cho cả Người & Vật) vs. WHAT (Mệnh đề danh từ)",
+        "t": "3. Mệnh đề Xác định vs. Không xác định (Có dấu phẩy → CẤM THAT!)",
         "tag": "Hay thi",
-        "html": "<ul>\n          <li><b><code>whose + N</code></b> dùng cho cả <b>người, tổ chức, quốc gia, đồ vật</b>:<br>\n            VD: <i>countries <b>whose economies</b> depend on tourism</i> · <i>a smartphone <b>whose battery</b> lasts two days</i>.</li>\n          <li><b><code>what</code> = <code>the thing(s) that</code>:</b> <b>KHÔNG</b> bao giờ đứng sau danh từ làm đại từ quan hệ!<br>\n            ❌ <s>Everything <b>what</b> he said was true.</s> → ✅ <i>Everything <b>that</b> he said was true.</i> / ✅ <i><b>What</b> he said was true.</i></li>\n        </ul>"
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Xác định (Defining — không dấu phẩy)</th><th>Không xác định (Non-defining — có dấu phẩy)</th></tr></thead>\n          <tbody>\n            <tr><td>Cần thiết để biết đang nói ai/cái gì</td><td>Chỉ bổ sung thông tin thêm (danh từ riêng, <i>my mom, this car...</i>)</td></tr>\n            <tr><td>Dùng được <code>who, which, that</code>; lược được khi làm tân ngữ</td><td><b>CẤM dùng <code>that</code></b> và <b>không</b> được lược bỏ đại từ!</td></tr>\n          </tbody>\n        </table>\n        <p class=\"np-tip\"><b>⚠️ Mệnh đề quan hệ nối cả câu:</b> <code>Mệnh đề 1<b>, which</b> + V (số ít)...</code><br>\n        VD: <i>He forgot his passport<b>, which made</b> us miss the flight.</i> (❌ cấm dùng <i>that</i> hay <i>what</i>).</p>"
       },
       {
-        "t": "5. Rút gọn Mệnh đề quan hệ (Reduced Relative Clauses)",
+        "t": "4. Lược bỏ Đại từ quan hệ & Giới từ + WHICH / WHOM",
+        "tag": "Trung cấp",
+        "html": "<ul>\n          <li><b>Khi nào được bỏ <code>who / which / that</code>?</b> Khi nó làm <b>Tân ngữ</b> (ngay sau nó có 1 Chủ ngữ mới) trong mệnh đề không có dấu phẩy:<br>\n            VD: <i>The song <b>(that) I</b> heard on the radio is stuck in my head.</i></li>\n          <li><b>Giới từ đứng trước đại từ quan hệ (trang trọng):</b> chỉ dùng <b><code>which</code></b> (vật) và <b><code>whom</code></b> (người) — <b>CẤM</b> <code>preposition + that / who</code>!<br>\n            ✅ <i>The house <b>in which</b> I grew up</i> (❌ <s>in that</s>) · ✅ <i>The friend <b>to whom</b> I spoke</i> (❌ <s>to who</s>).</li>\n        </ul>"
+      },
+      {
+        "t": "5. Rút gọn Mệnh đề quan hệ (V-ing · V3/ed · To-V)",
+        "tag": "Quan trọng",
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Loại</th><th>Cách rút gọn</th><th>Ví dụ</th></tr></thead>\n          <tbody>\n            <tr><td><b>Chủ động</b></td><td>Bỏ đại từ → đổi V thành <b><code>V-ing</code></b></td><td><i>The girl <b>sitting</b> by the window</i> (= who is sitting)</td></tr>\n            <tr><td><b>Bị động</b></td><td>Bỏ đại từ + <code>be</code> → giữ <b><code>V3/ed</code></b></td><td><i>The cake <b>baked</b> by my aunt</i> (= which was baked)</td></tr>\n            <tr><td><b>Có <code>the first / last / only / so sánh nhất</code></b></td><td>Dùng <b><code>to V1</code></b> (chủ động) / <b><code>to be V3</code></b> (bị động)</td><td><i>He was the first person <b>to arrive</b>.</i><br><i>The last email <b>to be sent</b> was mine.</i></td></tr>\n          </tbody>\n        </table>"
+      },
+      {
+        "t": "6. Mở rộng nâng cao: WHAT vs. THAT · Most of whom/which · Phân từ đầu câu",
         "tag": "Nâng cao",
-        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Trường hợp</th><th>Cách rút gọn</th><th>Ví dụ chuẩn tiếng Anh</th></tr></thead>\n          <tbody>\n            <tr><td>Nghĩa <b>chủ động</b></td><td>Bỏ đại từ + dùng <b><code>V-ing</code></b></td><td><i>Students <b>living</b> off-campus</i> (= who live)</td></tr>\n            <tr><td>Nghĩa <b>bị động</b></td><td>Bỏ đại từ + be, giữ <b><code>V3/ed</code></b></td><td><i>Policies <b>introduced</b> in 2020</i> (= which were introduced)</td></tr>\n            <tr><td>Có <code>the first / last / only / so sánh nhất</code></td><td>Dùng <b><code>to V1</code></b> (chủ động) / <b><code>to be V3</code></b> (bị động)</td><td><i>She was the first woman <b>to lead</b> the agency.</i><br><i>The last issue <b>to be resolved</b> was funding.</i></td></tr>\n          </tbody>\n        </table>\n        <p class=\"np-tip\"><b>⚠️ Bẫy <code>V-ing</code> với hành động quá khứ:</b> Dù động từ gốc ở quá khứ đơn chủ động (<i>who attended yesterday</i>), khi rút gọn vẫn dùng <b><code>V-ing</code></b> (<i>attendees <b>attending</b> yesterday</i>), KHÔNG dùng V2!</p>"
-      },
-      {
-        "t": "6. Mệnh đề phân từ đầu câu & Bẫy Lệch chủ ngữ (Dangling Modifiers)",
-        "tag": "Bẫy ngữ pháp",
-        "html": "<p>Khi rút gọn mệnh đề lên đầu câu (<code>V-ing / V3-ed / Having V3, S + V</code>), <b>chủ ngữ của 2 vế bắt buộc phải giống nhau</b>!</p>\n        <ul>\n          <li>❌ <s><b>Having analyzed</b> the data, the policy was revised.</s> (Chính sách không thể tự phân tích dữ liệu!)</li>\n          <li>✅ <i><b>Having analyzed</b> the data, <b>the committee</b> revised the policy.</i></li>\n          <li>✅ <i><b>Faced</b> with rising costs, <b>small retailers</b> shifted online.</i> (Bị động → V3/ed đầu câu).</li>\n        </ul>"
+        "html": "<ul>\n          <li><b><code>what</code> = <i>the thing(s) that</i></b> (KHÔNG có danh từ đứng trước!): ✅ <i>I didn't hear <b>what</b> you said.</i> (❌ <s>everything what you said</s> → phải là <i>everything <b>that</b> you said</i>).</li>\n          <li><b><code>Lượng từ + of + whom/which</code>:</b> ✅ <i>I have three cousins, <b>two of whom</b> live in Canada.</i> (❌ <s>two of them live</s> — lỗi comma splice!).</li>\n          <li><b>Rút gọn đầu câu cùng chủ ngữ:</b> ✅ <i><b>Walking</b> down the street, <b>I</b> saw a stray kitten.</i> (Chủ ngữ 2 vế phải là cùng 1 người/vật!).</li>\n        </ul>"
       }
     ],
     "exercises": [
       {
         "id": "rl_001",
         "type": "mc",
-        "q": "Air pollution levels have soared this winter, ___ has prompted calls for stricter vehicle bans.",
+        "q": "The barista ___ made my latte draws amazing leaf patterns.",
         "opts": [
-          "that",
-          "what",
           "which",
+          "who",
+          "whose",
           "where"
         ],
-        "ans": 2,
-        "exp": "Mệnh đề quan hệ nối cả mệnh đề trước (sau dấu phẩy) bắt buộc dùng \"which\" (KHÔNG dùng that/what)."
+        "ans": 1,
+        "exp": "\"The barista\" là người, làm chủ ngữ → who (hoặc that)."
       },
       {
         "id": "rl_002",
         "type": "mc",
-        "q": "The renewable energy grant, ___ was announced in March, will fund 40 coastal wind turbines.",
+        "q": "Have you seen the notebook ___ I left on the sofa?",
         "opts": [
-          "that",
+          "who",
+          "where",
           "which",
-          "what",
-          "who"
+          "whose"
         ],
-        "ans": 1,
-        "exp": "Mệnh đề không xác định (sau dấu phẩy) → cấm dùng \"that\", phải dùng \"which\"."
+        "ans": 2,
+        "exp": "\"the notebook\" là vật → which (hoặc that)."
       },
       {
         "id": "rl_003",
         "type": "mc",
-        "q": "Many workers now spend two hours daily commuting, which ___ both productivity and family life.",
+        "q": "That's the neighbor ___ dog barks every time the mail arrives.",
         "opts": [
-          "undermine",
-          "undermines",
-          "undermining",
-          "are undermining"
+          "who",
+          "which",
+          "whose",
+          "that"
         ],
-        "ans": 1,
-        "exp": "\"which\" thay thế cho cả mệnh đề trước luôn chia động từ số ít → undermines."
+        "ans": 2,
+        "exp": "Sở hữu trước danh từ \"dog\" → whose."
       },
       {
         "id": "rl_004",
         "type": "mc",
-        "q": "Everything ___ the committee recommended has been incorporated into the final charter.",
+        "q": "This is the bakery ___ I buy fresh sourdough every Sunday.",
         "opts": [
-          "what",
           "which",
-          "that",
-          "whom"
+          "where",
+          "who",
+          "when"
         ],
-        "ans": 2,
-        "exp": "Sau đại từ bất định \"everything / all / nothing / only\" dùng \"that\" (KHÔNG dùng \"what\")."
+        "ans": 1,
+        "exp": "Chỉ nơi chốn + mệnh đề sau đủ S + V + O (\"I buy fresh sourdough\") → where."
       },
       {
         "id": "rl_005",
         "type": "mc",
-        "q": "___ distinguishes top-performing schools is not merely funding but teacher autonomy.",
+        "q": "Do you remember the summer ___ we learned how to swim?",
         "opts": [
-          "Which",
-          "That",
-          "What",
-          "Who"
+          "where",
+          "which",
+          "when",
+          "why"
         ],
         "ans": 2,
-        "exp": "Không có danh từ đứng trước → mệnh đề danh từ \"What\" (= The thing that)."
+        "exp": "Chỉ thời gian (\"the summer\") + mệnh đề sau đầy đủ → when."
       },
       {
         "id": "rl_006",
         "type": "mc",
-        "q": "Dr. Lin, ___ research on battery recycling won international acclaim, will chair the panel.",
+        "q": "That's the main reason ___ I decided to move closer to work.",
         "opts": [
-          "who",
-          "whom",
-          "whose",
-          "which"
+          "which",
+          "where",
+          "why",
+          "what"
         ],
         "ans": 2,
-        "exp": "Sở hữu trước danh từ \"research\" → whose."
+        "exp": "Sau \"the reason\" + mệnh đề đầy đủ → why."
       },
       {
         "id": "rl_007",
         "type": "mc",
-        "q": "Developing nations ___ economies rely heavily on agriculture are most vulnerable to climate shifts.",
+        "q": "My older brother, ___ works as a chef in Hanoi, is visiting us next week.",
+        "opts": [
+          "that",
+          "who",
+          "whom",
+          "which"
+        ],
+        "ans": 1,
+        "exp": "Mệnh đề không xác định (sau dấu phẩy) chỉ người → dùng \"who\" (CẤM dùng \"that\")."
+      },
+      {
+        "id": "rl_008",
+        "type": "mc",
+        "q": "Hoi An, ___ is famous for its yellow old houses, attracts visitors year-round.",
+        "opts": [
+          "that",
+          "which",
+          "where",
+          "what"
+        ],
+        "ans": 1,
+        "exp": "Sau dấu phẩy + làm chủ ngữ của \"is famous\" → which (không dùng that/where)."
+      },
+      {
+        "id": "rl_009",
+        "type": "mc",
+        "q": "Can you tell me ___ happened at the meeting this morning?",
+        "opts": [
+          "that",
+          "which",
+          "what",
+          "who did"
+        ],
+        "ans": 2,
+        "exp": "Không có danh từ đứng trước → what (= the thing that)."
+      },
+      {
+        "id": "rl_010",
+        "type": "mc",
+        "q": "In which sentence can we OMIT (lược bỏ) the relative pronoun?",
+        "opts": [
+          "The woman who called you is waiting outside.",
+          "The movie that we watched last night was hilarious.",
+          "My dad, who loves gardening, planted ten roses.",
+          "The car which broke down belongs to my uncle."
+        ],
+        "ans": 1,
+        "exp": "Chỉ lược bỏ được khi đại từ làm TÂN NGỮ (có chủ ngữ mới \"we\" đứng ngay sau) và KHÔNG có dấu phẩy → B."
+      },
+      {
+        "id": "rl_011",
+        "type": "mc",
+        "q": "Everything ___ she cooked for dinner tasted delicious.",
+        "opts": [
+          "what",
+          "that",
+          "who",
+          "where"
+        ],
+        "ans": 1,
+        "exp": "Sau \"Everything / All / Nothing\" dùng \"that\" (KHÔNG dùng \"what\")."
+      },
+      {
+        "id": "rl_012",
+        "type": "mc",
+        "q": "We stayed at a little hotel ___ roof had a swimming pool.",
         "opts": [
           "which",
           "that",
@@ -4870,66 +6508,86 @@ window.KH_NP = [
           "where"
         ],
         "ans": 2,
-        "exp": "\"whose + N\" dùng được cho cả quốc gia/vật (economies of developing nations) → whose."
-      },
-      {
-        "id": "rl_008",
-        "type": "mc",
-        "q": "Which sentence is grammatically CORRECT?",
-        "opts": [
-          "He missed the deadline, that disappointed his supervisor.",
-          "The data what we collected proved unreliable.",
-          "She moved to Oslo, where she founded a clean-tech firm.",
-          "The report, that was published yesterday, sparked debate."
-        ],
-        "ans": 2,
-        "exp": "A & D dùng \"that\" sau dấu phẩy (sai); B dùng \"what\" sau danh từ (sai); C đúng."
-      },
-      {
-        "id": "rl_009",
-        "type": "fill",
-        "q": "Public transit fares rose by 15%, ___ discouraged low-income commuters from using trains.",
-        "hint": "Đại từ nối cả câu sau dấu phẩy",
-        "ans": [
-          "which"
-        ],
-        "exp": "Sentential relative clause → which."
-      },
-      {
-        "id": "rl_010",
-        "type": "fill",
-        "q": "Companies ___ supply chains span multiple continents face higher geopolitical risks.",
-        "hint": "Đại từ sở hữu cho \"Companies\"",
-        "ans": [
-          "whose"
-        ],
-        "exp": "whose supply chains = chuỗi cung ứng của các công ty."
-      },
-      {
-        "id": "rl_011",
-        "type": "fill",
-        "q": "___ matters most in urban design is walkability rather than road width.",
-        "hint": "Mệnh đề danh từ đầu câu (= The thing that)",
-        "ans": [
-          "What"
-        ],
-        "exp": "What matters most..."
-      },
-      {
-        "id": "rl_012",
-        "type": "fill",
-        "q": "The only factor ___ prevented the merger was antitrust scrutiny. (that / what / who)",
-        "hint": "Sau \"The only + N\"",
-        "ans": [
-          "that",
-          "which"
-        ],
-        "exp": "Sau \"the only\" chuẩn nhất là \"that\"."
+        "exp": "Sở hữu cho vật (\"mái của khách sạn\") → whose roof."
       },
       {
         "id": "rl_013",
+        "type": "fill",
+        "q": "The friend ___ lent me this camera is a professional photographer. (who / which)",
+        "hint": "Chỉ người làm chủ ngữ",
+        "ans": [
+          "who",
+          "that"
+        ],
+        "exp": "who / that."
+      },
+      {
+        "id": "rl_014",
+        "type": "fill",
+        "q": "I love the little park ___ children fly kites on windy afternoons. (where / which)",
+        "hint": "Chỉ nơi chốn + mệnh đề sau đầy đủ",
+        "ans": [
+          "where"
+        ],
+        "exp": "where."
+      },
+      {
+        "id": "rl_015",
+        "type": "fill",
+        "q": "Do you know the girl ___ backpack is sitting by the door? (who / whose)",
+        "hint": "Chỉ sự sở hữu",
+        "ans": [
+          "whose"
+        ],
+        "exp": "whose backpack."
+      },
+      {
+        "id": "rl_016",
+        "type": "fill",
+        "q": "My bicycle, ___ I bought five years ago, still rides smoothly. (that / which)",
+        "hint": "Sau dấu phẩy chỉ vật",
+        "ans": [
+          "which"
+        ],
+        "exp": "Không dùng \"that\" sau dấu phẩy → which."
+      },
+      {
+        "id": "rl_017",
+        "type": "fill",
+        "q": "I couldn't hear ___ the announcer said over the train noise. (what / that)",
+        "hint": "Không có danh từ phía trước",
+        "ans": [
+          "what"
+        ],
+        "exp": "what = điều mà."
+      },
+      {
+        "id": "rl_018",
+        "type": "fill",
+        "q": "Sunday is the only day ___ our whole family eats breakfast together. (when / where)",
+        "hint": "Chỉ thời gian",
+        "ans": [
+          "when"
+        ],
+        "exp": "when."
+      },
+      {
+        "id": "rl_019",
         "type": "mc",
-        "q": "2021 was the year ___ witnessed the steepest surge in remote job postings.",
+        "q": "The café ___ we visited last weekend just opened a second branch.",
+        "opts": [
+          "where",
+          "which",
+          "in which",
+          "when"
+        ],
+        "ans": 1,
+        "exp": "\"visited\" cần tân ngữ trực tiếp (visit the café) → dùng \"which / that\" (KHÔNG dùng \"where\")."
+      },
+      {
+        "id": "rl_020",
+        "type": "mc",
+        "q": "2023 was the year ___ brought the hottest summer on record in our town.",
         "opts": [
           "when",
           "where",
@@ -4937,90 +6595,90 @@ window.KH_NP = [
           "in which"
         ],
         "ans": 2,
-        "exp": "Chỗ trống làm CHỦ NGỮ của động từ \"witnessed\" → bắt buộc dùng \"which / that\" (KHÔNG dùng \"when\")."
+        "exp": "Chỗ trống làm CHỦ NGỮ của động từ \"brought\" → bắt buộc dùng \"which / that\" (KHÔNG dùng \"when\")."
       },
       {
-        "id": "rl_014",
+        "id": "rl_021",
         "type": "mc",
-        "q": "The historic district ___ we toured yesterday is slated for pedestrianization.",
-        "opts": [
-          "where",
-          "in which",
-          "which",
-          "what"
-        ],
-        "ans": 2,
-        "exp": "\"tour\" là ngoại động từ cần tân ngữ trực tiếp (tour the district) → dùng \"which\" (KHÔNG dùng \"where\")."
-      },
-      {
-        "id": "rl_015",
-        "type": "mc",
-        "q": "The historic district ___ my grandparents lived for fifty years is now a bustling arts hub.",
-        "opts": [
-          "which",
-          "where",
-          "that",
-          "whom"
-        ],
-        "ans": 1,
-        "exp": "\"lived\" đã đầy đủ chủ ngữ + nội động từ (lived IN the district) → where (= in which)."
-      },
-      {
-        "id": "rl_016",
-        "type": "mc",
-        "q": "The extent ___ social media shapes political polarization remains fiercely debated.",
-        "opts": [
-          "which",
-          "in which",
-          "to which",
-          "that"
-        ],
-        "ans": 2,
-        "exp": "Cụm cố định học thuật: \"the extent to which\" (mức độ mà...)."
-      },
-      {
-        "id": "rl_017",
-        "type": "mc",
-        "q": "The university interviewed 120 alumni, the vast majority of ___ endorsed curriculum reform.",
-        "opts": [
-          "them",
-          "who",
-          "whom",
-          "that"
-        ],
-        "ans": 2,
-        "exp": "Sau dấu phẩy + giới từ \"of\" chỉ người bắt buộc dùng \"whom\" (KHÔNG dùng \"them\" gây comma splice, KHÔNG dùng \"who\" sau giới từ)."
-      },
-      {
-        "id": "rl_018",
-        "type": "mc",
-        "q": "The grant covers twelve pilot schools, half of ___ are located in mountainous districts.",
-        "opts": [
-          "them",
-          "which",
-          "that",
-          "where"
-        ],
-        "ans": 1,
-        "exp": "Sau dấu phẩy + \"half of\" chỉ vật → half of which."
-      },
-      {
-        "id": "rl_019",
-        "type": "mc",
-        "q": "The regulatory framework under ___ fintech startups operate is undergoing revision.",
+        "q": "He missed the last bus, ___ meant he had to walk forty minutes in the rain.",
         "opts": [
           "that",
-          "which",
           "what",
+          "which",
           "where"
         ],
-        "ans": 1,
-        "exp": "Ngay sau giới từ (\"under\") chỉ vật bắt buộc dùng \"which\" (KHÔNG dùng \"that\")."
+        "ans": 2,
+        "exp": "Nối cả mệnh đề trước sau dấu phẩy → \", which\" (cấm dùng that/what)."
       },
       {
-        "id": "rl_020",
+        "id": "rl_022",
         "type": "mc",
-        "q": "She is the senior architect with ___ our firm collaborated on the solar stadium.",
+        "q": "The girl ___ next to Tom in the photo is my cousin Linh.",
+        "opts": [
+          "sits",
+          "sitting",
+          "sat",
+          "is sitting"
+        ],
+        "ans": 1,
+        "exp": "Rút gọn mệnh đề quan hệ chủ động (= who is sitting) → sitting."
+      },
+      {
+        "id": "rl_023",
+        "type": "mc",
+        "q": "The photos ___ during our trip to Sapa are now framed on the wall.",
+        "opts": [
+          "taking",
+          "taken",
+          "were taken",
+          "took"
+        ],
+        "ans": 1,
+        "exp": "Rút gọn mệnh đề quan hệ bị động (= which were taken) → taken."
+      },
+      {
+        "id": "rl_024",
+        "type": "mc",
+        "q": "She was the first person in our class ___ the math puzzle.",
+        "opts": [
+          "solving",
+          "solved",
+          "to solve",
+          "who solving"
+        ],
+        "ans": 2,
+        "exp": "Sau \"the first / last / only\" rút gọn chủ động bằng to-V → to solve."
+      },
+      {
+        "id": "rl_025",
+        "type": "mc",
+        "q": "The packages ___ this morning have already been sorted.",
+        "opts": [
+          "delivering",
+          "delivered",
+          "were delivered",
+          "deliver"
+        ],
+        "ans": 1,
+        "exp": "Bưu kiện ĐƯỢC giao (bị động) → delivered."
+      },
+      {
+        "id": "rl_026",
+        "type": "mc",
+        "q": "Anyone ___ to join the hiking club should sign up before Friday.",
+        "opts": [
+          "wanted",
+          "wanting",
+          "is wanting",
+          "wants"
+        ],
+        "ans": 1,
+        "exp": "Rút gọn chủ động (= who wants) → wanting."
+      },
+      {
+        "id": "rl_027",
+        "type": "mc",
+        "q": "The colleague with ___ I shared an office just moved to Singapore.",
         "opts": [
           "who",
           "that",
@@ -5028,25 +6686,139 @@ window.KH_NP = [
           "which"
         ],
         "ans": 2,
-        "exp": "Ngay sau giới từ (\"with\") chỉ người bắt buộc dùng \"whom\"."
+        "exp": "Ngay sau giới từ \"with\" chỉ người bắt buộc dùng \"whom\"."
       },
       {
-        "id": "rl_021",
+        "id": "rl_028",
         "type": "mc",
-        "q": "There are several reasons ___ rural clinics struggle to retain young doctors.",
+        "q": "The house in ___ my grandmother grew up is over a hundred years old.",
         "opts": [
+          "that",
           "which",
-          "for that",
-          "why",
+          "where",
           "what"
         ],
-        "ans": 2,
-        "exp": "Sau \"reasons\" + mệnh đề đầy đủ dùng \"why\" (= for which)."
+        "ans": 1,
+        "exp": "Ngay sau giới từ \"in\" chỉ vật bắt buộc dùng \"which\" (KHÔNG dùng \"that\")."
       },
       {
-        "id": "rl_022",
+        "id": "rl_029",
         "type": "mc",
-        "q": "The primary reason ___ she cited in her resignation letter was burnout.",
+        "q": "She forgot to save her essay before the laptop died, which ___ really frustrating.",
+        "opts": [
+          "were",
+          "was",
+          "are",
+          "being"
+        ],
+        "ans": 1,
+        "exp": "\", which\" thay cho cả sự việc phía trước luôn chia động từ số ít → was."
+      },
+      {
+        "id": "rl_030",
+        "type": "mc",
+        "q": "The last dish ___ at the banquet was a mango sticky rice cake.",
+        "opts": [
+          "serving",
+          "to serve",
+          "to be served",
+          "served to"
+        ],
+        "ans": 2,
+        "exp": "Sau \"The last\" + nghĩa bị động (món ăn được phục vụ) → to be served."
+      },
+      {
+        "id": "rl_031",
+        "type": "fill",
+        "q": "The bakery (locate) ___ across from the park sells the best baguettes.",
+        "hint": "Rút gọn bị động (V3/ed)",
+        "ans": [
+          "located"
+        ],
+        "exp": "which is located → located."
+      },
+      {
+        "id": "rl_032",
+        "type": "fill",
+        "q": "Passengers (wait) ___ for Flight 402 should proceed to Gate 9.",
+        "hint": "Rút gọn chủ động (V-ing)",
+        "ans": [
+          "waiting"
+        ],
+        "exp": "who are waiting → waiting."
+      },
+      {
+        "id": "rl_033",
+        "type": "fill",
+        "q": "He is always the last person (leave) ___ the office in the evening.",
+        "hint": "Sau \"the last\" + chủ động (to V1)",
+        "ans": [
+          "to leave"
+        ],
+        "exp": "the last person to leave."
+      },
+      {
+        "id": "rl_034",
+        "type": "fill",
+        "q": "The city ___ I visited last summer has amazing street food. (where / which)",
+        "hint": "\"visited\" cần tân ngữ trực tiếp",
+        "ans": [
+          "which",
+          "that"
+        ],
+        "exp": "visit the city → which / that."
+      },
+      {
+        "id": "rl_035",
+        "type": "fill",
+        "q": "It rained all weekend, ___ ruined our camping plans. (which / that)",
+        "hint": "Nối cả câu sau dấu phẩy",
+        "ans": [
+          "which"
+        ],
+        "exp": ", which ruined..."
+      },
+      {
+        "id": "rl_036",
+        "type": "fill",
+        "q": "The sweater (knit) ___ by my grandmother keeps me warm all winter.",
+        "hint": "Rút gọn bị động (V3 của knit: knitted)",
+        "ans": [
+          "knitted",
+          "knit"
+        ],
+        "exp": "which was knitted → knitted."
+      },
+      {
+        "id": "rl_037",
+        "type": "mc",
+        "q": "The class has 25 students, most of ___ speak at least two languages.",
+        "opts": [
+          "them",
+          "who",
+          "whom",
+          "that"
+        ],
+        "ans": 2,
+        "exp": "Sau dấu phẩy + \"most of\" chỉ người bắt buộc dùng \"whom\" (KHÔNG dùng \"them\" gây lỗi comma splice)."
+      },
+      {
+        "id": "rl_038",
+        "type": "mc",
+        "q": "I bought six mangoes, two of ___ were already too ripe.",
+        "opts": [
+          "them",
+          "which",
+          "that",
+          "what"
+        ],
+        "ans": 1,
+        "exp": "Sau dấu phẩy + \"two of\" chỉ vật → two of which."
+      },
+      {
+        "id": "rl_039",
+        "type": "mc",
+        "q": "The main reason ___ she gave for leaving early was a splitting headache.",
         "opts": [
           "why",
           "which",
@@ -5054,12 +6826,51 @@ window.KH_NP = [
           "where"
         ],
         "ans": 1,
-        "exp": "Bẫy! \"cited\" cần tân ngữ trực tiếp (cite a reason) → phải dùng \"which / that\", KHÔNG dùng \"why\"!"
+        "exp": "Bẫy! \"gave\" cần tân ngữ trực tiếp (give a reason) → phải dùng \"which / that\", KHÔNG dùng \"why\"!"
       },
       {
-        "id": "rl_023",
+        "id": "rl_040",
         "type": "mc",
-        "q": "We have reached a point ___ traditional antibiotics are losing effectiveness.",
+        "q": "Passengers ___ the late train yesterday were offered free coffee.",
+        "opts": [
+          "took",
+          "taking",
+          "were taking",
+          "taken"
+        ],
+        "ans": 1,
+        "exp": "Bẫy! Hành động chủ động dù ở quá khứ (= who took) khi rút gọn vẫn dùng V-ing → taking."
+      },
+      {
+        "id": "rl_041",
+        "type": "mc",
+        "q": "___ the whole chapter twice, he finally understood how the formula worked.",
+        "opts": [
+          "Read",
+          "Having read",
+          "Being read",
+          "Reading to"
+        ],
+        "ans": 1,
+        "exp": "Đọc xong 2 lần TRƯỚC khi hiểu (chủ động, hoàn thành) → Having read."
+      },
+      {
+        "id": "rl_042",
+        "type": "mc",
+        "q": "Which sentence is grammatically CORRECT (không bị lệch chủ ngữ)?",
+        "opts": [
+          "Walking into the room, the birthday cake surprised me.",
+          "Having finished the exam, the bell rang loudly.",
+          "Built in 1920, the old train station is now a cozy library.",
+          "Exhausted from the hike, a hot shower felt amazing."
+        ],
+        "ans": 2,
+        "exp": "A (bánh không biết walking); B (chuông không biết finished); D (vòi sen không biết exhausted); C đúng vì \"the old train station\" được xây (Built)."
+      },
+      {
+        "id": "rl_043",
+        "type": "mc",
+        "q": "We reached a stage ___ we needed to hire an extra designer.",
         "opts": [
           "which",
           "where",
@@ -5067,381 +6878,25 @@ window.KH_NP = [
           "whom"
         ],
         "ans": 1,
-        "exp": "Danh từ trừu tượng chỉ tình huống/giai đoạn (\"point, stage, situation, case\") + mệnh đề đầy đủ → where (= at/in which)."
-      },
-      {
-        "id": "rl_024",
-        "type": "mc",
-        "q": "Which sentence is grammatically CORRECT?",
-        "opts": [
-          "The city where attracts the most investment is Tokyo.",
-          "He owns three apartments, all of them are rented out.",
-          "The criteria by that candidates are judged are transparent.",
-          "The mechanism through which heat is stored is remarkably simple."
-        ],
-        "ans": 3,
-        "exp": "A sai (phải là which); B lỗi comma splice (all of which); C sai \"by that\" (by which); D đúng chuẩn."
-      },
-      {
-        "id": "rl_025",
-        "type": "fill",
-        "q": "The degree ___ which automation affects wages varies across industries. (giới từ)",
-        "hint": "to / in / at + which",
-        "ans": [
-          "to"
-        ],
-        "exp": "the degree/extent TO which."
-      },
-      {
-        "id": "rl_026",
-        "type": "fill",
-        "q": "The charity distributed 1,000 laptops, most of ___ went to rural schools.",
-        "hint": "Sau giới từ \"of\" chỉ vật",
-        "ans": [
-          "which"
-        ],
-        "exp": "most of which."
-      },
-      {
-        "id": "rl_027",
-        "type": "fill",
-        "q": "The workshop brought together 30 delegates, several of ___ represented coastal nations.",
-        "hint": "Sau giới từ \"of\" chỉ người",
-        "ans": [
-          "whom"
-        ],
-        "exp": "several of whom."
-      },
-      {
-        "id": "rl_028",
-        "type": "fill",
-        "q": "2008 was a turbulent year ___ saw global financial markets collapse. (when / which)",
-        "hint": "Chỗ trống làm chủ ngữ của \"saw\"",
-        "ans": [
-          "which",
-          "that"
-        ],
-        "exp": "Làm chủ ngữ cho \"saw\" → which / that (KHÔNG dùng when)."
-      },
-      {
-        "id": "rl_029",
-        "type": "fill",
-        "q": "The laboratory ___ the vaccine was first synthesized has become a museum. (where / which)",
-        "hint": "Mệnh đề sau đã đủ S + V bị động",
-        "ans": [
-          "where"
-        ],
-        "exp": "synthesized IN the laboratory → where."
-      },
-      {
-        "id": "rl_030",
-        "type": "fill",
-        "q": "The process ___ which raw cacao beans are fermented takes up to seven days. (by / of)",
-        "hint": "Cụm \"thông qua quy trình mà...\"",
-        "ans": [
-          "by",
-          "through"
-        ],
-        "exp": "the process by/through which."
-      },
-      {
-        "id": "rl_031",
-        "type": "mc",
-        "q": "The policies ___ by the previous administration are now under parliamentary review.",
-        "opts": [
-          "implementing",
-          "implemented",
-          "were implemented",
-          "which implementing"
-        ],
-        "ans": 1,
-        "exp": "Rút gọn bị động (= which were implemented) → giữ lại V3/ed (implemented)."
-      },
-      {
-        "id": "rl_032",
-        "type": "mc",
-        "q": "Commuters ___ within five kilometers of the station are twice as likely to cycle.",
-        "opts": [
-          "live",
-          "lived",
-          "living",
-          "are living"
-        ],
-        "ans": 2,
-        "exp": "Rút gọn chủ động (= who live) → V-ing (living)."
-      },
-      {
-        "id": "rl_033",
-        "type": "mc",
-        "q": "Marie Curie was the first person ___ two Nobel Prizes in different scientific fields.",
-        "opts": [
-          "winning",
-          "won",
-          "to win",
-          "who winning"
-        ],
-        "ans": 2,
-        "exp": "Sau \"the first / last / only / so sánh nhất\" rút gọn chủ động bằng to-V → to win."
-      },
-      {
-        "id": "rl_034",
-        "type": "mc",
-        "q": "The final bridge ___ under the municipal plan will connect the island to the port.",
-        "opts": [
-          "constructing",
-          "to construct",
-          "to be constructed",
-          "constructed to"
-        ],
-        "ans": 2,
-        "exp": "Sau \"The final\" + nghĩa bị động (cây cầu được xây) → to be constructed."
-      },
-      {
-        "id": "rl_035",
-        "type": "mc",
-        "q": "Data ___ from over 50 coastal stations indicate a steady rise in sea levels.",
-        "opts": [
-          "collecting",
-          "collected",
-          "were collected",
-          "that collecting"
-        ],
-        "ans": 1,
-        "exp": "Dữ liệu ĐƯỢC thu thập (rút gọn bị động) → collected."
-      },
-      {
-        "id": "rl_036",
-        "type": "mc",
-        "q": "Passengers ___ the delayed flight last night were offered hotel vouchers.",
-        "opts": [
-          "boarded",
-          "boarding",
-          "were boarding",
-          "to board"
-        ],
-        "ans": 1,
-        "exp": "Bẫy! Hành động chủ động dù ở quá khứ (= who boarded) khi rút gọn vẫn dùng V-ing → boarding."
-      },
-      {
-        "id": "rl_037",
-        "type": "mc",
-        "q": "Anyone ___ to apply for the research stipend must submit a proposal by Friday.",
-        "opts": [
-          "wished",
-          "wishing",
-          "is wishing",
-          "wish"
-        ],
-        "ans": 1,
-        "exp": "Rút gọn chủ động (= who wishes) → wishing."
-      },
-      {
-        "id": "rl_038",
-        "type": "mc",
-        "q": "The toxins ___ into the river have severely damaged local fisheries.",
-        "opts": [
-          "discharging",
-          "discharged",
-          "were discharged",
-          "which discharging"
-        ],
-        "ans": 1,
-        "exp": "Chất độc BỊ xả thải (bị động) → discharged."
-      },
-      {
-        "id": "rl_039",
-        "type": "mc",
-        "q": "There are several pressing issues ___ before the trade treaty can be ratified.",
-        "opts": [
-          "resolving",
-          "to resolve",
-          "to be resolved",
-          "resolved"
-        ],
-        "ans": 2,
-        "exp": "Các vấn đề CẦN ĐƯỢC giải quyết → to be resolved."
-      },
-      {
-        "id": "rl_040",
-        "type": "mc",
-        "q": "The percentage of households ___ solar panels rose from 4% to 19%.",
-        "opts": [
-          "owned",
-          "owning",
-          "were owning",
-          "own"
-        ],
-        "ans": 1,
-        "exp": "Hộ gia đình SỞ HỮU (chủ động = which owned) → owning."
-      },
-      {
-        "id": "rl_041",
-        "type": "mc",
-        "q": "Products ___ \"eco-friendly\" do not always meet independent sustainability standards.",
-        "opts": [
-          "labeling",
-          "labeled",
-          "are labeled",
-          "which labeling"
-        ],
-        "ans": 1,
-        "exp": "Sản phẩm ĐƯỢC dán nhãn (bị động = which are labeled) → labeled."
-      },
-      {
-        "id": "rl_042",
-        "type": "mc",
-        "q": "Which sentence is grammatically CORRECT?",
-        "opts": [
-          "The number of people lived in cities has grown.",
-          "The artifacts discovering at the site date back 3,000 years.",
-          "Funds allocated to rural clinics have doubled since 2019.",
-          "The students were participating in the survey received vouchers."
-        ],
-        "ans": 2,
-        "exp": "A phải là \"living\"; B phải là \"discovered\"; D thừa \"were\" (2 động từ chính); C rút gọn bị động \"allocated\" chuẩn."
-      },
-      {
-        "id": "rl_043",
-        "type": "fill",
-        "q": "Emissions (generate) ___ by long-haul aviation are notoriously difficult to abate.",
-        "hint": "Rút gọn bị động (V3/ed)",
-        "ans": [
-          "generated"
-        ],
-        "exp": "which are generated → generated."
+        "exp": "Danh từ chỉ tình huống/giai đoạn (\"stage, point, situation\") + mệnh đề đầy đủ → where."
       },
       {
         "id": "rl_044",
-        "type": "fill",
-        "q": "Graduates (possess) ___ both coding and communication skills command higher salaries.",
-        "hint": "Rút gọn chủ động (V-ing)",
-        "ans": [
-          "possessing"
+        "type": "mc",
+        "q": "Which sentence is WRONG?",
+        "opts": [
+          "She is the only candidate to be offered a full scholarship.",
+          "Everything that glitters is not gold.",
+          "My uncle, that lives in Hue, makes great banh beo.",
+          "The extent to which sleep affects mood is surprising."
         ],
-        "exp": "who possess → possessing."
+        "ans": 2,
+        "exp": "C sai vì dùng \"that\" sau dấu phẩy (phải dùng \"who\")."
       },
       {
         "id": "rl_045",
-        "type": "fill",
-        "q": "She was the only candidate (offer) ___ a permanent contract after the internship.",
-        "hint": "Sau \"the only\" + nghĩa bị động (to be + V3)",
-        "ans": [
-          "to be offered"
-        ],
-        "exp": "the only candidate to be offered."
-      },
-      {
-        "id": "rl_046",
-        "type": "fill",
-        "q": "The report (publish) ___ last week highlights a sharp decline in insect biodiversity.",
-        "hint": "Rút gọn bị động (V3/ed)",
-        "ans": [
-          "published"
-        ],
-        "exp": "which was published → published."
-      },
-      {
-        "id": "rl_047",
-        "type": "fill",
-        "q": "Countries (invest) ___ heavily in early education tend to show higher social mobility.",
-        "hint": "Rút gọn chủ động (V-ing)",
-        "ans": [
-          "investing"
-        ],
-        "exp": "which invest → investing."
-      },
-      {
-        "id": "rl_048",
-        "type": "fill",
-        "q": "He is the youngest researcher ever (receive) ___ the institute's highest honor.",
-        "hint": "Sau so sánh nhất + chủ động (to V1)",
-        "ans": [
-          "to receive"
-        ],
-        "exp": "the youngest researcher to receive."
-      },
-      {
-        "id": "rl_049",
         "type": "mc",
-        "q": "___ with mounting public debt, the government postponed several megaprojects.",
-        "opts": [
-          "Facing",
-          "Faced",
-          "Having face",
-          "To face"
-        ],
-        "ans": 1,
-        "exp": "Cụm bị động \"Be faced with\" → rút gọn đầu câu: Faced with... (Nếu dùng Facing thì KHÔNG có \"with\")."
-      },
-      {
-        "id": "rl_050",
-        "type": "mc",
-        "q": "___ the preliminary data, the scientists realized their hypothesis was flawed.",
-        "opts": [
-          "Analyzed",
-          "Having analyzed",
-          "Being analyzed",
-          "Having been analyzed"
-        ],
-        "ans": 1,
-        "exp": "Các nhà khoa học ĐÃ phân tích xong rồi mới nhận ra (chủ động, xảy ra trước) → Having analyzed."
-      },
-      {
-        "id": "rl_051",
-        "type": "mc",
-        "q": "Which sentence does NOT have a dangling modifier (lệch chủ ngữ)?",
-        "opts": [
-          "Walking through the old quarter, the historic facades amazed the tourists.",
-          "Having finished the audit, the report was submitted to the board.",
-          "Built in 1890, the suspension bridge still carries daily commuter trains.",
-          "Exhausted from the long shift, a mistake was easily made."
-        ],
-        "ans": 2,
-        "exp": "A (facades không biết walking); B (report không biết finished); D (mistake không biết exhausted); C đúng vì \"the suspension bridge\" được xây (Built)."
-      },
-      {
-        "id": "rl_052",
-        "type": "mc",
-        "q": "___ properly, nuclear energy can provide reliable, low-carbon baseload power.",
-        "opts": [
-          "Managing",
-          "Managed",
-          "Having managed",
-          "To managing"
-        ],
-        "ans": 1,
-        "exp": "Năng lượng hạt nhân ĐƯỢC quản lý đúng cách (= If it is managed properly) → Managed."
-      },
-      {
-        "id": "rl_053",
-        "type": "mc",
-        "q": "___ twice by severe floods, the coastal town redesigned its entire drainage system.",
-        "opts": [
-          "Striking",
-          "Having been struck",
-          "Having struck",
-          "Being strike"
-        ],
-        "ans": 1,
-        "exp": "Thị trấn ĐÃ BỊ tấn công 2 lần trước khi thiết kế lại (bị động + hoàn thành) → Having been struck."
-      },
-      {
-        "id": "rl_054",
-        "type": "mc",
-        "q": "Not ___ to alienate rural voters, the party softened its proposed fuel tax.",
-        "opts": [
-          "wanted",
-          "wanting",
-          "to wanting",
-          "been wanting"
-        ],
-        "ans": 1,
-        "exp": "Phủ định của mệnh đề phân từ chủ động: Not + V-ing → Not wanting."
-      },
-      {
-        "id": "rl_055",
-        "type": "mc",
-        "q": "___ from space, the deforestation along the river basin is starkly visible.",
+        "q": "___ from the hilltop, the entire bay looked like a watercolor painting.",
         "opts": [
           "Viewing",
           "Viewed",
@@ -5449,61 +6904,60 @@ window.KH_NP = [
           "View"
         ],
         "ans": 1,
-        "exp": "Nạn phá rừng ĐƯỢC nhìn từ vũ trụ (bị động) → Viewed from space."
+        "exp": "Vịnh ĐƯỢC nhìn từ đỉnh đồi (bị động) → Viewed from the hilltop."
       },
       {
-        "id": "rl_056",
+        "id": "rl_046",
         "type": "mc",
-        "q": "___ a decade of rapid growth, the electronics sector now faces market saturation.",
+        "q": "Not ___ to wake her roommate, she packed her bag in the hallway.",
         "opts": [
-          "Experienced",
-          "Having experienced",
-          "Being experienced",
-          "Experience"
+          "wanted",
+          "wanting",
+          "to want",
+          "been wanting"
         ],
         "ans": 1,
-        "exp": "Ngành điện tử đã trải qua 1 thập kỷ tăng trưởng (chủ động) → Having experienced."
+        "exp": "Phủ định mệnh đề phân từ chủ động đầu câu: Not + V-ing → Not wanting."
       },
       {
-        "id": "rl_057",
+        "id": "rl_047",
         "type": "fill",
-        "q": "(Locate) ___ near the port, the logistics hub enjoys swift access to shipping lanes.",
-        "hint": "Rút gọn bị động đầu câu",
+        "q": "He owns four cafés, half of ___ are open 24 hours a day. (which / them)",
+        "hint": "Sau dấu phẩy + \"of\" chỉ vật",
         "ans": [
-          "Located"
+          "which"
         ],
-        "exp": "Located near the port (= Because it is located...)."
+        "exp": "half of which."
       },
       {
-        "id": "rl_058",
+        "id": "rl_048",
         "type": "fill",
-        "q": "(Have / secure) ___ sufficient venture capital, the startup expanded into three new markets.",
+        "q": "The degree ___ which diet affects energy levels is often underestimated. (giới từ)",
+        "hint": "the degree / extent ___ which",
+        "ans": [
+          "to"
+        ],
+        "exp": "the degree TO which."
+      },
+      {
+        "id": "rl_049",
+        "type": "fill",
+        "q": "(Have / lose) ___ his room key, he had to ask reception for a spare.",
         "hint": "Phân từ hoàn thành chủ động (2 từ)",
         "ans": [
-          "Having secured"
+          "Having lost"
         ],
-        "exp": "Having secured = Sau khi đã huy động được."
+        "exp": "Having lost = Vì đã làm mất."
       },
       {
-        "id": "rl_059",
+        "id": "rl_050",
         "type": "fill",
-        "q": "(Compare) ___ with 1990 figures, per-capita water consumption has fallen by 18%.",
-        "hint": "Cụm rút gọn bị động quen thuộc trong văn viết",
+        "q": "Sửa lỗi: \"She told me everything what she knew.\" → thay \"what\" bằng 1 từ đúng:",
+        "hint": "Sau \"everything\" không dùng what",
         "ans": [
-          "Compared"
+          "that"
         ],
-        "exp": "Compared with... = So sánh với..."
-      },
-      {
-        "id": "rl_060",
-        "type": "fill",
-        "q": "(Realize) ___ the urgency of the crisis, neighboring nations dispatched emergency supplies.",
-        "hint": "Rút gọn chủ động đầu câu (V-ing)",
-        "ans": [
-          "Realizing",
-          "Having realized"
-        ],
-        "exp": "Realizing / Having realized (chủ ngữ \"neighboring nations\" chủ động nhận ra)."
+        "exp": "everything that she knew."
       }
     ]
   },
@@ -5512,260 +6966,283 @@ window.KH_NP = [
     "title": "Câu bị động (Passive Voice)",
     "lessons": [
       {
-        "t": "1. Công thức Bị động qua các thì & Động từ khuyết thiếu",
+        "t": "1. Bản chất & 4 bước chuyển Chủ động → Bị động",
         "tag": "Cốt lõi",
-        "html": "<p><b>Công thức gốc:</b> <code>be (chia theo thì) + V3 (Past Participle)</code></p>\n        <table class=\"np-tbl\">\n          <thead><tr><th>Thì / Dạng</th><th>Chủ động</th><th>Bị động</th></tr></thead>\n          <tbody>\n            <tr><td>Hiện tại đơn / Quá khứ đơn</td><td><code>V1 / V2</code></td><td><code>am/is/are + V3</code> · <code>was/were + V3</code></td></tr>\n            <tr><td>Hiện tại / Quá khứ tiếp diễn</td><td><code>am/is/are / was/were + V-ing</code></td><td><code>am/is/are / was/were + <b>being</b> + V3</code></td></tr>\n            <tr><td>Hiện tại / Quá khứ hoàn thành</td><td><code>have/has / had + V3</code></td><td><code>have/has / had + <b>been</b> + V3</code></td></tr>\n            <tr><td>Tương lai / Modal verbs</td><td><code>will / can / must / should + V1</code></td><td><code>will / can / must / should + <b>be</b> + V3</code></td></tr>\n            <tr><td>Modal ở quá khứ</td><td><code>should / might / must + have + V3</code></td><td><code>should / might / must + <b>have been</b> + V3</code></td></tr>\n          </tbody>\n        </table>"
+        "html": "<p><b>Công thức gốc:</b> <code>S + be (chia theo thì) + V3 (+ by O)</code></p>\n        <ul>\n          <li><b>4 bước:</b> (1) Đưa <b>Tân ngữ</b> lên làm Chủ ngữ mới → (2) Chia <b><code>be</code></b> đúng thì câu gốc → (3) Đổi động từ chính thành <b><code>V3</code></b> → (4) Đưa Chủ ngữ cũ ra sau <code>by</code> (bỏ nếu là <i>people, someone, they, he/she</i> không quan trọng).</li>\n          <li>VD: <i>Someone <b>stole</b> my bike.</i> → <i>My bike <b>was stolen</b>.</i> (Bỏ <i>by someone</i>).</li>\n        </ul>"
       },
       {
-        "t": "2. Bẫy Nội động từ & Cụm động từ (Phrasal Verbs) khi đổi bị động",
+        "t": "2. Bảng Bị động qua các thì thông dụng & Modal Verbs",
+        "tag": "Cốt lõi",
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Thì / Dạng</th><th>Công thức Bị động</th><th>Ví dụ</th></tr></thead>\n          <tbody>\n            <tr><td>Hiện tại đơn</td><td><code>am / is / are + V3</code></td><td><i>Coffee <b>is grown</b> in Dak Lak.</i></td></tr>\n            <tr><td>Quá khứ đơn</td><td><code>was / were + V3</code></td><td><i>This bridge <b>was built</b> in 1995.</i></td></tr>\n            <tr><td>Hiện tại / QK tiếp diễn</td><td><code>am/is/are / was/were + <b>being</b> + V3</code></td><td><i>The road <b>is being repaired</b> now.</i></td></tr>\n            <tr><td>Hiện tại / QK hoàn thành</td><td><code>have/has / had + <b>been</b> + V3</code></td><td><i>The room <b>has been cleaned</b>.</i></td></tr>\n            <tr><td>Tương lai / Modals</td><td><code>will / can / must / should + <b>be</b> + V3</code></td><td><i>Seatbelts <b>must be worn</b>.</i></td></tr>\n          </tbody>\n        </table>"
+      },
+      {
+        "t": "3. Dùng BY vs. WITH & Bẫy Nội động từ (Cấm chia bị động!)",
         "tag": "Hay sai",
-        "html": "<ul>\n          <li><b>Nội động từ KHÔNG BAO GIỜ chia bị động:</b> <code>happen, occur, exist, appear, disappear, arrive, rise, fall, belong to, consist of, seem</code>.<br>\n            ❌ <s>An accident was happened.</s> → ✅ <i>An accident <b>happened</b>.</i></li>\n          <li><b>Cụm động từ (Phrasal Verbs) — CẤM bỏ quên giới từ ở cuối!</b><br>\n            ✅ <i>The issue must be <b>dealt with</b> immediately.</i> (❌ <s>must be dealt immediately</s>)<br>\n            ✅ <i>The children are well <b>looked after</b>.</i> · <i>The proposal was <b>turned down</b>.</i></li>\n        </ul>"
+        "html": "<ul>\n          <li><b><code>by</code></b> = tác nhân gây ra (người/động vật/thiên nhiên): <i>painted <b>by</b> Picasso</i>.</li>\n          <li><b><code>with</code></b> = công cụ / chất liệu: <i>cut <b>with</b> a sharp knife</i> · <i>filled <b>with</b> water</i> · <i>covered <b>with</b> snow</i>.</li>\n          <li><b>Nội động từ KHÔNG BAO GIỜ chia bị động:</b> <code>happen, occur, arrive, appear, disappear, exist, rise, fall, belong, seem</code>.<br>\n            ❌ <s>A strange thing was happened.</s> → ✅ <i>A strange thing <b>happened</b>.</i></li>\n        </ul>"
       },
       {
-        "t": "3. Bị động tường thuật (Reporting Passive): It is said that / S is said to...",
-        "tag": "Nâng cao",
-        "html": "<p>Dùng với các động từ: <code>say, believe, think, expect, report, allege, estimate, know</code>.</p>\n        <ul>\n          <li><b>Cách 1 (Khách quan):</b> <code>It + be + V3 + that + S + V</code><br>\n            VD: <i><b>It is widely believed that</b> the castle dates back to the 12th century.</i></li>\n          <li><b>Cách 2 (Nâng chủ ngữ — cực hay bẫy thì!):</b>\n            <ul>\n              <li>Hành động <b>cùng thì / hiện tại</b>: <code>S + be + V3 + <b>to V1</b></code> (<i>He is thought <b>to live</b> in Lisbon.</i>)</li>\n              <li>Hành động <b>đang diễn ra</b>: <code>S + be + V3 + <b>to be V-ing</b></code> (<i>They are rumored <b>to be planning</b> a merger.</i>)</li>\n              <li>Hành động <b>xảy ra TRƯỚC đó</b>: <code>S + be + V3 + <b>to have V3</b></code> (<i>The thief is believed <b>to have escaped</b> via the roof.</i>)</li>\n            </ul>\n          </li>\n        </ul>"
+        "t": "4. Câu 2 tân ngữ & Cụm động từ (Phrasal Verbs) trong Bị động",
+        "tag": "Hay thi",
+        "html": "<ul>\n          <li><b>Động từ 2 tân ngữ (<code>give, send, offer, show, buy</code>):</b> thường đưa <b>người</b> lên làm chủ ngữ (<i>She was given a bouquet</i>); nếu đưa vật lên phải giữ giới từ (<i>A bouquet was given <b>to</b> her</i>).</li>\n          <li><b>Cụm động từ — CẤM làm rơi giới từ ở cuối!</b><br>\n            ✅ <i>The baby is well <b>looked after</b>.</i> · <i>This problem must be <b>dealt with</b>.</i> · <i>The match was <b>called off</b>.</i></li>\n        </ul>"
       },
       {
-        "t": "4. Bị động với V-ing, to-V & Cấu trúc NEED / WORTH",
-        "tag": "Bẫy ngữ pháp",
-        "html": "<ul>\n          <li><b>Bị động của V-ing:</b> <code>being + V3</code> (VD: <i>Nobody likes <b>being interrupted</b>.</i> · <i>He narrowly avoided <b>being hit</b>.</i>)</li>\n          <li><b>Bị động của to-V:</b> <code>to be + V3</code> (VD: <i>She expects <b>to be promoted</b> soon.</i>)</li>\n          <li><b><code>need + V-ing</code> = <code>need + to be V3</code>:</b> <i>The roof needs <b>repairing</b></i> = <i>The roof needs <b>to be repaired</b></i>.</li>\n          <li><b><code>be worth + V-ing</code> (KHÔNG dùng <code>being V3</code>!):</b> ✅ <i>This book is worth <b>reading</b>.</i> (❌ <s>worth being read</s>).</li>\n        </ul>"
-      },
-      {
-        "t": "5. Thể sai khiến (Causative): Have / Get something done",
+        "t": "5. Thể sai khiến: Have / Get something done",
         "tag": "Thực tế",
-        "html": "<ul>\n          <li><b>Thuê / nhờ ai làm gì:</b> <code>S + have / get + O (vật) + V3</code><br>\n            VD: <i>I <b>had my laptop repaired</b> yesterday.</i> (Nhờ thợ sửa, không tự sửa).</li>\n          <li><b>Gặp sự cố ngoài ý muốn:</b> <code>S + have + O + V3</code><br>\n            VD: <i>She <b>had her passport stolen</b> at the train station.</i></li>\n          <li><b>Phân biệt chủ động:</b> <code>have + someone + <b>V1</b></code> vs. <code>get + someone + <b>to V1</b></code>!<br>\n            VD: <i>I <b>had</b> the mechanic <b>check</b> the brakes.</i> = <i>I <b>got</b> the mechanic <b>to check</b> the brakes.</i></li>\n        </ul>"
+        "html": "<ul>\n          <li><b>Nhờ / thuê thợ làm gì:</b> <code>S + have / get + O (vật) + V3</code><br>\n            VD: <i>I <b>had my hair cut</b> yesterday.</i> (Đi tiệm cắt tóc) · <i>We're <b>getting the air conditioner fixed</b>.</i></li>\n          <li><b>Gặp sự cố ngoài ý muốn:</b> <i>He <b>had his phone stolen</b> on the bus.</i></li>\n          <li><b>Sai khiến chủ động:</b> <code>have + someone + <b>V1</b></code> vs. <code>get + someone + <b>to V1</b></code>!</li>\n        </ul>"
       },
       {
-        "t": "6. Bị động với MAKE / SEE / HEAR & Câu hai tân ngữ",
+        "t": "6. Bị động nâng cao: It is said that / S is said to V · Being V3 · Be made to V",
         "tag": "Nâng cao",
-        "html": "<ul>\n          <li><b><code>make / see / hear + O + V1</code></b> khi chuyển sang bị động phải <b>trả lại <code>to</code></b>!<br>\n            Chủ động: <i>They <b>made us wait</b> for two hours.</i> → Bị động: <i>We <b>were made to wait</b> for two hours.</i></li>\n          <li><b><code>let + O + V1</code></b> không đổi thành <s>be let to</s> → đổi sang <b><code>be allowed to V1</code></b>.</li>\n          <li><b>Động từ có 2 tân ngữ (<code>give, offer, send, show, award</code>):</b> ưu tiên đưa <b>người</b> lên làm chủ ngữ (<i>She was offered a scholarship</i>); nếu đưa vật lên phải có giới từ (<i>A scholarship was offered <b>to</b> her</i>).</li>\n        </ul>"
+        "html": "<ul>\n          <li><b>Tường thuật:</b> <code>It is said that he lives in Paris.</code> = <code>He is said <b>to live</b> in Paris.</code> (Nếu việc xảy ra trước đó: <code>to <b>have</b> V3</code> → <i>He is believed <b>to have left</b> early.</i>)</li>\n          <li><b><code>being + V3</code> / <code>to be + V3</code>:</b> <i>I hate <b>being kept</b> waiting.</i> · <i>She hopes <b>to be chosen</b>.</i></li>\n          <li><b><code>make + O + V1</code> → bị động trả lại <code>to</code>:</b> <i>We <b>were made to wait</b> outside.</i></li>\n          <li><b><code>need + V-ing</code></b> (= <i>need to be V3</i>): <i>My shoes need <b>cleaning</b>.</i> · <b><code>be worth + V-ing</code></b> (KHÔNG dùng <i>being V3</i>!): <i>This book is worth <b>reading</b>.</i></li>\n        </ul>"
       }
     ],
     "exercises": [
       {
         "id": "pv_001",
         "type": "mc",
-        "q": "The historic theater ___ right now, so all concerts have been moved to the civic hall.",
+        "q": "Vietnamese pho ___ in restaurants all around the world.",
         "opts": [
-          "is renovating",
-          "is being renovated",
-          "has renovated",
-          "was being renovated"
+          "serves",
+          "is served",
+          "is serving",
+          "served"
         ],
         "ans": 1,
-        "exp": "\"right now\" + bị động (nhà hát đang được tu sửa) → is being renovated."
+        "exp": "Phở ĐƯỢC phục vụ (hiện tại đơn bị động) → is served."
       },
       {
         "id": "pv_002",
         "type": "mc",
-        "q": "By the time we reached the café, all the freshly baked croissants ___ sold out.",
+        "q": "This stone bridge ___ more than two hundred years ago.",
         "opts": [
-          "have been",
-          "were being",
-          "had been",
-          "would be"
+          "built",
+          "is built",
+          "was built",
+          "has been built"
         ],
         "ans": 2,
-        "exp": "Xảy ra trước mốc quá khứ \"reached\" → Quá khứ hoàn thành bị động (had been)."
+        "exp": "Có \"two hundred years ago\" (quá khứ đơn) + bị động → was built."
       },
       {
         "id": "pv_003",
         "type": "mc",
-        "q": "The parcel ___ yesterday, yet the tracking page still shows it at the warehouse.",
+        "q": "Please wait in the lobby — your room ___ right now.",
         "opts": [
-          "should deliver",
-          "should be delivered",
-          "should have been delivered",
-          "must deliver"
+          "is cleaning",
+          "is being cleaned",
+          "cleans",
+          "has cleaned"
         ],
-        "ans": 2,
-        "exp": "Lẽ ra phải được giao hôm qua (nhưng chưa) → should have been + V3."
+        "ans": 1,
+        "exp": "\"right now\" + bị động (phòng đang được dọn) → is being cleaned."
       },
       {
         "id": "pv_004",
         "type": "mc",
-        "q": "Wait — this email is addressed to the wrong client! It ___ in a hurry.",
+        "q": "All the invitations for the wedding ___ already.",
         "opts": [
-          "must have sent",
-          "must have been sent",
-          "must be sending",
-          "should be sent"
+          "have sent",
+          "have been sent",
+          "were sending",
+          "are senting"
         ],
         "ans": 1,
-        "exp": "Suy đoán chắc chắn về một việc bị động trong quá khứ → must have been sent."
+        "exp": "Thiệp mời ĐÃ ĐƯỢC gửi (HTHT bị động) → have been sent."
       },
       {
         "id": "pv_005",
         "type": "mc",
-        "q": "Once the coffee beans ___, they are cooled rapidly to preserve their aroma.",
+        "q": "Passengers' phones must ___ to airplane mode before takeoff.",
         "opts": [
-          "have roasted",
-          "have been roasted",
-          "were roasting",
-          "will be roasted"
+          "switch",
+          "be switched",
+          "switching",
+          "switched"
         ],
         "ans": 1,
-        "exp": "Mệnh đề quy trình sau \"Once\" (bị động) → have been roasted (hoặc are roasted)."
+        "exp": "Modal bị động: must be + V3 → must be switched."
       },
       {
         "id": "pv_006",
         "type": "mc",
-        "q": "All confidential files ___ before the old office computers are donated.",
+        "q": "The letter was written ___ a blue fountain pen.",
         "opts": [
-          "must erase",
-          "must be erased",
-          "must have erased",
-          "are erasing"
+          "by",
+          "with",
+          "from",
+          "of"
         ],
         "ans": 1,
-        "exp": "Modal bị động hiện tại/tương lai: must be erased."
+        "exp": "Chỉ công cụ thực hiện hành động (\"a blue fountain pen\") dùng \"with\" (không dùng \"by\")."
       },
       {
         "id": "pv_007",
         "type": "mc",
-        "q": "I couldn't drive to work because my car ___ at the garage all morning.",
+        "q": "When ___ the Eiffel Tower completed?",
         "opts": [
-          "was serviced",
-          "was being serviced",
-          "had serviced",
-          "has been servicing"
+          "did",
+          "was",
+          "has",
+          "is"
         ],
         "ans": 1,
-        "exp": "Đang được bảo dưỡng suốt buổi sáng (nhấn mạnh quá trình quá khứ bị động) → was being serviced."
+        "exp": "Câu hỏi bị động quá khứ đơn: When + was + S + V3?"
       },
       {
         "id": "pv_008",
         "type": "mc",
-        "q": "By next December, over 500 electric charging stations ___ along the highway.",
+        "q": "The concert tickets will ___ online starting at 9 AM tomorrow.",
         "opts": [
-          "will install",
-          "will be installing",
-          "will have been installed",
-          "have been installed"
+          "sell",
+          "be sold",
+          "being sold",
+          "sold"
         ],
-        "ans": 2,
-        "exp": "\"By next December\" (trước mốc tương lai) + bị động → will have been installed."
+        "ans": 1,
+        "exp": "Tương lai đơn bị động: will be + V3 → will be sold."
       },
       {
         "id": "pv_009",
         "type": "mc",
-        "q": "Several witnesses reported that a suspicious van ___ near the gallery around midnight.",
+        "q": "The mountain peak was covered ___ fresh snow this morning.",
         "opts": [
-          "has been seen",
-          "had been seen",
-          "was seeing",
-          "had seen"
+          "by",
+          "with",
+          "from",
+          "at"
         ],
         "ans": 1,
-        "exp": "Tường thuật ở quá khứ (\"reported\") về sự việc xảy ra trước đó (bị động) → had been seen."
+        "exp": "Cụm cố định chỉ chất liệu bao phủ: be covered with / in."
       },
       {
         "id": "pv_010",
         "type": "mc",
-        "q": "These glass vials ___ at temperatures above 25°C, or the samples will spoil.",
+        "q": "Our neighborhood library ___ every Monday for maintenance.",
         "opts": [
-          "must not store",
-          "must not be stored",
-          "cannot have stored",
-          "do not store"
+          "closes",
+          "is closed",
+          "closed",
+          "Both A and B"
         ],
-        "ans": 1,
-        "exp": "Modal bị động phủ định: must not be stored."
+        "ans": 3,
+        "exp": "Cả \"closes\" (chủ động) và \"is closed\" (trạng thái đóng cửa) đều đúng tự nhiên!"
       },
       {
         "id": "pv_011",
-        "type": "fill",
-        "q": "Sorry for the noise — the roof above our apartment (repair) ___ at the moment.",
-        "hint": "Hiện tại tiếp diễn bị động",
-        "ans": [
-          "is being repaired"
+        "type": "mc",
+        "q": "She ___ a warm welcome when she arrived at the homestay.",
+        "opts": [
+          "gave",
+          "was given",
+          "is giving",
+          "has given"
         ],
-        "exp": "is being + V3 → is being repaired."
+        "ans": 1,
+        "exp": "Cô ấy ĐƯỢC đón tiếp nồng nhiệt (bị động câu 2 tân ngữ) → was given."
       },
       {
         "id": "pv_012",
-        "type": "fill",
-        "q": "This warning label (should / print) ___ in larger font so elderly patients can read it.",
-        "hint": "Modal bị động (3 từ)",
-        "ans": [
-          "should be printed"
+        "type": "mc",
+        "q": "The broken window ___ by a stray baseball yesterday afternoon.",
+        "opts": [
+          "broke",
+          "was broken",
+          "is broken",
+          "has been broken"
         ],
-        "exp": "should be + V3 → should be printed."
+        "ans": 1,
+        "exp": "Quá khứ đơn bị động (break – broke – broken) → was broken."
       },
       {
         "id": "pv_013",
         "type": "fill",
-        "q": "The flight (might / delay) ___ because of the ash cloud last night.",
-        "hint": "Suy đoán bị động trong quá khứ (4 từ)",
+        "q": "English (speak) ___ in more than fifty countries.",
+        "hint": "Hiện tại đơn bị động (V3 của speak)",
         "ans": [
-          "might have been delayed"
+          "is spoken"
         ],
-        "exp": "might have been + V3 → might have been delayed."
+        "exp": "speak – spoke – spoken → is spoken."
       },
       {
         "id": "pv_014",
         "type": "fill",
-        "q": "By the time the guests arrived, the tables (already / set) ___.",
-        "hint": "Quá khứ hoàn thành bị động",
+        "q": "This museum (open) ___ to the public in 1988.",
+        "hint": "Quá khứ đơn bị động",
         "ans": [
-          "had already been set"
+          "was opened"
         ],
-        "exp": "set – set – set → had already been set."
+        "exp": "in 1988 → was opened."
       },
       {
         "id": "pv_015",
         "type": "fill",
-        "q": "A new pedestrian bridge (currently / build) ___ across the canal.",
-        "hint": "Hiện tại tiếp diễn bị động với \"currently\"",
+        "q": "The kitchen floor (mop) ___ right now, so please don't walk in.",
+        "hint": "Hiện tại tiếp diễn bị động",
         "ans": [
-          "is currently being built"
+          "is being mopped"
         ],
-        "exp": "build – built – built → is currently being built."
+        "exp": "is being mopped."
       },
       {
         "id": "pv_016",
-        "type": "mc",
-        "q": "Which sentence is grammatically CORRECT?",
-        "opts": [
-          "A bizarre incident was occurred outside the station.",
-          "The missing luggage was disappeared from the conveyor belt.",
-          "The rumor turned out to be completely false.",
-          "The necklace was belonged to my grandmother."
+        "type": "fill",
+        "q": "The final scores (announce) ___ tomorrow morning. (tương lai đơn bị động)",
+        "hint": "will be + V3",
+        "ans": [
+          "will be announced"
         ],
-        "ans": 2,
-        "exp": "occur / disappear / belong đều là nội động từ — cấm chia bị động. C dùng \"turned out\" chủ động chuẩn."
+        "exp": "will be announced."
       },
       {
         "id": "pv_017",
-        "type": "mc",
-        "q": "Customer complaints about billing errors must be ___ promptly.",
-        "opts": [
-          "dealt",
-          "dealt with",
-          "dealing with",
-          "deal with"
+        "type": "fill",
+        "q": "Glass bottles should (recycle) ___ instead of thrown in the trash.",
+        "hint": "Modal bị động: be + V3",
+        "ans": [
+          "be recycled"
         ],
-        "ans": 1,
-        "exp": "Phrasal verb \"deal with\" giữ nguyên giới từ \"with\" ở thể bị động → be dealt with."
+        "exp": "should be recycled."
       },
       {
         "id": "pv_018",
-        "type": "mc",
-        "q": "We need to make sure the stray puppies are properly ___.",
-        "opts": [
-          "looked",
-          "looking after",
-          "looked after",
-          "been looked"
+        "type": "fill",
+        "q": "My phone battery (just / replace) ___ at the repair shop.",
+        "hint": "HTHT bị động với \"just\"",
+        "ans": [
+          "has just been replaced"
         ],
-        "ans": 2,
-        "exp": "Giữ nguyên giới từ \"after\" trong \"look after\" → are properly looked after."
+        "exp": "has just been replaced."
       },
       {
         "id": "pv_019",
         "type": "mc",
-        "q": "The merger talks were unexpectedly ___ after both sides failed to agree on valuation.",
+        "q": "Which sentence is grammatically CORRECT?",
+        "opts": [
+          "A funny thing was happened on my way home.",
+          "My umbrella was disappeared from the hallway.",
+          "The train arrived ten minutes early.",
+          "That vintage camera was belonged to my grandpa."
+        ],
+        "ans": 2,
+        "exp": "happen / disappear / belong đều là nội động từ — cấm chia bị động. C dùng \"arrived\" chủ động chuẩn."
+      },
+      {
+        "id": "pv_020",
+        "type": "mc",
+        "q": "Don't worry about your cat while you're away — she will be well ___.",
+        "opts": [
+          "looked",
+          "looked after",
+          "looking after",
+          "look after"
+        ],
+        "ans": 1,
+        "exp": "Phrasal verb \"look after\" phải giữ nguyên giới từ \"after\" ở thể bị động → be well looked after."
+      },
+      {
+        "id": "pv_021",
+        "type": "mc",
+        "q": "The outdoor picnic was ___ because of the sudden thunderstorm.",
         "opts": [
           "called",
           "called off",
@@ -5773,404 +7250,293 @@ window.KH_NP = [
           "call off"
         ],
         "ans": 1,
-        "exp": "\"call off\" = hủy bỏ → were called off."
-      },
-      {
-        "id": "pv_020",
-        "type": "mc",
-        "q": "Find the ERROR in: \"Several rare artifacts were vanished from the vault during the blackout.\"",
-        "opts": [
-          "Several rare artifacts",
-          "were vanished",
-          "from the vault",
-          "during the blackout"
-        ],
-        "ans": 1,
-        "exp": "\"vanish\" (biến mất) là nội động từ → sửa thành \"vanished\" (không dùng \"were vanished\")."
-      },
-      {
-        "id": "pv_021",
-        "type": "mc",
-        "q": "Every expense on the trip has to be ___ with an original receipt.",
-        "opts": [
-          "accounted",
-          "accounted for",
-          "accounting for",
-          "account for"
-        ],
-        "ans": 1,
-        "exp": "\"account for\" (giải trình) giữ nguyên \"for\" ở bị động → be accounted for."
+        "exp": "\"call off\" = hủy bỏ → was called off."
       },
       {
         "id": "pv_022",
         "type": "mc",
-        "q": "Such rude behavior will no longer be ___ in this workplace.",
+        "q": "I couldn't use my laptop yesterday because it ___ at the service center.",
         "opts": [
-          "put up",
-          "put up with",
-          "putting up with",
-          "put with"
+          "was fixing",
+          "was being fixed",
+          "fixed",
+          "has fixed"
         ],
         "ans": 1,
-        "exp": "\"put up with\" (chịu đựng) giữ đủ cả 2 tiểu từ → be put up with."
+        "exp": "Đang được sửa (Quá khứ tiếp diễn bị động) → was being fixed."
       },
       {
         "id": "pv_023",
         "type": "mc",
-        "q": "Over the last six months, fuel prices ___ sharply across the region.",
+        "q": "By the time we got to the bakery, all the chocolate croissants ___.",
         "opts": [
-          "have been risen",
-          "have risen",
-          "were risen",
-          "are risen"
+          "sold out",
+          "were selling out",
+          "had been sold out",
+          "have been sold out"
         ],
-        "ans": 1,
-        "exp": "\"rise\" là nội động từ (tự tăng) → tuyệt đối không chia bị động; dùng \"have risen\"."
+        "ans": 2,
+        "exp": "Xảy ra trước mốc quá khứ \"got\" → Quá khứ hoàn thành bị động (had been sold out)."
       },
       {
         "id": "pv_024",
-        "type": "fill",
-        "q": "The allegations of fraud are currently being looked ___ by an independent auditor. (giới từ)",
-        "hint": "look ___ = điều tra",
-        "ans": [
-          "into"
+        "type": "mc",
+        "q": "My hair is getting too long — I need to ___ this weekend.",
+        "opts": [
+          "have cut it",
+          "have it cut",
+          "get it to cut",
+          "cut it by someone"
         ],
-        "exp": "look into (điều tra) → being looked into."
+        "ans": 1,
+        "exp": "Thể sai khiến nhờ thợ làm: have/get + O + V3 → have it cut."
       },
       {
         "id": "pv_025",
-        "type": "fill",
-        "q": "Sửa lỗi từ sai: \"A major earthquake was happened off the coast in 2011.\" → gõ động từ đúng:",
-        "hint": "happen là nội động từ",
-        "ans": [
-          "happened"
+        "type": "mc",
+        "q": "While sightseeing in a crowded square, Alex ___ right out of his jacket pocket.",
+        "opts": [
+          "had stolen his phone",
+          "had his phone stolen",
+          "was stolen his phone",
+          "got stolen his phone"
         ],
-        "exp": "Bỏ \"was\" → happened."
+        "ans": 1,
+        "exp": "Gặp sự cố ngoài ý muốn: have + O + V3 → had his phone stolen."
       },
       {
         "id": "pv_026",
-        "type": "fill",
-        "q": "No one likes to be laughed ___ when speaking a foreign language. (giới từ)",
-        "hint": "laugh ___ = cười nhạo",
-        "ans": [
-          "at"
+        "type": "mc",
+        "q": "We finally got the plumber ___ the leaking kitchen sink.",
+        "opts": [
+          "fix",
+          "to fix",
+          "fixed",
+          "fixing"
         ],
-        "exp": "laugh at → be laughed at."
+        "ans": 1,
+        "exp": "Sai khiến chủ động với \"get\": get + someone + TO V1 → got the plumber to fix."
       },
       {
         "id": "pv_027",
-        "type": "fill",
-        "q": "The old factory was knocked ___ to make room for a community park. (tiểu từ)",
-        "hint": "knock ___ = phá dỡ",
-        "ans": [
-          "down"
+        "type": "mc",
+        "q": "The manager had the assistant ___ the presentation slides before noon.",
+        "opts": [
+          "to print",
+          "print",
+          "printed",
+          "printing"
         ],
-        "exp": "knock down → was knocked down."
+        "ans": 1,
+        "exp": "Sai khiến chủ động với \"have\": have + someone + V1 (không \"to\") → had the assistant print."
       },
       {
         "id": "pv_028",
         "type": "mc",
-        "q": "The shipwreck is believed ___ beneath the reef for more than three centuries.",
+        "q": "Every customer complaint must be ___ politely and quickly.",
         "opts": [
-          "to lie",
-          "to be lying",
-          "to have lain",
-          "having lain"
+          "dealt",
+          "dealt with",
+          "dealing with",
+          "deal with"
         ],
-        "ans": 2,
-        "exp": "Đã nằm dưới rạn san hô hơn 3 thế kỷ (bắt đầu từ quá khứ kéo dài trước hiện tại) → to have lain (lie – lay – lain)."
+        "ans": 1,
+        "exp": "Giữ nguyên giới từ \"with\" của \"deal with\" → be dealt with."
       },
       {
         "id": "pv_029",
         "type": "mc",
-        "q": "The tech giant is rumored ___ a foldable laptop later this autumn.",
+        "q": "What does \"Maya had her car washed\" mean?",
         "opts": [
-          "to have launched",
-          "to be launching",
-          "launching",
-          "to be launched"
+          "Maya washed her car herself.",
+          "Maya paid or asked someone else to wash her car.",
+          "Maya forgot to wash her car.",
+          "Maya sold her car."
         ],
         "ans": 1,
-        "exp": "Đang chuẩn bị / sắp ra mắt (hành động tương lai gần đang lên kế hoạch) → to be launching."
+        "exp": "have + O + V3 = nhờ / thuê người khác làm."
       },
       {
         "id": "pv_030",
         "type": "mc",
-        "q": "Two suspects are alleged ___ the security cameras before entering the store.",
+        "q": "A free voucher was sent ___ everyone who completed the survey.",
         "opts": [
-          "to disable",
-          "to have disabled",
-          "disabling",
-          "to be disabled"
+          "by",
+          "to",
+          "with",
+          "at"
         ],
         "ans": 1,
-        "exp": "Hành động vô hiệu hóa camera xảy ra TRƯỚC thời điểm bị cáo buộc → to have disabled."
+        "exp": "Đưa vật lên làm chủ ngữ ở câu 2 tân ngữ → sent TO everyone."
       },
       {
         "id": "pv_031",
-        "type": "mc",
-        "q": "Choose the sentence with the SAME meaning as: \"People say that he speaks seven languages.\"",
-        "opts": [
-          "He is said that he speaks seven languages.",
-          "He is said to speak seven languages.",
-          "It is said him to speak seven languages.",
-          "He says to speak seven languages."
+        "type": "fill",
+        "q": "Sửa lỗi: \"An accident was occurred near the crossroads.\" → gõ động từ đúng:",
+        "hint": "occur là nội động từ",
+        "ans": [
+          "occurred"
         ],
-        "ans": 1,
-        "exp": "Chuyển từ \"People say that S + V1\" → \"S + is said + to V1\" (He is said to speak...)."
+        "exp": "Bỏ \"was\" → occurred."
       },
       {
         "id": "pv_032",
-        "type": "mc",
-        "q": "The ancient manuscript is thought ___ by a monk in the 14th century.",
-        "opts": [
-          "to write",
-          "to be written",
-          "to have been written",
-          "to have written"
+        "type": "fill",
+        "q": "My glasses are loose — I'm going to get them (tighten) ___ at the shop.",
+        "hint": "get + O + V3",
+        "ans": [
+          "tightened"
         ],
-        "ans": 2,
-        "exp": "Vừa xảy ra trong quá khứ (thế kỷ 14) vừa mang nghĩa BỊ ĐỘNG (được viết bởi) → to have been written."
+        "exp": "get them tightened."
       },
       {
         "id": "pv_033",
-        "type": "mc",
-        "q": "The CEO is expected ___ a statement regarding the data breach this afternoon.",
-        "opts": [
-          "issuing",
-          "to issue",
-          "to have issued",
-          "that she issues"
+        "type": "fill",
+        "q": "Nobody likes to be laughed ___ when they make a small mistake. (giới từ)",
+        "hint": "laugh ___ = cười nhạo",
+        "ans": [
+          "at"
         ],
-        "ans": 1,
-        "exp": "be expected to + V1 (dự kiến sẽ làm gì) → to issue."
+        "exp": "be laughed at."
       },
       {
         "id": "pv_034",
-        "type": "mc",
-        "q": "Over 2,000 artworks are estimated ___ during the wartime fire.",
-        "opts": [
-          "to destroy",
-          "to have destroyed",
-          "to have been destroyed",
-          "being destroyed"
+        "type": "fill",
+        "q": "She had her brother (carry) ___ the heavy suitcase upstairs.",
+        "hint": "have + someone + V1",
+        "ans": [
+          "carry"
         ],
-        "ans": 2,
-        "exp": "Bị động + xảy ra trong quá khứ → to have been destroyed."
+        "exp": "have + sb + V1 → carry."
       },
       {
         "id": "pv_035",
-        "type": "mc",
-        "q": "Which sentence is grammatically WRONG?",
-        "opts": [
-          "It is reported that three climbers are missing.",
-          "Three climbers are reported to be missing.",
-          "Three climbers are reported that they are missing.",
-          "It is thought that the storm caused severe damage."
+        "type": "fill",
+        "q": "I got my friend (help) ___ me practice for the speaking test.",
+        "hint": "get + someone + to V1",
+        "ans": [
+          "to help"
         ],
-        "ans": 2,
-        "exp": "Không dùng cấu trúc lai \"S + be reported + that S + V\"; phải dùng \"It is reported that...\" hoặc \"S + be reported + to V\"."
+        "exp": "get + sb + to V1 → to help."
       },
       {
         "id": "pv_036",
         "type": "fill",
-        "q": "Viết lại: \"People believe the painting was forged in 1920.\" → The painting is believed (forge) ___ in 1920.",
-        "hint": "Bị động hoàn thành nguyên mẫu (to have been + V3)",
+        "q": "By next summer, the new subway line (complete) ___. (Tương lai hoàn thành bị động)",
+        "hint": "will have been + V3",
         "ans": [
-          "to have been forged"
+          "will have been completed"
         ],
-        "exp": "Xảy ra trong quá khứ + bị động → to have been forged."
+        "exp": "will have been completed."
       },
       {
         "id": "pv_037",
-        "type": "fill",
-        "q": "The athlete is said (train) ___ six hours a day at the moment.",
-        "hint": "Đang diễn ra hiện tại (to be + V-ing)",
-        "ans": [
-          "to be training"
+        "type": "mc",
+        "q": "I really hate ___ when I'm in the middle of explaining something.",
+        "opts": [
+          "interrupting",
+          "being interrupted",
+          "to interrupt",
+          "interrupted"
         ],
-        "exp": "is said to be training."
+        "ans": 1,
+        "exp": "hate + V-ing; nghĩa bị động (bị ngắt lời) → being interrupted."
       },
       {
         "id": "pv_038",
-        "type": "fill",
-        "q": "The volcano is known (erupt) ___ at least four times in the last century.",
-        "hint": "Xảy ra trước hiện tại, chủ động (to have + V3)",
-        "ans": [
-          "to have erupted"
+        "type": "mc",
+        "q": "The bicycle chain is rusty — it really needs ___.",
+        "opts": [
+          "oiling",
+          "to oil",
+          "being oiled",
+          "oiled to"
         ],
-        "exp": "is known to have erupted."
+        "ans": 0,
+        "exp": "\"need + V-ing\" (= need to be oiled) → needs oiling."
       },
       {
         "id": "pv_039",
-        "type": "fill",
-        "q": "___ is widely acknowledged that bilingualism delays cognitive aging. (1 từ chủ ngữ giả)",
-        "hint": "Chủ ngữ giả cho câu bị động tường thuật",
-        "ans": [
-          "It"
+        "type": "mc",
+        "q": "That little coastal town is definitely worth ___ if you have an extra day.",
+        "opts": [
+          "to visit",
+          "being visited",
+          "visiting",
+          "to be visited"
         ],
-        "exp": "It is widely acknowledged that..."
+        "ans": 2,
+        "exp": "Bẫy! \"be worth + V-ing\" (không dùng \"being visited\") → worth visiting."
       },
       {
         "id": "pv_040",
         "type": "mc",
-        "q": "She walked straight past the journalists to avoid ___ about the scandal.",
-        "opts": [
-          "questioning",
-          "being questioned",
-          "to be questioned",
-          "having questioned"
-        ],
-        "ans": 1,
-        "exp": "avoid + V-ing; nghĩa bị động (tránh bị chất vấn) → being questioned."
-      },
-      {
-        "id": "pv_041",
-        "type": "mc",
-        "q": "That documentary on deep-sea exploration is definitely worth ___.",
-        "opts": [
-          "to watch",
-          "being watched",
-          "watching",
-          "to be watched"
-        ],
-        "ans": 2,
-        "exp": "Bẫy! \"be worth + V-ing\" (chủ động về hình thức nhưng mang nghĩa bị động) → worth watching."
-      },
-      {
-        "id": "pv_042",
-        "type": "mc",
-        "q": "The brakes on your bicycle make a strange noise — they urgently need ___.",
-        "opts": [
-          "to check",
-          "checking",
-          "being checked",
-          "checked to"
-        ],
-        "ans": 1,
-        "exp": "\"need + V-ing\" (= need to be checked) → need checking."
-      },
-      {
-        "id": "pv_043",
-        "type": "mc",
-        "q": "He resented ___ like a junior intern despite having ten years of experience.",
-        "opts": [
-          "treating",
-          "to treat",
-          "being treated",
-          "to be treated"
-        ],
-        "ans": 2,
-        "exp": "resent + V-ing; nghĩa bị động → being treated."
-      },
-      {
-        "id": "pv_044",
-        "type": "mc",
-        "q": "During the security drill, all visitors ___ leave their backpacks at the front desk.",
+        "q": "At airport security, all travelers ___ remove their laptops from their bags.",
         "opts": [
           "were made",
           "were made to",
           "made to",
-          "were making to"
+          "were let to"
         ],
         "ans": 1,
-        "exp": "Bị động của \"make sb do sth\" bắt buộc trả lại \"to\" → were made to leave."
+        "exp": "Bị động của \"make sb do sth\" bắt buộc trả lại \"to\" → were made to remove."
+      },
+      {
+        "id": "pv_041",
+        "type": "mc",
+        "q": "Choose the CORRECT passive of \"They didn't let us take photos inside the temple.\"",
+        "opts": [
+          "We weren't let take photos inside the temple.",
+          "We weren't let to take photos inside the temple.",
+          "We weren't allowed to take photos inside the temple.",
+          "Photos didn't allow to take inside the temple."
+        ],
+        "ans": 2,
+        "exp": "Không chia bị động \"be let to\" → đổi sang \"be allowed to V1\"."
+      },
+      {
+        "id": "pv_042",
+        "type": "mc",
+        "q": "The old lighthouse is believed ___ by fishermen in the 1850s.",
+        "opts": [
+          "to build",
+          "to be built",
+          "to have been built",
+          "to have built"
+        ],
+        "ans": 2,
+        "exp": "Xảy ra trong quá khứ (1850s) + bị động → to have been built."
+      },
+      {
+        "id": "pv_043",
+        "type": "mc",
+        "q": "That parcel ___ yesterday, so something must have gone wrong at the post office.",
+        "opts": [
+          "should deliver",
+          "should be delivered",
+          "should have been delivered",
+          "must deliver"
+        ],
+        "ans": 2,
+        "exp": "Lẽ ra phải được giao hôm qua → should have been delivered."
+      },
+      {
+        "id": "pv_044",
+        "type": "mc",
+        "q": "The famous pianist is rumored ___ a surprise concert in Hanoi this autumn.",
+        "opts": [
+          "to have given",
+          "to be giving",
+          "giving",
+          "that he gives"
+        ],
+        "ans": 1,
+        "exp": "Đang lên kế hoạch/sắp biểu diễn → to be giving."
       },
       {
         "id": "pv_045",
         "type": "mc",
-        "q": "Two teenagers were seen ___ over the stadium fence just before kickoff.",
-        "opts": [
-          "climb",
-          "to climb",
-          "climbing",
-          "Both B and C"
-        ],
-        "ans": 3,
-        "exp": "Bị động của \"see sb do/doing sth\" chấp nhận cả \"to climb\" (toàn bộ hành động) và \"climbing\" (đang diễn ra) — KHÔNG dùng V1 trần \"climb\"."
-      },
-      {
-        "id": "pv_046",
-        "type": "mc",
-        "q": "I don't know how to fix plumbing, so I'm going to ___ tomorrow morning.",
-        "opts": [
-          "have repaired the sink",
-          "have the sink repaired",
-          "get the sink repair",
-          "have the sink to repair"
-        ],
-        "ans": 1,
-        "exp": "Thể sai khiến bị động: have/get + O + V3 → have the sink repaired."
-      },
-      {
-        "id": "pv_047",
-        "type": "mc",
-        "q": "While sightseeing in Rome, Marco ___ right out of his coat pocket.",
-        "opts": [
-          "had stolen his wallet",
-          "had his wallet stolen",
-          "got stolen his wallet",
-          "was stolen his wallet"
-        ],
-        "ans": 1,
-        "exp": "Gặp sự cố ngoài ý muốn: have + O + V3 → had his wallet stolen."
-      },
-      {
-        "id": "pv_048",
-        "type": "mc",
-        "q": "We finally got the landlord ___ the broken heater before winter arrived.",
-        "opts": [
-          "replace",
-          "to replace",
-          "replaced",
-          "replacing"
-        ],
-        "ans": 1,
-        "exp": "Sai khiến chủ động với \"get\": get + someone + TO V1 → got the landlord to replace."
-      },
-      {
-        "id": "pv_049",
-        "type": "mc",
-        "q": "The director had the designer ___ the logo three times before approving it.",
-        "opts": [
-          "to revise",
-          "revise",
-          "revised",
-          "revising"
-        ],
-        "ans": 1,
-        "exp": "Sai khiến chủ động với \"have\": have + someone + V1 (KHÔNG \"to\") → had the designer revise."
-      },
-      {
-        "id": "pv_050",
-        "type": "mc",
-        "q": "Which sentence means \"Someone else cut Maya's hair\"?",
-        "opts": [
-          "Maya cut her hair.",
-          "Maya had cut her hair.",
-          "Maya had her hair cut.",
-          "Maya has cut her hair."
-        ],
-        "ans": 2,
-        "exp": "\"had her hair cut\" (have + O + V3) = đi cắt tóc (nhờ thợ cắt). \"had cut\" chỉ là Quá khứ hoàn thành chủ động."
-      },
-      {
-        "id": "pv_051",
-        "type": "mc",
-        "q": "Choose the CORRECT passive form of \"They didn't let us enter the laboratory.\"",
-        "opts": [
-          "We weren't let enter the laboratory.",
-          "We weren't let to enter the laboratory.",
-          "We weren't allowed to enter the laboratory.",
-          "We didn't allow to enter the laboratory."
-        ],
-        "ans": 2,
-        "exp": "Không dùng bị động \"be let to\" → chuyển sang \"be allowed to V1\"."
-      },
-      {
-        "id": "pv_052",
-        "type": "mc",
-        "q": "I remember ___ to that botanical garden when I was about six years old.",
+        "q": "I still remember ___ to the zoo by my grandfather when I was five.",
         "opts": [
           "taking",
           "to take",
@@ -6178,90 +7544,60 @@ window.KH_NP = [
           "to be taken"
         ],
         "ans": 2,
-        "exp": "remember + V-ing (nhớ việc đã xảy ra trong quá khứ) + bị động (được dẫn đi) → being taken."
+        "exp": "remember + V-ing (nhớ chuyện đã qua) + bị động → being taken."
       },
       {
-        "id": "pv_053",
+        "id": "pv_046",
         "type": "mc",
-        "q": "The interns hope ___ feedback on their prototypes before Friday's demo.",
+        "q": "Which sentence is grammatically WRONG?",
         "opts": [
-          "giving",
-          "being given",
-          "to be given",
-          "to give"
+          "It is said that the cave stretches for ten kilometers.",
+          "The cave is said to stretch for ten kilometers.",
+          "The cave is said that it stretches for ten kilometers.",
+          "The treasure is thought to have been hidden centuries ago."
         ],
         "ans": 2,
-        "exp": "hope + to V; nghĩa bị động (được nhận phản hồi) → to be given."
+        "exp": "Không trộn 2 cấu trúc \"S + is said + that...\" → phải dùng \"It is said that...\" hoặc \"S + is said to V\"."
       },
       {
-        "id": "pv_054",
+        "id": "pv_047",
         "type": "fill",
-        "q": "Đổi sang bị động: \"The coach made the players run five laps.\" → The players were made ___ five laps.",
+        "q": "Đổi sang bị động: \"The teacher made us rewrite the essay.\" → We were made ___ the essay.",
         "hint": "Trả lại \"to\" sau \"were made\"",
         "ans": [
-          "to run"
+          "to rewrite"
         ],
-        "exp": "be made + to V1 → were made to run."
+        "exp": "be made + to V1 → to rewrite."
       },
       {
-        "id": "pv_055",
+        "id": "pv_048",
         "type": "fill",
-        "q": "My glasses are bent — I need to get them (adjust) ___ at the optician's.",
-        "hint": "get + O + V3",
+        "q": "She walked out the back door to avoid (recognize) ___ by the crowd.",
+        "hint": "avoid + being + V3",
         "ans": [
-          "adjusted"
+          "being recognized"
         ],
-        "exp": "get them adjusted."
+        "exp": "being recognized."
       },
       {
-        "id": "pv_056",
+        "id": "pv_049",
         "type": "fill",
-        "q": "I hate (keep) ___ waiting when I've arrived on time for an appointment.",
-        "hint": "hate + being + V3",
+        "q": "The stolen painting is thought (hide) ___ in an attic for forty years. (bị động hoàn thành nguyên mẫu)",
+        "hint": "to have been + V3 của hide",
         "ans": [
-          "being kept"
+          "to have been hidden"
         ],
-        "exp": "keep – kept – kept → being kept."
+        "exp": "hide – hid – hidden → to have been hidden."
       },
       {
-        "id": "pv_057",
+        "id": "pv_050",
         "type": "fill",
-        "q": "She had her assistant (proofread) ___ the entire contract before noon.",
-        "hint": "have + someone + V1 (không \"to\")",
+        "q": "This jacket is muddy — it needs (wash) ___. (gõ 1 từ V-ing)",
+        "hint": "need + V-ing",
         "ans": [
-          "proofread"
+          "washing"
         ],
-        "exp": "have + sb + V1 → proofread."
-      },
-      {
-        "id": "pv_058",
-        "type": "fill",
-        "q": "We got an electrician (rewire) ___ the basement last weekend.",
-        "hint": "get + someone + to V1",
-        "ans": [
-          "to rewire"
-        ],
-        "exp": "get + sb + to V1 → to rewire."
-      },
-      {
-        "id": "pv_059",
-        "type": "fill",
-        "q": "This antique clock doesn't work properly; it needs (clean) ___. (gõ 1 từ V-ing)",
-        "hint": "need + V-ing mang nghĩa bị động",
-        "ans": [
-          "cleaning"
-        ],
-        "exp": "needs cleaning = needs to be cleaned."
-      },
-      {
-        "id": "pv_060",
-        "type": "fill",
-        "q": "A prestigious research grant was awarded ___ Dr. Tanaka for her work on solar cells. (giới từ)",
-        "hint": "award sth ___ sb",
-        "ans": [
-          "to"
-        ],
-        "exp": "be awarded TO someone."
+        "exp": "needs washing = needs to be washed."
       }
     ]
   },
@@ -6270,54 +7606,158 @@ window.KH_NP = [
     "title": "Cấu trúc so sánh (Comparisons)",
     "lessons": [
       {
-        "t": "1. So sánh hơn / nhất & Các dạng bất quy tắc hay nhầm",
+        "t": "1. So sánh bằng (As...as) & So sánh hơn (-er / More...than)",
         "tag": "Cốt lõi",
-        "html": "<ul>\n          <li><b>Bất quy tắc:</b> <code>good/well → better → best</code> · <code>bad/badly → worse → worst</code> · <code>little → less → least</code> · <code>many/much → more → most</code>.</li>\n          <li><b><code>farther</code> vs. <code>further</code>:</b> <code>farther</code> chỉ khoảng cách địa lý; <code>further</code> dùng cho cả khoảng cách lẫn nghĩa trừu tượng (<i>further details, further education</i>).</li>\n          <li><b><code>fewer</code> vs. <code>less</code> (Cực hay bẫy!):</b> <code>fewer + N đếm được số nhiều</code> (<i>fewer mistakes, fewer cars</i>) vs. <code>less + N không đếm được</code> (<i>less noise, less time</i>).</li>\n          <li><b>Tính từ 2 âm tiết:</b> đuôi <code>-y, -le, -ow, -er</code> thêm <code>-er/-est</code> (<i>simpler, narrower, cleverer</i>); đuôi <code>-ed, -ing, -ful, -less</code> bắt buộc dùng <code>more / most</code> (<i>more tired, more boring, more useful</i>).</li>\n        </ul>"
+        "html": "<ul>\n          <li><b>So sánh bằng:</b> <code>as + Adj/Adv + as</code> · Phủ định: <code>not as / so + Adj/Adv + as</code><br>\n            VD: <i>This coffee is <b>as strong as</b> espresso.</i> · <i>Today isn't <b>as hot as</b> yesterday.</i></li>\n          <li><b>So sánh hơn:</b>\n            <ul>\n              <li><b>Tính từ / Trạng từ ngắn</b> (1 âm tiết, hoặc 2 âm tiết đuôi <code>-y, -le, -ow, -er</code>): <code>Adj-er + than</code> (<i>taller, happier, simpler</i>).</li>\n              <li><b>Tính từ / Trạng từ dài</b> (từ 2 âm tiết trở lên, và mọi Adj đuôi <code>-ed, -ing, -ful, -less</code>): <code>more + Adj/Adv + than</code> (<i>more useful, more tired, more quickly</i>).</li>\n            </ul>\n          </li>\n        </ul>"
       },
       {
-        "t": "2. Trạng từ nhấn mạnh mức độ so sánh (Modifiers)",
+        "t": "2. So sánh nhất (The -est / The most) & Dạng bất quy tắc",
+        "tag": "Cốt lõi",
+        "html": "<p><b>Công thức:</b> <code>the + Adj-est</code> (ngắn) · <code>the most + Adj/Adv</code> (dài) + <code>in + nơi chốn/nhóm</code> hoặc <code>of + tập hợp</code>.</p>\n        <table class=\"np-tbl\">\n          <thead><tr><th>Từ gốc</th><th>So sánh hơn</th><th>So sánh nhất</th></tr></thead>\n          <tbody>\n            <tr><td><code>good / well</code></td><td><code>better</code></td><td><code>the best</code></td></tr>\n            <tr><td><code>bad / badly</code></td><td><code>worse</code></td><td><code>the worst</code></td></tr>\n            <tr><td><code>little</code></td><td><code>less</code></td><td><code>the least</code></td></tr>\n            <tr><td><code>many / much</code></td><td><code>more</code></td><td><code>the most</code></td></tr>\n            <tr><td><code>far</code></td><td><code>farther</code> (khoảng cách) / <code>further</code> (thêm nữa)</td><td><code>the farthest / furthest</code></td></tr>\n          </tbody>\n        </table>"
+      },
+      {
+        "t": "3. Bẫy FEWER vs. LESS & Nhấn mạnh mức độ so sánh",
+        "tag": "Hay sai",
+        "html": "<ul>\n          <li><b><code>fewer</code> + N đếm được số nhiều</b> (<i>fewer mistakes, fewer people</i>) vs. <b><code>less</code> + N không đếm được</b> (<i>less sugar, less time</i>).</li>\n          <li><b>Nhấn mạnh so sánh hơn:</b> dùng <code>much, far, a lot, slightly, a bit</code> (❌ <b>CẤM</b> dùng <s>very better</s> hay <s>very taller</s>!).</li>\n          <li><b>Nhấn mạnh so sánh nhất:</b> dùng <code>by far</code> (<i>She is <b>by far</b> the best singer in the group.</i>)</li>\n          <li><b>Nhấn mạnh so sánh bằng:</b> <code>almost / nearly as... as</code> (gần bằng) · <code>not nearly / nowhere near as... as</code> (kém xa).</li>\n        </ul>"
+      },
+      {
+        "t": "4. So sánh gấp bội (Twice / Three times) & So sánh 2 đối tượng",
         "tag": "Hay thi",
-        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Mức độ</th><th>Đi với So sánh hơn (<code>-er / more</code>)</th><th>Đi với So sánh bằng / nhất</th></tr></thead>\n          <tbody>\n            <tr><td><b>Rất nhiều / Vượt trội</b></td><td><code>much, far, a lot, considerably, significantly, substantially</code><br>(❌ <b>Cấm</b> dùng <s>very better</s>!)</td><td>So sánh nhất: <code>by far the most...</code> · <code>easily the best</code><br>So sánh bằng: <code>nowhere near as...as</code> (kém xa)</td></tr>\n            <tr><td><b>Một chút / Nhẹ</b></td><td><code>slightly, marginally, a bit, a little</code></td><td><code>almost / nearly / just as... as</code></td></tr>\n          </tbody>\n        </table>"
-      },
-      {
-        "t": "3. So sánh gấp bội & Phân số (Multiples & Fractions)",
-        "tag": "Bẫy ngữ pháp",
-        "html": "<p><b>Công thức vàng:</b> <code>half / twice / three times / four times + <b>as + Adj/Adv/much/many + as</b></code></p>\n        <ul>\n          <li>✅ <i>This apartment is <b>twice as expensive as</b> my old one.</i> (❌ <s>twice more expensive than</s> — văn phong chuẩn tránh dùng với <i>twice</i>!).</li>\n          <li>✅ <i>They consumed <b>three times as much</b> water <b>as</b> their neighbors.</i></li>\n          <li>✅ <i>There are <b>half as many</b> applicants <b>as</b> last year.</i></li>\n          <li><b>Dùng danh từ tương ứng:</b> <code>twice the size/cost/price/length of...</code> (VD: <i>The new bridge is <b>twice the length of</b> the old one.</i>)</li>\n        </ul>"
-      },
-      {
-        "t": "4. Lỗi So sánh khập khiễng & THAT OF / THOSE OF",
-        "tag": "Nâng cao",
-        "html": "<p>Hai đối tượng đem so sánh phải <b>cùng bản chất</b>. Khi không muốn lặp danh từ, dùng <code>that of</code> (số ít / không đếm được) và <code>those of</code> (số nhiều).</p>\n        <ul>\n          <li>❌ <s>The climate of Da Lat is cooler than <b>Ho Chi Minh City</b>.</s> (Đang so sánh \"khí hậu\" với \"thành phố\"!)</li>\n          <li>✅ <i>The climate of Da Lat is cooler than <b>that of</b> Ho Chi Minh City.</i></li>\n          <li>✅ <i>The salaries of engineers are higher than <b>those of</b> administrative staff.</i></li>\n        </ul>"
+        "html": "<ul>\n          <li><b>Gấp bội &amp; Phân số:</b> <code>half / twice / three times + <b>as + Adj/Adv/much/many + as</b></code><br>\n            ✅ <i>This room is <b>twice as big as</b> my old one.</i> · ✅ <i>He drinks <b>three times as much</b> water <b>as</b> I do.</i></li>\n          <li><b>So sánh giữa ĐÚNG 2 người / 2 vật:</b> dùng <code>the + so sánh hơn + of the two</code> (KHÔNG dùng so sánh nhất!).<br>\n            ✅ <i>Of the two sisters, Mai is <b>the taller</b>.</i> (❌ <s>the tallest</s>).</li>\n        </ul>"
       },
       {
         "t": "5. So sánh kép (Càng... càng...) & So sánh lũy tiến",
-        "tag": "Nâng cao",
-        "html": "<ul>\n          <li><b>Càng... càng... (Double Comparative):</b> <code>The + so sánh hơn (+ S + V), the + so sánh hơn (+ S + V)</code>.<br>\n            VD: <i><b>The earlier</b> we leave, <b>the less</b> traffic we will encounter.</i><br>\n            ⚠️ <b>Bẫy:</b> Cả hai vế đều bắt buộc có <code>the</code> và đưa tính từ/trạng từ/danh từ so sánh lên ngay sau <code>the</code>!</li>\n          <li><b>So sánh hơn giữa ĐÚNG 2 đối tượng:</b> <code>the + so sánh hơn + of the two</code>.<br>\n            VD: <i>Of the two laptops, this one is <b>the lighter</b>.</i> (KHÔNG dùng <i>the lightest</i> khi chỉ có 2 vật!).</li>\n          <li><b>Lũy tiến:</b> <code>better and better</code> · <code>more and more complex</code> · <code>fewer and fewer people</code>.</li>\n        </ul>"
+        "tag": "Quan trọng",
+        "html": "<ul>\n          <li><b>Càng... càng...:</b> <code>The + so sánh hơn (+ S + V), the + so sánh hơn (+ S + V)</code>.<br>\n            VD: <i><b>The more</b> you practice, <b>the better</b> you get.</i> · <i><b>The earlier</b> we leave, <b>the less</b> traffic we'll hit.</i><br>\n            ⚠️ Cả 2 vế đều bắt buộc có <code>the</code> và đưa từ so sánh lên ngay sau <code>the</code>!</li>\n          <li><b>Lũy tiến (ngày càng...):</b> <code>colder and colder</code> · <code>more and more popular</code> · <code>fewer and fewer people</code>.</li>\n        </ul>"
       },
       {
-        "t": "6. Giới từ số liệu & So sánh số học (BY vs. TO vs. OF)",
-        "tag": "Rất hay nhầm",
-        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Giới từ</th><th>Ý nghĩa</th><th>Ví dụ đối chiếu</th></tr></thead>\n          <tbody>\n            <tr><td><b><code>by</code></b> (sau ĐT)</td><td>Mức <b>chênh lệch</b> tăng/giảm</td><td><i>Prices rose <b>by</b> 10%</i> (từ 100 lên 110)</td></tr>\n            <tr><td><b><code>to</code></b> (sau ĐT/N)</td><td><b>Mốc đích</b> đạt tới</td><td><i>Prices rose <b>to</b> $110</i> (tăng chạm mức 110$)</td></tr>\n            <tr><td><b><code>of</code></b> (sau Danh từ)</td><td>Mức chênh lệch đi sau danh từ</td><td><i>a rise <b>of</b> 10%</i> · <i>a drop <b>of</b> 5 degrees</i></td></tr>\n            <tr><td><b><code>at</code></b></td><td>Đứng yên / đạt đỉnh ở mức</td><td><i>remained <b>at</b> 40%</i> · <i>peaked <b>at</b> $200</i></td></tr>\n          </tbody>\n        </table>"
+        "t": "6. Bẫy nâng cao: So sánh khập khiễng (THAT OF / THOSE OF) & Giới từ số liệu",
+        "tag": "Nâng cao",
+        "html": "<ul>\n          <li><b>Tránh so sánh 2 thứ khác bản chất:</b> dùng <code>that of</code> (số ít / không đếm được) và <code>those of</code> (số nhiều).<br>\n            ❌ <s>The weather in Da Lat is cooler than <b>Hanoi</b>.</s> → ✅ <i>The weather in Da Lat is cooler than <b>that of</b> Hanoi.</i></li>\n          <li><b>Giới từ số liệu:</b> <code>rose <b>by</b> 10%</code> (tăng thêm 10%) vs. <code>rose <b>to</b> $50</code> (tăng tới mốc $50) vs. <code>a rise <b>of</b> 10%</code> (sau danh từ) vs. <code>stayed <b>at</b> 20°C</code> (đứng ở mức).</li>\n        </ul>"
       }
     ],
     "exercises": [
       {
         "id": "cp_001",
         "type": "mc",
-        "q": "Because of the new bike lanes, there are significantly ___ cars in the city center.",
+        "q": "This backpack is much ___ than my old leather bag.",
         "opts": [
-          "less",
-          "fewer",
-          "little",
-          "fewest"
+          "light",
+          "lighter",
+          "lightest",
+          "more light"
         ],
         "ans": 1,
-        "exp": "\"cars\" là danh từ đếm được số nhiều → dùng \"fewer\" (KHÔNG dùng \"less\")."
+        "exp": "Tính từ ngắn \"light\" ở so sánh hơn → lighter."
       },
       {
         "id": "cp_002",
         "type": "mc",
-        "q": "This electric kettle boils water ___ faster than my previous one.",
+        "q": "Traveling by train is usually ___ than taking a long-distance bus.",
+        "opts": [
+          "comfortabler",
+          "more comfortable",
+          "most comfortable",
+          "as comfortable"
+        ],
+        "ans": 1,
+        "exp": "Tính từ dài \"comfortable\" + \"than\" → more comfortable."
+      },
+      {
+        "id": "cp_003",
+        "type": "mc",
+        "q": "That was ___ movie I have ever watched at the cinema!",
+        "opts": [
+          "the funnier",
+          "funniest",
+          "the funniest",
+          "the most funny"
+        ],
+        "ans": 2,
+        "exp": "Tính từ 2 âm tiết đuôi -y (\"funny\") ở so sánh nhất → the funniest."
+      },
+      {
+        "id": "cp_004",
+        "type": "mc",
+        "q": "Today's exam wasn't ___ difficult ___ last week's test.",
+        "opts": [
+          "as / than",
+          "so / than",
+          "as / as",
+          "more / as"
+        ],
+        "ans": 2,
+        "exp": "So sánh không bằng: not as + Adj + as."
+      },
+      {
+        "id": "cp_005",
+        "type": "mc",
+        "q": "My cold feels even ___ today than it did yesterday.",
+        "opts": [
+          "badder",
+          "worse",
+          "worst",
+          "more bad"
+        ],
+        "ans": 1,
+        "exp": "So sánh hơn bất quy tắc của \"bad\" là \"worse\"."
+      },
+      {
+        "id": "cp_006",
+        "type": "mc",
+        "q": "She speaks Japanese ___ than anyone else in our study group.",
+        "opts": [
+          "more fluent",
+          "more fluently",
+          "fluenter",
+          "most fluently"
+        ],
+        "ans": 1,
+        "exp": "Bổ nghĩa cho động từ \"speaks\" cần trạng từ → more fluently."
+      },
+      {
+        "id": "cp_007",
+        "type": "mc",
+        "q": "This street is ___ in the entire town during rush hour.",
+        "opts": [
+          "the busier",
+          "busiest",
+          "the busiest",
+          "the most busy"
+        ],
+        "ans": 2,
+        "exp": "So sánh nhất trong phạm vi \"in the entire town\" → the busiest."
+      },
+      {
+        "id": "cp_008",
+        "type": "mc",
+        "q": "After the new bike lane opened, there were ___ traffic jams on Main Street.",
+        "opts": [
+          "less",
+          "fewer",
+          "little",
+          "least"
+        ],
+        "ans": 1,
+        "exp": "\"traffic jams\" là danh từ đếm được số nhiều → fewer."
+      },
+      {
+        "id": "cp_009",
+        "type": "mc",
+        "q": "I'm trying to put ___ sugar in my iced tea these days.",
+        "opts": [
+          "fewer",
+          "less",
+          "few",
+          "many"
+        ],
+        "ans": 1,
+        "exp": "\"sugar\" là danh từ không đếm được → less sugar."
+      },
+      {
+        "id": "cp_010",
+        "type": "mc",
+        "q": "This route is ___ faster than going through the city center.",
         "opts": [
           "very",
           "much",
@@ -6325,51 +7765,12 @@ window.KH_NP = [
           "so"
         ],
         "ans": 1,
-        "exp": "Không dùng \"very\" trước so sánh hơn; dùng \"much / far / a lot\" → much faster."
+        "exp": "Nhấn mạnh so sánh hơn dùng \"much / far / a lot\" (không dùng \"very\")."
       },
       {
-        "id": "cp_003",
+        "id": "cp_011",
         "type": "mc",
-        "q": "Please contact the admissions office if you require any ___ information.",
-        "opts": [
-          "farther",
-          "further",
-          "furthest",
-          "more far"
-        ],
-        "ans": 1,
-        "exp": "Nghĩa trừu tượng (\"thêm nữa\") bắt buộc dùng \"further\" (KHÔNG dùng \"farther\")."
-      },
-      {
-        "id": "cp_004",
-        "type": "mc",
-        "q": "The sequel was ___ as captivating as the original novel.",
-        "opts": [
-          "not nearly",
-          "very not",
-          "far less",
-          "much not"
-        ],
-        "ans": 0,
-        "exp": "Nhấn mạnh kém xa trong so sánh bằng: \"not nearly as... as\" hoặc \"nowhere near as... as\"."
-      },
-      {
-        "id": "cp_005",
-        "type": "mc",
-        "q": "Kyoto is ___ the most visited cultural destination in western Japan.",
-        "opts": [
-          "much",
-          "by far",
-          "a lot",
-          "considerably"
-        ],
-        "ans": 1,
-        "exp": "Nhấn mạnh cho SO SÁNH NHẤT (\"the most visited\") dùng \"by far\" (không dùng \"much / considerably\")."
-      },
-      {
-        "id": "cp_006",
-        "type": "mc",
-        "q": "He felt much ___ after taking a brief walk outside.",
+        "q": "He looks much ___ today after getting a full night's sleep.",
         "opts": [
           "more relaxed",
           "relaxeder",
@@ -6377,331 +7778,150 @@ window.KH_NP = [
           "relaxing"
         ],
         "ans": 0,
-        "exp": "Tính từ đuôi -ed (\"relaxed\") luôn dùng \"more / most\" ở so sánh → more relaxed."
-      },
-      {
-        "id": "cp_007",
-        "type": "mc",
-        "q": "We have ___ time than we anticipated, so let's skip the introductory slides.",
-        "opts": [
-          "fewer",
-          "less",
-          "least",
-          "few"
-        ],
-        "ans": 1,
-        "exp": "\"time\" là danh từ không đếm được → less time."
-      },
-      {
-        "id": "cp_008",
-        "type": "mc",
-        "q": "Of the two route options, taking the coastal highway is clearly ___.",
-        "opts": [
-          "the most scenic",
-          "the more scenic",
-          "more scenic",
-          "scenicer"
-        ],
-        "ans": 1,
-        "exp": "So sánh giữa ĐÚNG 2 đối tượng (\"Of the two...\") bắt buộc dùng \"the + so sánh hơn\" → the more scenic."
-      },
-      {
-        "id": "cp_009",
-        "type": "mc",
-        "q": "Her second draft is ___ stronger than the first, though the conclusion still needs work.",
-        "opts": [
-          "very",
-          "marginally",
-          "by far",
-          "most"
-        ],
-        "ans": 1,
-        "exp": "\"marginally\" (= hơi/nhẹ hơn một chút) bổ nghĩa chuẩn cho so sánh hơn (\"stronger\")."
-      },
-      {
-        "id": "cp_010",
-        "type": "mc",
-        "q": "Which sentence is grammatically CORRECT?",
-        "opts": [
-          "There were less spectators at tonight's match.",
-          "She is very taller than her younger brother.",
-          "This year's harvest was nowhere near as abundant as last year's.",
-          "Between the twins, Liam is the tallest."
-        ],
-        "ans": 2,
-        "exp": "A sai \"less spectators\" (fewer); B sai \"very taller\"; D sai \"the tallest\" cho 2 người (the taller); C chuẩn."
-      },
-      {
-        "id": "cp_011",
-        "type": "fill",
-        "q": "Working remotely means spending (fewer / less) ___ money on commuting and takeout.",
-        "hint": "\"money\" không đếm được",
-        "ans": [
-          "less"
-        ],
-        "exp": "\"money\" không đếm được → less."
+        "exp": "Tính từ đuôi -ed (\"relaxed\") luôn dùng \"more\" ở so sánh hơn → more relaxed."
       },
       {
         "id": "cp_012",
-        "type": "fill",
-        "q": "With the upgraded software, we experienced far (fewer / less) ___ crashes this month.",
-        "hint": "\"crashes\" đếm được số nhiều",
-        "ans": [
-          "fewer"
+        "type": "mc",
+        "q": "The days are getting ___ as winter approaches.",
+        "opts": [
+          "short and short",
+          "shorter and shorter",
+          "more and more short",
+          "shortest and shortest"
         ],
-        "exp": "fewer + N đếm được số nhiều → fewer."
+        "ans": 1,
+        "exp": "So sánh lũy tiến với tính từ ngắn: shorter and shorter."
       },
       {
         "id": "cp_013",
         "type": "fill",
-        "q": "That was ___ far the hardest coding interview I have ever taken. (1 giới từ)",
-        "hint": "Cụm nhấn mạnh so sánh nhất",
+        "q": "Your homemade pizza tastes (good) ___ than the one from the restaurant!",
+        "hint": "So sánh hơn bất quy tắc của \"good\"",
         "ans": [
-          "by"
+          "better"
         ],
-        "exp": "by far + so sánh nhất."
+        "exp": "good → better."
       },
       {
         "id": "cp_014",
         "type": "fill",
-        "q": "The committee delayed the vote pending (farther / further) ___ investigation.",
-        "hint": "Nghĩa trừu tượng \"thêm nữa\"",
+        "q": "August is usually the (hot) ___ month of the year here.",
+        "hint": "So sánh nhất của \"hot\" (gấp đôi chữ t)",
         "ans": [
-          "further"
+          "hottest"
         ],
-        "exp": "further investigation."
+        "exp": "hot → hottest."
       },
       {
         "id": "cp_015",
         "type": "fill",
-        "q": "Between the two candidates, Elena is clearly the (experienced) ___ one. (2 từ)",
-        "hint": "So sánh giữa 2 người: the + so sánh hơn",
+        "q": "My suitcase is not as (heavy) ___ as yours.",
+        "hint": "Trong \"as... as\" giữ nguyên tính từ gốc",
         "ans": [
-          "more experienced"
+          "heavy"
         ],
-        "exp": "the more experienced one."
+        "exp": "as heavy as."
       },
       {
         "id": "cp_016",
-        "type": "mc",
-        "q": "The renovated library can hold ___ books as the old building.",
-        "opts": [
-          "twice as many",
-          "twice more",
-          "two times more",
-          "as twice many"
+        "type": "fill",
+        "q": "We have (fewer / less) ___ free time this semester because of the group project.",
+        "hint": "\"time\" không đếm được",
+        "ans": [
+          "less"
         ],
-        "ans": 0,
-        "exp": "Công thức so sánh gấp bội chuẩn: twice + as + many + N số nhiều + as."
+        "exp": "less free time."
       },
       {
         "id": "cp_017",
-        "type": "mc",
-        "q": "Airfares during the holiday weekend are nearly ___ they are on a Tuesday.",
-        "opts": [
-          "three times expensive than",
-          "three times as expensive as",
-          "as three times expensive as",
-          "three times more expensive as"
+        "type": "fill",
+        "q": "She made far (fewer / less) ___ spelling mistakes in her second essay.",
+        "hint": "\"mistakes\" đếm được số nhiều",
+        "ans": [
+          "fewer"
         ],
-        "ans": 1,
-        "exp": "three times + as + Adj + as."
+        "exp": "fewer spelling mistakes."
       },
       {
         "id": "cp_018",
-        "type": "mc",
-        "q": "The average battery life of Model X is significantly longer than ___ Model Y.",
-        "opts": [
-          "Ø (no word)",
-          "that of",
-          "those of",
-          "which of"
+        "type": "fill",
+        "q": "Electric bikes are becoming ___ and more popular in big cities. (1 từ)",
+        "hint": "So sánh lũy tiến với tính từ dài",
+        "ans": [
+          "more"
         ],
-        "ans": 1,
-        "exp": "So sánh \"battery life\" (số ít) của X với \"battery life\" của Y → dùng \"that of\" để tránh so sánh khập khiễng."
+        "exp": "more and more popular."
       },
       {
         "id": "cp_019",
         "type": "mc",
-        "q": "The tuition fees at private colleges are generally much higher than ___ public universities.",
+        "q": "That noodle stall is ___ the best place to eat in the whole neighborhood.",
         "opts": [
-          "that of",
-          "those of",
-          "them of",
-          "what of"
+          "much",
+          "by far",
+          "a lot",
+          "very"
         ],
         "ans": 1,
-        "exp": "Thay cho danh từ số nhiều \"tuition fees\" → those of."
+        "exp": "Nhấn mạnh cho SO SÁNH NHẤT dùng \"by far\" → by far the best."
       },
       {
         "id": "cp_020",
         "type": "mc",
-        "q": "Our new studio is roughly ___ the old office downtown.",
+        "q": "Please email our support desk if you need any ___ information.",
         "opts": [
-          "twice size of",
-          "twice the size of",
-          "the twice size of",
-          "twice as size as"
+          "farther",
+          "further",
+          "furthest",
+          "more far"
         ],
         "ans": 1,
-        "exp": "Cấu trúc danh từ gấp bội: twice + the + N (size/cost/height/length) + of."
+        "exp": "\"further\" = thêm nữa (nghĩa trừu tượng, không dùng \"farther\")."
       },
       {
         "id": "cp_021",
         "type": "mc",
-        "q": "He earns ___ as much as he did five years ago, yet he works fewer hours.",
+        "q": "Our new apartment is ___ as big as the studio we rented last year.",
         "opts": [
-          "two time",
           "twice",
           "double",
+          "two time",
           "second"
         ],
-        "ans": 1,
-        "exp": "Trước \"as much as\" dùng \"twice\" (không dùng \"double as much as\")."
+        "ans": 0,
+        "exp": "So sánh gấp đôi: twice as + Adj + as."
       },
       {
         "id": "cp_022",
         "type": "mc",
-        "q": "This year's festival attracted ___ as many visitors as last year's rainy edition.",
+        "q": "Hotel rooms during the holiday week cost ___ they do in October.",
         "opts": [
-          "half",
-          "a half of",
-          "halved",
-          "the half"
+          "three times expensive than",
+          "three times as much as",
+          "as three times much as",
+          "three times more as"
         ],
-        "ans": 0,
-        "exp": "half + as many + N + as → half as many visitors as."
+        "ans": 1,
+        "exp": "three times as much as."
       },
       {
         "id": "cp_023",
         "type": "mc",
-        "q": "Which sentence does NOT have a faulty comparison (so sánh khập khiễng)?",
+        "q": "Of the two jackets, the navy blue one is clearly ___.",
         "opts": [
-          "The population of Tokyo is larger than London.",
-          "The flavor of Arabica beans is smoother than Robusta.",
-          "The architecture of Prague is more ornate than that of Oslo.",
-          "My laptop's screen is brighter than my sister."
+          "the warmest",
+          "the warmer",
+          "warmer than",
+          "most warm"
         ],
-        "ans": 2,
-        "exp": "A so dân số với thành phố; B so hương vị với hạt; D so màn hình với em gái; C dùng \"that of\" chuẩn."
+        "ans": 1,
+        "exp": "So sánh giữa ĐÚNG 2 vật (\"Of the two...\") → dùng \"the + so sánh hơn\" (the warmer)."
       },
       {
         "id": "cp_024",
         "type": "mc",
-        "q": "Electric motors convert ___ energy into motion as traditional combustion engines.",
-        "opts": [
-          "nearly three times as much",
-          "nearly three times as many",
-          "more three times",
-          "as nearly three times much"
-        ],
-        "ans": 0,
-        "exp": "\"energy\" không đếm được → three times as much energy as."
-      },
-      {
-        "id": "cp_025",
-        "type": "mc",
-        "q": "The symptoms of seasonal allergies are often milder than ___ a viral infection.",
-        "opts": [
-          "that of",
-          "those of",
-          "it of",
-          "ones"
-        ],
-        "ans": 1,
-        "exp": "\"symptoms\" là danh từ số nhiều → those of."
-      },
-      {
-        "id": "cp_026",
-        "type": "mc",
-        "q": "The new train covers the same distance in ___ time as the express bus.",
-        "opts": [
-          "half as much",
-          "half as many",
-          "twice less",
-          "a half fewer"
-        ],
-        "ans": 0,
-        "exp": "\"time\" không đếm được → half as much time as."
-      },
-      {
-        "id": "cp_027",
-        "type": "mc",
-        "q": "Find the ERROR: \"The pronunciation of French vowels is trickier than Spanish.\"",
-        "opts": [
-          "The pronunciation",
-          "of French vowels",
-          "is trickier",
-          "than Spanish"
-        ],
-        "ans": 3,
-        "exp": "Phải là \"than that of Spanish\" (so sánh cách phát âm với cách phát âm, không so với tiếng Tây Ban Nha)."
-      },
-      {
-        "id": "cp_028",
-        "type": "fill",
-        "q": "The air quality in the mountain town is noticeably cleaner than ___ of the industrial port. (1 từ)",
-        "hint": "Thay cho \"air quality\" (không đếm được)",
-        "ans": [
-          "that"
-        ],
-        "exp": "that of = the air quality of."
-      },
-      {
-        "id": "cp_029",
-        "type": "fill",
-        "q": "Her photography skills are far more refined than ___ of most amateurs. (1 từ)",
-        "hint": "Thay cho \"skills\" (số nhiều)",
-        "ans": [
-          "those"
-        ],
-        "exp": "those of = the skills of."
-      },
-      {
-        "id": "cp_030",
-        "type": "fill",
-        "q": "The whale shark can grow to ___ the length of a standard city bus. (twice / double — chọn 1 từ)",
-        "hint": "___ the length of",
-        "ans": [
-          "twice",
-          "double"
-        ],
-        "exp": "twice/double the length of."
-      },
-      {
-        "id": "cp_031",
-        "type": "fill",
-        "q": "This recipe requires twice as ___ flour as sugar. (much / many)",
-        "hint": "\"flour\" không đếm được",
-        "ans": [
-          "much"
-        ],
-        "exp": "twice as much + N không đếm được + as."
-      },
-      {
-        "id": "cp_032",
-        "type": "fill",
-        "q": "Last month we received three times as ___ orders as in January. (much / many)",
-        "hint": "\"orders\" đếm được số nhiều",
-        "ans": [
-          "many"
-        ],
-        "exp": "three times as many + N số nhiều + as."
-      },
-      {
-        "id": "cp_033",
-        "type": "fill",
-        "q": "The movie was nowhere ___ as scary as the trailer made it look. (1 từ)",
-        "hint": "Cụm \"nowhere ___ as... as\"",
-        "ans": [
-          "near"
-        ],
-        "exp": "nowhere near as... as = kém xa."
-      },
-      {
-        "id": "cp_034",
-        "type": "mc",
-        "q": "___ you practice speaking aloud, ___ your pronunciation becomes.",
+        "q": "___ you practice speaking aloud, ___ your pronunciation will become.",
         "opts": [
           "The more / the more natural",
           "More / more natural",
@@ -6709,179 +7929,189 @@ window.KH_NP = [
           "The more / more natural"
         ],
         "ans": 0,
-        "exp": "Cấu trúc càng... càng...: The + so sánh hơn..., the + so sánh hơn..."
+        "exp": "Càng... càng...: The more..., the more natural..."
+      },
+      {
+        "id": "cp_025",
+        "type": "mc",
+        "q": "The higher we climbed up the mountain, ___ the air became.",
+        "opts": [
+          "cooler",
+          "the cooler",
+          "the coolest",
+          "more cool"
+        ],
+        "ans": 1,
+        "exp": "Cả 2 vế so sánh kép đều phải có \"the\" → the cooler."
+      },
+      {
+        "id": "cp_026",
+        "type": "mc",
+        "q": "The concert was ___ as crowded as we had expected — we easily got front seats!",
+        "opts": [
+          "not nearly",
+          "very not",
+          "much not",
+          "by far not"
+        ],
+        "ans": 0,
+        "exp": "\"not nearly as... as\" = kém xa so với..."
+      },
+      {
+        "id": "cp_027",
+        "type": "mc",
+        "q": "This year's book fair attracted ___ as many visitors as last year.",
+        "opts": [
+          "half",
+          "a half of",
+          "halved",
+          "the half"
+        ],
+        "ans": 0,
+        "exp": "half + as many + N + as."
+      },
+      {
+        "id": "cp_028",
+        "type": "mc",
+        "q": "No other runner in the school runs ___ Minh does.",
+        "opts": [
+          "as fast than",
+          "as fast as",
+          "faster as",
+          "so fastly as"
+        ],
+        "ans": 1,
+        "exp": "\"fast\" là trạng từ bất quy tắc (không thêm -ly) + so sánh bằng → as fast as."
+      },
+      {
+        "id": "cp_029",
+        "type": "mc",
+        "q": "The new bridge is ___ the length of the old wooden one.",
+        "opts": [
+          "twice",
+          "twice as",
+          "the twice",
+          "two times as"
+        ],
+        "ans": 0,
+        "exp": "twice + the + Danh từ (length/size/price) + of → twice the length of."
+      },
+      {
+        "id": "cp_030",
+        "type": "mc",
+        "q": "Which sentence is grammatically WRONG?",
+        "opts": [
+          "The sooner we leave, the better.",
+          "She is much taller than her cousin.",
+          "This cake is very sweeter than the chocolate one.",
+          "He earns twice as much as he did three years ago."
+        ],
+        "ans": 2,
+        "exp": "C sai vì dùng \"very\" trước so sánh hơn \"sweeter\" (phải dùng \"much / far / a lot\")."
+      },
+      {
+        "id": "cp_031",
+        "type": "fill",
+        "q": "The (early) ___ we book the train tickets, the cheaper they will be.",
+        "hint": "So sánh hơn của \"early\"",
+        "ans": [
+          "earlier"
+        ],
+        "exp": "The earlier..., the cheaper..."
+      },
+      {
+        "id": "cp_032",
+        "type": "fill",
+        "q": "The (little) ___ sleep I get, the grumpier I feel the next morning.",
+        "hint": "So sánh hơn của \"little\"",
+        "ans": [
+          "less"
+        ],
+        "exp": "The less sleep..."
+      },
+      {
+        "id": "cp_033",
+        "type": "fill",
+        "q": "This recipe uses twice as ___ flour as sugar. (much / many)",
+        "hint": "\"flour\" không đếm được",
+        "ans": [
+          "much"
+        ],
+        "exp": "twice as much + N không đếm được + as."
+      },
+      {
+        "id": "cp_034",
+        "type": "fill",
+        "q": "That was ___ far the nicest beach we visited on the trip. (1 giới từ)",
+        "hint": "Nhấn mạnh so sánh nhất",
+        "ans": [
+          "by"
+        ],
+        "exp": "by far the nicest."
       },
       {
         "id": "cp_035",
-        "type": "mc",
-        "q": "The higher the altitude, ___ the air becomes.",
-        "opts": [
-          "thinner",
-          "the thinner",
-          "the thinnest",
-          "more thin"
+        "type": "fill",
+        "q": "Between the two laptops, this one is the (light) ___.",
+        "hint": "So sánh 2 vật: the + so sánh hơn",
+        "ans": [
+          "lighter"
         ],
-        "ans": 1,
-        "exp": "Cả 2 vế đều bắt buộc có \"the\" + so sánh hơn → the thinner."
+        "exp": "the lighter."
       },
       {
         "id": "cp_036",
-        "type": "mc",
-        "q": "The longer we postpone the repairs, ___ it will eventually cost to fix the leak.",
-        "opts": [
-          "the more",
-          "more",
-          "the most",
-          "much more"
+        "type": "fill",
+        "q": "The movie was nowhere ___ as scary as the trailer looked. (1 từ)",
+        "hint": "nowhere ___ as... as",
+        "ans": [
+          "near"
         ],
-        "ans": 0,
-        "exp": "The longer..., the more..."
+        "exp": "nowhere near as... as."
       },
       {
         "id": "cp_037",
         "type": "mc",
-        "q": "Choose the CORRECT sentence using a double comparative:",
+        "q": "The climate of Da Lat is much milder than ___ Ho Chi Minh City.",
         "opts": [
-          "The more fast you drive, the more fuel you burn.",
-          "The faster you drive, the more fuel you burn.",
-          "The faster you drive, more fuel you burn.",
-          "Faster you drive, the more fuel you burn."
+          "Ø (no word)",
+          "that of",
+          "those of",
+          "which of"
         ],
         "ans": 1,
-        "exp": "Tính từ/trạng từ ngắn \"fast\" → \"The faster\", vế sau \"the more fuel\"."
+        "exp": "So sánh \"climate\" (số ít) với \"climate\" → dùng \"that of\" để tránh so sánh khập khiễng."
       },
       {
         "id": "cp_038",
         "type": "mc",
-        "q": "The ___ complex the software gets, the harder it is to maintain.",
+        "q": "The battery lives of modern phones are much longer than ___ older models.",
         "opts": [
-          "more",
-          "most",
-          "much",
-          "very"
+          "that of",
+          "those of",
+          "them of",
+          "what of"
         ],
-        "ans": 0,
-        "exp": "The more + Adj dài + S + V, the + Adj-er + S + V."
+        "ans": 1,
+        "exp": "Thay cho danh từ số nhiều \"battery lives\" → those of."
       },
       {
         "id": "cp_039",
         "type": "mc",
-        "q": "She is ___ a talented pianist than a violinist.",
+        "q": "Which sentence avoids a faulty comparison (so sánh khập khiễng)?",
         "opts": [
-          "much",
-          "more",
-          "rather",
-          "better"
+          "The population of Tokyo is larger than Paris.",
+          "My brother's handwriting is neater than mine.",
+          "The taste of homemade bread is fresher than the supermarket.",
+          "Her new phone's camera is sharper than my sister."
         ],
         "ans": 1,
-        "exp": "So sánh 2 phẩm chất/vai trò của cùng 1 người dùng \"more A than B\" (ngay cả với tính từ ngắn: \"more sad than angry\")."
+        "exp": "\"mine\" (= my handwriting) so sánh đúng với \"my brother's handwriting\". 3 câu kia đều so sánh lệch đối tượng."
       },
       {
         "id": "cp_040",
         "type": "mc",
-        "q": "I was ___ annoyed than genuinely angry when he forgot my birthday.",
-        "opts": [
-          "annoyeder",
-          "more",
-          "most",
-          "much"
-        ],
-        "ans": 1,
-        "exp": "So sánh 2 tính từ của cùng chủ thể: \"more annoyed than angry\"."
-      },
-      {
-        "id": "cp_041",
-        "type": "mc",
-        "q": "No other chef in the district prepares ramen ___ Kenji does.",
-        "opts": [
-          "so skillfully than",
-          "as skillfully as",
-          "more skillfully as",
-          "as skillful as"
-        ],
-        "ans": 1,
-        "exp": "Bổ nghĩa cho động từ \"prepares\" cần trạng từ \"skillfully\" + so sánh bằng \"as... as\"."
-      },
-      {
-        "id": "cp_042",
-        "type": "mc",
-        "q": "The weather has been getting ___ unpredictable over the last few summers.",
-        "opts": [
-          "more and more",
-          "most and most",
-          "much and much",
-          "better and better"
-        ],
-        "ans": 0,
-        "exp": "So sánh lũy tiến với tính từ dài: more and more + Adj."
-      },
-      {
-        "id": "cp_043",
-        "type": "mc",
-        "q": "He speaks English ___ fluently than anyone else in his department.",
-        "opts": [
-          "far more",
-          "very more",
-          "much most",
-          "by far more"
-        ],
-        "ans": 0,
-        "exp": "\"far more + Adv + than\" (không dùng \"very more\")."
-      },
-      {
-        "id": "cp_044",
-        "type": "fill",
-        "q": "The (little) ___ sleep you get, the harder it is to concentrate.",
-        "hint": "So sánh hơn của little",
-        "ans": [
-          "less"
-        ],
-        "exp": "The less sleep you get..."
-      },
-      {
-        "id": "cp_045",
-        "type": "fill",
-        "q": "The (soon) ___ we submit the visa application, the better our chances.",
-        "hint": "So sánh hơn của soon",
-        "ans": [
-          "sooner"
-        ],
-        "exp": "The sooner..., the better..."
-      },
-      {
-        "id": "cp_046",
-        "type": "fill",
-        "q": "This trail is (much / steep) ___ than it looked on the map. (2 từ)",
-        "hint": "Nhấn mạnh so sánh hơn của \"steep\"",
-        "ans": [
-          "much steeper"
-        ],
-        "exp": "much steeper."
-      },
-      {
-        "id": "cp_047",
-        "type": "fill",
-        "q": "She can solve puzzles almost as (quick) ___ as a computer.",
-        "hint": "Trạng từ bổ nghĩa cho \"solve\"",
-        "ans": [
-          "quickly"
-        ],
-        "exp": "as + Adv + as → quickly."
-      },
-      {
-        "id": "cp_048",
-        "type": "fill",
-        "q": "Online shopping is becoming ___ and more convenient every year. (1 từ)",
-        "hint": "So sánh lũy tiến",
-        "ans": [
-          "more"
-        ],
-        "exp": "more and more convenient."
-      },
-      {
-        "id": "cp_049",
-        "type": "mc",
-        "q": "Monthly rent increased from $800 to $1,000 — that is an increase ___ 25%.",
+        "q": "Coffee prices rose from $4 to $5 — that is an increase ___ 25%.",
         "opts": [
           "by",
           "to",
@@ -6889,12 +8119,12 @@ window.KH_NP = [
           "at"
         ],
         "ans": 2,
-        "exp": "Sau DANH TỪ (\"an increase\") chỉ mức chênh lệch dùng giới từ \"of\" → an increase of 25%."
+        "exp": "Sau DANH TỪ (\"an increase\") chỉ mức tăng dùng giới từ \"of\"."
       },
       {
-        "id": "cp_050",
+        "id": "cp_041",
         "type": "mc",
-        "q": "Between January and March, electricity bills dropped ___ 15%, falling from $200 to $170.",
+        "q": "Monthly electricity bills dropped ___ 15% after we switched to LED lights.",
         "opts": [
           "to",
           "by",
@@ -6902,12 +8132,12 @@ window.KH_NP = [
           "at"
         ],
         "ans": 1,
-        "exp": "Sau ĐỘNG TỪ (\"dropped\") chỉ mức chênh lệch (200 - 170 = 30 = 15%) dùng \"by\"."
+        "exp": "Sau ĐỘNG TỪ (\"dropped\") chỉ mức chênh lệch giảm dùng \"by\"."
       },
       {
-        "id": "cp_051",
+        "id": "cp_042",
         "type": "mc",
-        "q": "After months of decline, daily active users finally stabilized ___ around 50,000.",
+        "q": "Temperatures climbed all afternoon and peaked ___ 39°C around 3 PM.",
         "opts": [
           "to",
           "by",
@@ -6915,64 +8145,25 @@ window.KH_NP = [
           "of"
         ],
         "ans": 2,
-        "exp": "Đứng yên ở một mốc cụ thể → stabilized AT / remained AT."
+        "exp": "Đạt đỉnh ở một mốc cụ thể → peaked AT."
       },
       {
-        "id": "cp_052",
+        "id": "cp_043",
         "type": "mc",
-        "q": "Temperatures climbed steadily and peaked ___ 41°C in mid-July.",
+        "q": "I was ___ surprised than angry when he showed up unannounced.",
         "opts": [
-          "to",
-          "at",
-          "by",
-          "in"
+          "surpriseder",
+          "more",
+          "most",
+          "much"
         ],
         "ans": 1,
-        "exp": "Đạt đỉnh tại một mốc → peaked AT."
+        "exp": "So sánh 2 tính từ của cùng 1 chủ thể luôn dùng \"more A than B\" → more surprised than angry."
       },
       {
-        "id": "cp_053",
+        "id": "cp_044",
         "type": "mc",
-        "q": "What is the difference between \"Sales fell BY 20%\" and \"Sales fell TO 20%\"?",
-        "opts": [
-          "They mean exactly the same thing.",
-          "\"By 20%\" = mức giảm là 20%; \"To 20%\" = giảm xuống còn mốc 20%.",
-          "\"By 20%\" = giảm xuống còn 20%; \"To 20%\" = mức giảm là 20%.",
-          "\"To 20%\" is grammatically incorrect."
-        ],
-        "ans": 1,
-        "exp": "BY = khoảng chênh lệch; TO = mốc đích đạt tới."
-      },
-      {
-        "id": "cp_054",
-        "type": "mc",
-        "q": "In contrast ___ its neighboring cities, Portland has kept a strict urban growth boundary.",
-        "opts": [
-          "with",
-          "to",
-          "from",
-          "against"
-        ],
-        "ans": 1,
-        "exp": "Cụm cố định chuẩn: \"In contrast to\" (hoặc \"Compared with/to\")."
-      },
-      {
-        "id": "cp_055",
-        "type": "mc",
-        "q": "This year's attendance stood ___ 12,000, compared ___ just 8,500 last year.",
-        "opts": [
-          "at / with",
-          "to / than",
-          "by / to",
-          "in / with"
-        ],
-        "ans": 0,
-        "exp": "stand AT + số liệu; compared WITH/TO + đối tượng so sánh."
-      },
-      {
-        "id": "cp_056",
-        "type": "mc",
-        "q": "My brother's taste in music is completely different ___ mine.",
+        "q": "Her taste in interior design is completely different ___ her sister's.",
         "opts": [
           "than",
           "from",
@@ -6980,322 +8171,359 @@ window.KH_NP = [
           "as"
         ],
         "ans": 1,
-        "exp": "Chuẩn nhất: different FROM (hoặc \"to\" trong Anh-Anh; tránh \"different with/as\")."
+        "exp": "Chuẩn ngữ pháp: different FROM."
       },
       {
-        "id": "cp_057",
+        "id": "cp_045",
+        "type": "mc",
+        "q": "What is the difference between \"Rent rose BY $100\" and \"Rent rose TO $100\"?",
+        "opts": [
+          "They mean the same thing.",
+          "\"By $100\" = tăng thêm $100; \"To $100\" = tăng lên chạm mốc $100.",
+          "\"By $100\" = chạm mốc $100; \"To $100\" = tăng thêm $100.",
+          "\"By $100\" is incorrect."
+        ],
+        "ans": 1,
+        "exp": "BY = mức chênh lệch; TO = mốc đích."
+      },
+      {
+        "id": "cp_046",
+        "type": "mc",
+        "q": "Find the ERROR: \"The more fast you type, the more typos you tend to make.\"",
+        "opts": [
+          "The more fast",
+          "you type",
+          "the more typos",
+          "tend to make"
+        ],
+        "ans": 0,
+        "exp": "\"fast\" là trạng từ ngắn → phải viết \"The faster\", không viết \"The more fast\"."
+      },
+      {
+        "id": "cp_047",
         "type": "fill",
-        "q": "Ticket prices rose from $40 ___ $52 last month. (giới từ chỉ mốc đích)",
+        "q": "The air in the countryside is cleaner than ___ of the city center. (1 từ)",
+        "hint": "Thay cho \"the air\" (không đếm được)",
+        "ans": [
+          "that"
+        ],
+        "exp": "that of."
+      },
+      {
+        "id": "cp_048",
+        "type": "fill",
+        "q": "His cooking skills are far better than ___ of most beginners. (1 từ)",
+        "hint": "Thay cho \"skills\" (số nhiều)",
+        "ans": [
+          "those"
+        ],
+        "exp": "those of."
+      },
+      {
+        "id": "cp_049",
+        "type": "fill",
+        "q": "Bus fares went up from $2 ___ $2.50 last month. (giới từ chỉ mốc đích)",
         "hint": "from X ___ Y",
         "ans": [
           "to"
         ],
-        "exp": "from $40 to $52."
+        "exp": "from $2 to $2.50."
       },
       {
-        "id": "cp_058",
+        "id": "cp_050",
         "type": "fill",
-        "q": "The company cut its carbon footprint ___ nearly a third in two years. (giới từ chỉ mức giảm sau ĐT)",
-        "hint": "cut / reduce ___ + lượng giảm",
-        "ans": [
-          "by"
-        ],
-        "exp": "cut/reduce BY + mức chênh lệch."
-      },
-      {
-        "id": "cp_059",
-        "type": "fill",
-        "q": "The survey recorded a sharp drop ___ 12 percentage points in voter turnout. (giới từ sau danh từ)",
-        "hint": "a drop ___ + lượng giảm",
-        "ans": [
-          "of"
-        ],
-        "exp": "a drop OF 12 percentage points."
-      },
-      {
-        "id": "cp_060",
-        "type": "fill",
-        "q": "Her approach to problem-solving is remarkably similar ___ her mentor's. (giới từ)",
+        "q": "Her voice sounds remarkably similar ___ her mother's. (giới từ)",
         "hint": "similar ___",
         "ans": [
           "to"
         ],
-        "exp": "similar TO."
+        "exp": "similar to."
       }
     ]
   },
   {
     "id": "cond",
-    "title": "Câu điều kiện & Động từ khuyết thiếu (Conditionals & Modals)",
+    "title": "Câu điều kiện & Câu ước (Conditionals & Wish)",
     "lessons": [
       {
-        "t": "1. Câu điều kiện Loại 1, 2, 3 & Điều kiện Hỗn hợp (Mixed Conditionals)",
+        "t": "1. Câu điều kiện Loại 0 (Sự thật) & Loại 1 (Có thật ở hiện tại / tương lai)",
         "tag": "Cốt lõi",
-        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Loại</th><th>Mệnh đề IF</th><th>Mệnh đề chính</th><th>Ngữ cảnh</th></tr></thead>\n          <tbody>\n            <tr><td><b>Loại 1</b></td><td><code>Hiện tại đơn</code></td><td><code>will/can/may + V1</code></td><td>Có thật ở hiện tại / tương lai</td></tr>\n            <tr><td><b>Loại 2</b></td><td><code>Quá khứ đơn (were)</code></td><td><code>would/could/might + V1</code></td><td>Trái thực tế hiện tại / giả định ít xảy ra</td></tr>\n            <tr><td><b>Loại 3</b></td><td><code>had + V3</code></td><td><code>would/could/might + have V3</code></td><td>Trái thực tế quá khứ (tiếc nuối)</td></tr>\n            <tr><td><b>Hỗn hợp A</b></td><td><code>had + V3</code> (Quá khứ)</td><td><code>would + V1</code> (Hiện tại — <i>now/today</i>)</td><td>Nếu quá khứ khác đi → <b>hiện tại</b> đã khác</td></tr>\n            <tr><td><b>Hỗn hợp B</b></td><td><code>V2 / were</code> (Hiện tại)</td><td><code>would have + V3</code> (Quá khứ)</td><td>Nếu bản chất hiện tại khác → <b>quá khứ</b> đã khác</td></tr>\n          </tbody>\n        </table>"
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Loại</th><th>Mệnh đề IF</th><th>Mệnh đề chính</th><th>Ví dụ</th></tr></thead>\n          <tbody>\n            <tr><td><b>Loại 0</b><br>(Sự thật luôn đúng)</td><td><code>Hiện tại đơn</code></td><td><code>Hiện tại đơn</code></td><td><i>If you <b>heat</b> ice, it <b>melts</b>.</i></td></tr>\n            <tr><td><b>Loại 1</b><br>(Có thể xảy ra)</td><td><code>Hiện tại đơn</code></td><td><code>will / can / may + V1</code><br>(hoặc câu mệnh lệnh)</td><td><i>If it <b>rains</b> tomorrow, we <b>will stay</b> home.</i><br><i>If you <b>see</b> Tom, <b>tell</b> him to call me.</i></td></tr>\n          </tbody>\n        </table>\n        <p class=\"np-tip\"><b>⚠️ Bẫy Loại 1:</b> KHÔNG dùng <code>will</code> ngay trong mệnh đề <code>If</code>! ❌ <s>If it will rain...</s> → ✅ <i>If it <b>rains</b>...</i></p>"
       },
       {
-        "t": "2. Đảo ngữ Câu điều kiện (Bỏ IF — cực sang & hay thi)",
+        "t": "2. Câu điều kiện Loại 2 (Giả định trái với hiện tại)",
+        "tag": "Cốt lõi",
+        "html": "<p><b>Công thức:</b> <code>If + S + V2 / were, S + would / could / might + V1</code></p>\n        <ul>\n          <li>Dùng cho tình huống <b>không có thật ở hiện tại</b> hoặc rất khó xảy ra ở tương lai, và để <b>khuyên nhủ</b> (<i>If I were you...</i>).</li>\n          <li>VD: <i>If I <b>had</b> more free time, I <b>would learn</b> the guitar.</i> (Thực tế: giờ tôi không có nhiều thời gian).</li>\n          <li>VD: <i>If I <b>were</b> you, I <b>would accept</b> that job offer.</i> (Chuẩn ngữ pháp dùng <code>were</code> cho mọi ngôi, kể cả <i>I/he/she/it</i>).</li>\n        </ul>"
+      },
+      {
+        "t": "3. Câu điều kiện Loại 3 (Tiếc nuối quá khứ)",
+        "tag": "Hay thi",
+        "html": "<p><b>Công thức:</b> <code>If + S + had + V3, S + would / could / might + have + V3</code></p>\n        <ul>\n          <li>Dùng cho việc <b>đã xảy ra trong quá khứ</b> và không thể thay đổi được nữa.</li>\n          <li>VD: <i>If I <b>had woken</b> up earlier, I <b>wouldn't have missed</b> the train.</i> (Thực tế: tôi đã dậy muộn và lỡ tàu).</li>\n          <li>VD: <i>She <b>would have passed</b> the test if she <b>had studied</b> harder.</i></li>\n        </ul>"
+      },
+      {
+        "t": "4. Câu điều kiện Hỗn hợp (Mixed Conditionals)",
         "tag": "Nâng cao",
-        "html": "<ul>\n          <li><b>Loại 1:</b> <code><b>Should</b> + S + V1, ...</code><br>\n            VD: <i><b>Should</b> you need assistance, please call reception.</i> (= If you should need...)</li>\n          <li><b>Loại 2:</b> <code><b>Were</b> + S + (to V1 / Adj / N), ...</code><br>\n            VD: <i><b>Were</b> the company <b>to cut</b> staff, morale would collapse.</i> · <i><b>Were</b> I in your shoes, I'd accept.</i></li>\n          <li><b>Loại 3:</b> <code><b>Had</b> + S + (not) + V3, ...</code><br>\n            VD: <i><b>Had</b> they <b>acted</b> sooner, the flood damage would have been minimal.</i><br>\n            ⚠️ <b>Bẫy phủ định:</b> ❌ <s>Hadn't they acted</s> → ✅ <i><b>Had</b> they <b>not</b> acted</i> (tuyệt đối không viết tắt <code>n't</code> khi đảo ngữ!).</li>\n        </ul>"
+        "html": "<ul>\n          <li><b>Loại hay gặp nhất (Quá khứ → Hiện tại):</b> <code>If + S + had V3, S + would + V1 (+ now/today)</code>.<br>\n            VD: <i>If I <b>had taken</b> that job in Tokyo, I <b>would live</b> in Japan <b>now</b>.</i></li>\n          <li><b>Ngược lại (Bản chất hiện tại → Quá khứ):</b> <code>If + S + V2/were, S + would have + V3</code>.<br>\n            VD: <i>If he <b>weren't</b> afraid of heights, he <b>would have gone</b> on the Ferris wheel yesterday.</i></li>\n        </ul>"
       },
       {
-        "t": "3. Từ thay thế IF: Unless, Provided that, In case, But for, Otherwise",
-        "tag": "Hay sai",
-        "html": "<ul>\n          <li><b><code>Unless</code> = <code>If ... not</code>:</b> Không dùng phủ định kép! ✅ <i>Unless we act now...</i> (= If we don't act now...).</li>\n          <li><b><code>Provided (that) / As long as</code></b> (= miễn là): dùng cho điều kiện cần.</li>\n          <li><b><code>In case</code> ≠ <code>If</code>:</b> <code>In case</code> = <i>phòng khi</i> (làm sẵn TRƯỚC khi việc xảy ra).<br>\n            VD: <i>Take an umbrella <b>in case</b> it rains.</i> (Luôn mang theo dù trời chưa mưa).</li>\n          <li><b><code>But for / Without + Cụm danh từ</code></b> (= Nếu không có...): đi với <code>would V1</code> (Loại 2) hoặc <code>would have V3</code> (Loại 3).<br>\n            VD: <i><b>But for</b> your timely advice, I <b>would have made</b> a costly mistake.</i></li>\n          <li><b><code>Otherwise</code></b> (= Nếu không thì): <i>Wear a helmet; <b>otherwise,</b> you could get injured.</i></li>\n        </ul>"
+        "t": "5. Từ thay thế IF: Unless · As long as · In case · Without / But for",
+        "tag": "Rất hay sai",
+        "html": "<ul>\n          <li><b><code>Unless</code> = <code>If ... not</code>:</b> Trừ khi (KHÔNG dùng phủ định kép!).<br>\n            ✅ <i><b>Unless</b> you hurry, we'll miss the movie.</i> (= <i>If you <b>don't</b> hurry...</i>).</li>\n          <li><b><code>As long as / Provided (that)</code></b> = miễn là: <i>You can borrow my bike <b>as long as</b> you lock it.</i></li>\n          <li><b><code>In case</code></b> = phòng khi (làm sẵn TRƯỚC): <i>Take a sweater <b>in case</b> it gets chilly tonight.</i></li>\n          <li><b><code>Without / But for + Danh từ</code></b> = nếu không có: <i><b>Without</b> your help, I <b>would have failed</b>.</i></li>\n          <li><b><code>Otherwise</code></b> = nếu không thì: <i>Wear sunscreen<b>; otherwise,</b> you'll get sunburned.</i></li>\n        </ul>"
       },
       {
-        "t": "4. Động từ khuyết thiếu ở Quá khứ (Past Modals — Suy đoán & Tiếc nuối)",
-        "tag": "Rất hay nhầm",
-        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Cấu trúc</th><th>Ý nghĩa chính xác</th></tr></thead>\n          <tbody>\n            <tr><td><code>must have + V3</code></td><td>Chắc hẳn đã (suy đoán logic rất chắc chắn ở quá khứ)</td></tr>\n            <tr><td><code>can't / couldn't have + V3</code></td><td>Không thể nào đã (phủ định của <i>must have</i> — ❌ <b>không</b> dùng <i>mustn't have</i>!)</td></tr>\n            <tr><td><code>may / might / could have + V3</code></td><td>Có lẽ đã (chưa chắc) hoặc có khả năng làm được nhưng đã không làm</td></tr>\n            <tr><td><code>should (not) have + V3</code></td><td>Lẽ ra nên / không nên làm (tiếc nuối, trách móc)</td></tr>\n            <tr><td><code>needn't have + V3</code> vs. <code>didn't need to + V1</code></td><td><b><code>needn't have V3</code></b> = đã làm rồi nhưng hóa ra không cần thiết.<br><b><code>didn't need to V1</code></b> = không cần nên (thường) đã không làm.</td></tr>\n          </tbody>\n        </table>"
-      },
-      {
-        "t": "5. Ngôn ngữ rào đón & Sắc thái khách quan (Hedging with Modals)",
-        "tag": "Văn phong chuẩn",
-        "html": "<p>Thay vì khẳng định cực đoan (<i>All teenagers are addicted...</i>), tiếng Anh tự nhiên &amp; học thuật dùng các cấu trúc làm mềm nhận định:</p>\n        <ul>\n          <li><b>Modals:</b> <code>may, might, could</code> (<i>Excessive caffeine <b>may</b> disrupt sleep cycles.</i>)</li>\n          <li><b>Động từ &amp; Tính từ:</b> <code>tend to V1</code> · <code>appear / seem to V1</code> · <code>be likely / unlikely to V1</code>.</li>\n          <li><b>Trạng từ:</b> <code>arguably, largely, generally, to some extent, potentially</code>.</li>\n        </ul>"
-      },
-      {
-        "t": "6. Cấu trúc Giả định liên quan: Wish / If only · It's high time · Would rather",
+        "t": "6. Câu ước (Wish / If only) & Đảo ngữ bỏ IF (Should / Were / Had)",
         "tag": "Nâng cao",
-        "html": "<ul>\n          <li><b><code>Wish / If only</code>:</b> ước hiện tại → <b>V2 / were</b> (<i>I wish I <b>knew</b></i>); ước quá khứ → <b>had V3</b> (<i>If only I <b>had booked</b> earlier</i>); phàn nàn muốn thay đổi → <b>would V1</b> (<i>I wish it <b>would stop</b> raining</i>).</li>\n          <li><b><code>It's (high/about) time + S + V2</code></b> (= Đã đến lúc ai đó phải làm gì): <i>It's high time we <b>upgraded</b> our servers.</i></li>\n          <li><b><code>S1 + would rather + S2 + V2</code></b> (hiện tại/tương lai) / <b><code>had V3</code></b> (quá khứ): <i>I'd rather you <b>didn't tell</b> anyone yet.</i></li>\n          <li><b>Thức giả định (Subjunctive):</b> <code>suggest / recommend / insist / demand / it is vital + that + S + <b>(should) + V1 nguyên mẫu</b></code> (VD: <i>The doctor insisted that he <b>rest</b> for a week.</i> — KHÔNG thêm <i>-s</i>!).</li>\n        </ul>"
+        "html": "<ul>\n          <li><b><code>Wish / If only</code>:</b>\n            <ul>\n              <li>Ước trái <b>hiện tại</b> → <b>V2 / were</b>: <i>I wish I <b>spoke</b> fluent French.</i></li>\n              <li>Ước trái <b>quá khứ</b> → <b>had + V3</b>: <i>I wish I <b>had booked</b> the tickets sooner.</i></li>\n              <li>Phàn nàn muốn thay đổi → <b>would + V1</b>: <i>I wish it <b>would stop</b> raining!</i></li>\n            </ul>\n          </li>\n          <li><b>Đảo ngữ bỏ <code>If</code> (văn phong trang trọng):</b>\n            <ul>\n              <li>Loại 1: <code><b>Should</b> you need help, call me.</code></li>\n              <li>Loại 2: <code><b>Were</b> I in your shoes, I'd say yes.</code> · <code><b>Were</b> they <b>to cancel</b>...</code></li>\n              <li>Loại 3: <code><b>Had</b> we <b>left</b> earlier, we wouldn't have missed it.</code> (Phủ định: <code>Had we <b>not</b> left</code>, cấm <s>Hadn't we</s>!).</li>\n            </ul>\n          </li>\n        </ul>"
       }
     ],
     "exercises": [
       {
         "id": "cd_001",
         "type": "mc",
-        "q": "If I had taken that scholarship in 2020, I ___ in Zurich right now.",
+        "q": "If you mix blue and yellow paint, you ___ green.",
         "opts": [
-          "would have lived",
-          "would be living",
-          "will be living",
-          "had lived"
+          "will get",
+          "get",
+          "would get",
+          "got"
         ],
         "ans": 1,
-        "exp": "Điều kiện hỗn hợp (Quá khứ → Hiện tại \"right now\"): If + had V3, S + would (be) V1/V-ing → would be living."
+        "exp": "Sự thật hiển nhiên (Điều kiện loại 0) → Hiện tại đơn (get)."
       },
       {
         "id": "cd_002",
         "type": "mc",
-        "q": "If she weren't so afraid of heights, she ___ us on the cable car yesterday.",
+        "q": "If it ___ sunny tomorrow, we will go to the beach.",
         "opts": [
-          "would join",
-          "would have joined",
-          "joined",
-          "will have joined"
+          "will be",
+          "is",
+          "was",
+          "would be"
         ],
         "ans": 1,
-        "exp": "Điều kiện hỗn hợp (Bản chất hiện tại → Kết quả quá khứ \"yesterday\"): If + V2/were, S + would have V3."
+        "exp": "Điều kiện loại 1: mệnh đề If chia Hiện tại đơn (is), KHÔNG dùng \"will\"."
       },
       {
         "id": "cd_003",
         "type": "mc",
-        "q": "___ the ferry been delayed by another ten minutes, we would have missed our connecting train.",
+        "q": "If I ___ a million dollars, I would buy a small house by the sea.",
         "opts": [
-          "If",
-          "Had",
-          "Were",
-          "Should"
+          "have",
+          "had",
+          "will have",
+          "would have"
         ],
         "ans": 1,
-        "exp": "Đảo ngữ điều kiện loại 3: Had + S + V3 → Had the ferry been delayed..."
+        "exp": "Giả định trái hiện tại (Loại 2): If + V2 (had), S + would V1."
       },
       {
         "id": "cd_004",
         "type": "mc",
-        "q": "___ you require any further clarification, please do not hesitate to email me.",
+        "q": "If I ___ you, I would apologize to her right away.",
         "opts": [
-          "Had",
-          "Were",
-          "Should",
-          "Would"
+          "am",
+          "was been",
+          "were",
+          "had been"
         ],
         "ans": 2,
-        "exp": "Đảo ngữ điều kiện loại 1 (trang trọng): Should + S + V1."
+        "exp": "Lời khuyên chuẩn Loại 2: If I were you, I would..."
       },
       {
         "id": "cd_005",
         "type": "mc",
-        "q": "___ the council to approve the bypass today, construction would still take three years.",
+        "q": "If we had left ten minutes earlier, we ___ the bus.",
         "opts": [
-          "Should",
-          "Had",
-          "Were",
-          "If"
+          "would catch",
+          "will catch",
+          "would have caught",
+          "caught"
         ],
         "ans": 2,
-        "exp": "Đảo ngữ điều kiện loại 2: Were + S + to V1, S + would + V1."
+        "exp": "Điều kiện loại 3 (quá khứ): If + had V3, S + would have + V3 → would have caught."
       },
       {
         "id": "cd_006",
         "type": "mc",
-        "q": "___ backed up my thesis on the cloud, I would have lost six months of work.",
+        "q": "She ___ more relaxed if she didn't check work emails at midnight.",
         "opts": [
-          "Hadn't I",
-          "Had I not",
-          "If I didn't",
-          "Were I not"
+          "will feel",
+          "feels",
+          "would feel",
+          "would have felt"
         ],
-        "ans": 1,
-        "exp": "Bẫy đảo ngữ phủ định: CẤM viết tắt \"Hadn't I\" → bắt buộc tách ra \"Had I not\"."
+        "ans": 2,
+        "exp": "Mệnh đề If ở Quá khứ đơn (\"didn't check\") → Loại 2 → would feel."
       },
       {
         "id": "cd_007",
         "type": "mc",
-        "q": "If we ___ the early flight, we wouldn't be stuck in this airport lounge now.",
+        "q": "If you ___ your umbrella, you can share mine.",
         "opts": [
-          "caught",
-          "had caught",
-          "would catch",
-          "have caught"
+          "forgot",
+          "forget",
+          "will forget",
+          "would forget"
         ],
         "ans": 1,
-        "exp": "Quá khứ trái thực tế dẫn đến hiện tại (\"now\") → If + had caught."
+        "exp": "Điều kiện loại 1 có thật ở hiện tại → If + forget, you can..."
       },
       {
         "id": "cd_008",
         "type": "mc",
-        "q": "___ more fluently in Spanish, he would have been offered the Madrid posting last year.",
+        "q": "They wouldn't have got lost if they ___ the offline map.",
         "opts": [
-          "If he speaks",
-          "Were he to speak",
-          "If he spoke",
-          "Both B and C"
+          "downloaded",
+          "have downloaded",
+          "had downloaded",
+          "would download"
         ],
         "ans": 2,
-        "exp": "Nói về năng lực hiện tại (trái thực tế) ảnh hưởng quá khứ (\"last year\") → If he spoke (trạng thái, không dùng \"Were he to speak\" vốn chỉ hành động tương lai giả định)."
+        "exp": "Mệnh đề chính \"wouldn't have got\" (Loại 3) → If + had downloaded."
       },
       {
         "id": "cd_009",
         "type": "mc",
-        "q": "Choose the sentence with the SAME meaning as: \"Had she not intervened, the deal would have collapsed.\"",
+        "q": "What ___ you do if you won a free round-the-world ticket?",
         "opts": [
-          "She didn't intervene, so the deal collapsed.",
-          "She intervened, which saved the deal from collapsing.",
-          "If she intervenes, the deal won't collapse.",
-          "Because she intervened, the deal collapsed."
+          "will",
+          "would",
+          "did",
+          "had"
         ],
         "ans": 1,
-        "exp": "\"Had she not intervened\" (= Nếu cô ấy đã không can thiệp) → thực tế là cô ấy ĐÃ can thiệp và cứu được thương vụ."
+        "exp": "Có \"won\" (V2) → Loại 2 → What would you do...?"
       },
       {
         "id": "cd_010",
         "type": "mc",
-        "q": "Were I ___ in your position, I would negotiate for flexible hours rather than a small raise.",
+        "q": "If he doesn't wear a coat, he ___ catch a cold.",
         "opts": [
-          "to be",
-          "Ø (no word)",
-          "being",
-          "been"
+          "would",
+          "will",
+          "had",
+          "would have"
         ],
         "ans": 1,
-        "exp": "Với động từ \"be\" ở đảo ngữ loại 2: Were I in your position (không thêm \"to be\")."
+        "exp": "Loại 1: If + Hiện tại đơn, S + will + V1."
       },
       {
         "id": "cd_011",
         "type": "mc",
-        "q": "If he ___ his ankle during warm-up, he would be competing in the finals tonight.",
+        "q": "I wish I ___ taller so I could reach the top shelf easily.",
         "opts": [
-          "didn't twist",
-          "hadn't twisted",
-          "wouldn't twist",
-          "hasn't twisted"
+          "am",
+          "were",
+          "will be",
+          "have been"
         ],
         "ans": 1,
-        "exp": "Hành động quá khứ (\"during warm-up\") ảnh hưởng hiện tại (\"tonight\") → hadn't twisted."
+        "exp": "Ước trái hiện tại: wish + V2 / were."
       },
       {
         "id": "cd_012",
-        "type": "fill",
-        "q": "Viết lại bằng đảo ngữ: \"If they had checked the map, they wouldn't have got lost.\" → ___ checked the map, they wouldn't have got lost. (2 từ)",
-        "hint": "Had + chủ ngữ",
-        "ans": [
-          "Had they"
+        "type": "mc",
+        "q": "I wish I ___ so much coffee last night — I barely slept!",
+        "opts": [
+          "didn't drink",
+          "hadn't drunk",
+          "wouldn't drink",
+          "don't drink"
         ],
-        "exp": "Had they checked..."
+        "ans": 1,
+        "exp": "Ước trái QUÁ KHỨ (\"last night\") → wish + had + V3 → hadn't drunk."
       },
       {
         "id": "cd_013",
         "type": "fill",
-        "q": "Viết lại bằng đảo ngữ: \"If the battery should overheat, the system shuts down.\" → ___ the battery overheat, the system shuts down. (1 từ)",
-        "hint": "Đảo ngữ loại 1",
+        "q": "If you (water) ___ plants regularly, they grow healthy and strong.",
+        "hint": "Loại 0 — Hiện tại đơn",
         "ans": [
-          "Should"
+          "water"
         ],
-        "exp": "Should the battery overheat..."
+        "exp": "Loại 0: If + V1, V1."
       },
       {
         "id": "cd_014",
         "type": "fill",
-        "q": "Viết lại bằng đảo ngữ: \"If I hadn't set two alarms, I would have overslept.\" → ___ set two alarms, I would have overslept. (3 từ — không viết tắt)",
-        "hint": "Had + S + not",
+        "q": "If she (study) ___ harder for Friday's test, she will definitely pass.",
+        "hint": "Loại 1 — chia Hiện tại đơn cho \"she\"",
         "ans": [
-          "Had I not"
+          "studies"
         ],
-        "exp": "Had I not set..."
+        "exp": "If she studies..., she will pass."
       },
       {
         "id": "cd_015",
         "type": "fill",
-        "q": "If she had studied medicine instead of law, she (be) ___ a doctor today.",
-        "hint": "Hỗn hợp: quá khứ → hiện tại (\"today\")",
+        "q": "If I (know) ___ his phone number, I would call him right now.",
+        "hint": "Loại 2 — V2 của know",
         "ans": [
-          "would be"
+          "knew"
         ],
-        "exp": "would be a doctor today."
+        "exp": "know – knew – known → knew."
       },
       {
         "id": "cd_016",
         "type": "fill",
-        "q": "___ the museum to extend its evening hours, more working adults would visit. (Đảo ngữ loại 2 — 1 từ)",
-        "hint": "___ + S + to V1",
+        "q": "If he had checked the weather forecast, he (bring) ___ a raincoat.",
+        "hint": "Loại 3: would have + V3 của bring",
         "ans": [
-          "Were"
+          "would have brought",
+          "'d have brought"
         ],
-        "exp": "Were the museum to extend..."
+        "exp": "bring – brought – brought → would have brought."
       },
       {
         "id": "cd_017",
-        "type": "mc",
-        "q": "___ the lifeguard's quick reaction, the child would have drowned.",
-        "opts": [
-          "Unless",
-          "But for",
-          "In case of",
-          "Provided"
+        "type": "fill",
+        "q": "I wish I (can) ___ play the violin as smoothly as she does.",
+        "hint": "Ước ở hiện tại (quá khứ của can)",
+        "ans": [
+          "could"
         ],
-        "ans": 1,
-        "exp": "\"But for + Cụm danh từ\" (= Nếu không có...) đi với điều kiện loại 3 (\"would have drowned\")."
+        "exp": "I wish I could..."
       },
       {
         "id": "cd_018",
-        "type": "mc",
-        "q": "Pack a light jacket ___ the temperature drops sharply after sunset.",
-        "opts": [
-          "unless",
-          "in case",
-          "but for",
-          "otherwise"
+        "type": "fill",
+        "q": "If only we (book) ___ the hotel earlier — now everything is sold out!",
+        "hint": "Tiếc nuối quá khứ: had + V3",
+        "ans": [
+          "had booked"
         ],
-        "ans": 1,
-        "exp": "Mang sẵn phòng khi trời lạnh → in case."
+        "exp": "If only + had booked."
       },
       {
         "id": "cd_019",
         "type": "mc",
-        "q": "We won't be able to launch on schedule ___ the final security audit is cleared by Friday.",
+        "q": "We won't arrive before sunset ___ we leave within the next ten minutes.",
         "opts": [
-          "unless",
-          "provided that",
           "if",
-          "in case"
+          "unless",
+          "in case",
+          "as long as"
         ],
-        "ans": 0,
-        "exp": "\"không thể ra mắt TRỪ KHI bài kiểm tra được thông qua\" → unless (= if ... not)."
+        "ans": 1,
+        "exp": "\"không kịp trước hoàng hôn TRỪ KHI rời đi ngay\" → unless (= if ... not)."
       },
       {
         "id": "cd_020",
         "type": "mc",
-        "q": "You can borrow my camera ___ you promise to keep the lens cap on.",
+        "q": "Take a spare battery ___ your camera runs out of power during the hike.",
+        "opts": [
+          "unless",
+          "in case",
+          "without",
+          "otherwise"
+        ],
+        "ans": 1,
+        "exp": "Mang sẵn phòng khi hết pin → in case."
+      },
+      {
+        "id": "cd_021",
+        "type": "mc",
+        "q": "You can use my laptop ___ you don't spill coffee on the keyboard!",
         "opts": [
           "unless",
           "as long as",
@@ -7303,51 +8531,12 @@ window.KH_NP = [
           "otherwise"
         ],
         "ans": 1,
-        "exp": "\"miễn là bạn hứa...\" → as long as / provided that."
-      },
-      {
-        "id": "cd_021",
-        "type": "mc",
-        "q": "Please confirm your attendance by Monday; ___, your seat will be released to the waitlist.",
-        "opts": [
-          "unless",
-          "otherwise",
-          "in case",
-          "but for"
-        ],
-        "ans": 1,
-        "exp": "Đứng sau dấu chấm phẩy + dấu phẩy mang nghĩa \"nếu không thì\" → otherwise."
+        "exp": "\"miễn là bạn không làm đổ cà phê\" → as long as / provided that."
       },
       {
         "id": "cd_022",
         "type": "mc",
-        "q": "What is the difference between \"Call me IF you run out of cash\" and \"Take this card IN CASE you run out of cash\"?",
-        "opts": [
-          "No difference at all.",
-          "\"If\" = gọi sau khi hết tiền; \"In case\" = cầm thẻ sẵn phòng khi hết tiền.",
-          "\"In case\" means you already ran out of cash.",
-          "\"If\" is only for formal writing."
-        ],
-        "ans": 1,
-        "exp": "\"in case\" luôn chỉ hành động phòng bị làm TRƯỚC."
-      },
-      {
-        "id": "cd_023",
-        "type": "mc",
-        "q": "Which sentence is grammatically WRONG?",
-        "opts": [
-          "Unless you wear glasses, you won't see the board clearly.",
-          "Unless you don't leave now, you will miss the bus.",
-          "Without your support, we could never have finished on time.",
-          "Supposing the train is canceled, what is our backup plan?"
-        ],
-        "ans": 1,
-        "exp": "B sai lỗi phủ định kép (\"Unless you don't leave\" → phải là \"Unless you leave now\")."
-      },
-      {
-        "id": "cd_024",
-        "type": "mc",
-        "q": "___ fresh funding, the community radio station would have to shut down next month.",
+        "q": "___ your encouragement, I would never have applied for that job.",
         "opts": [
           "Unless",
           "Without",
@@ -7355,286 +8544,254 @@ window.KH_NP = [
           "Provided"
         ],
         "ans": 1,
-        "exp": "Trước cụm danh từ (\"fresh funding\") mang nghĩa \"nếu không có\" → Without / But for."
+        "exp": "Trước cụm danh từ (\"your encouragement\") mang nghĩa \"nếu không có\" → Without / But for."
+      },
+      {
+        "id": "cd_023",
+        "type": "mc",
+        "q": "Write down the confirmation code; ___, you might forget it at the counter.",
+        "opts": [
+          "unless",
+          "otherwise",
+          "in case",
+          "provided"
+        ],
+        "ans": 1,
+        "exp": "Sau \";\" mang nghĩa \"nếu không thì\" → otherwise."
+      },
+      {
+        "id": "cd_024",
+        "type": "mc",
+        "q": "I wish my neighbor ___ playing drums at 11 PM every night!",
+        "opts": [
+          "stops",
+          "stopped",
+          "would stop",
+          "will stop"
+        ],
+        "ans": 2,
+        "exp": "Phàn nàn muốn hành vi khó chịu của người khác thay đổi → wish + S + would + V1."
       },
       {
         "id": "cd_025",
         "type": "mc",
-        "q": "Save your document every ten minutes ___ the power goes out.",
+        "q": "Which sentence is grammatically WRONG?",
         "opts": [
-          "unless",
-          "in case",
-          "but for",
-          "provided"
+          "Unless you study, you won't pass.",
+          "Unless you don't hurry, we'll be late.",
+          "Provided that it doesn't rain, we'll have a barbecue.",
+          "Bring some cash in case the shop doesn't take cards."
         ],
         "ans": 1,
-        "exp": "Lưu sẵn phòng khi mất điện → in case."
+        "exp": "B mắc lỗi phủ định kép (\"Unless you don't hurry\" → phải là \"Unless you hurry\")."
       },
       {
         "id": "cd_026",
+        "type": "mc",
+        "q": "What is the difference between \"Call me IF you get lost\" and \"Take a map IN CASE you get lost\"?",
+        "opts": [
+          "No difference.",
+          "\"If\" = gọi SAU KHI bị lạc; \"In case\" = mang bản đồ SẴN phòng khi bị lạc.",
+          "\"In case\" means you are already lost.",
+          "\"If\" is only for formal emails."
+        ],
+        "ans": 1,
+        "exp": "\"in case\" chỉ hành động chuẩn bị trước."
+      },
+      {
+        "id": "cd_027",
+        "type": "mc",
+        "q": "___ the heavy traffic, we would have reached the airport half an hour earlier.",
+        "opts": [
+          "Unless",
+          "But for",
+          "In case of",
+          "As long as"
+        ],
+        "ans": 1,
+        "exp": "\"But for + cụm danh từ\" (= Nếu không vì...) đi với Loại 3 (\"would have reached\")."
+      },
+      {
+        "id": "cd_028",
+        "type": "mc",
+        "q": "If I had taken that scholarship in 2021, I ___ in Berlin right now.",
+        "opts": [
+          "would have lived",
+          "would be living",
+          "will live",
+          "lived"
+        ],
+        "ans": 1,
+        "exp": "Điều kiện hỗn hợp (Quá khứ → Hiện tại \"right now\"): If + had V3, S + would (be) V1/V-ing."
+      },
+      {
+        "id": "cd_029",
+        "type": "mc",
+        "q": "If he weren't so shy, he ___ to the keynote speaker after the talk yesterday.",
+        "opts": [
+          "would talk",
+          "would have talked",
+          "talked",
+          "will have talked"
+        ],
+        "ans": 1,
+        "exp": "Hỗn hợp (Bản chất hiện tại → Kết quả quá khứ \"yesterday\"): If + weren't, S + would have V3."
+      },
+      {
+        "id": "cd_030",
+        "type": "mc",
+        "q": "I'll lend you the tent ___ that you return it clean on Monday.",
+        "opts": [
+          "unless",
+          "provided",
+          "but for",
+          "in case"
+        ],
+        "ans": 1,
+        "exp": "Provided (that) = miễn là."
+      },
+      {
+        "id": "cd_031",
         "type": "fill",
-        "q": "___ for the dense fog, the ferry would have docked an hour ago. (1 từ)",
-        "hint": "Cụm \"Nếu không vì...\" (___ for + N)",
+        "q": "___ for her quick thinking, the kitchen fire could have spread. (1 từ)",
+        "hint": "___ for + N (= Nếu không nhờ...)",
         "ans": [
           "But"
         ],
         "exp": "But for + N."
       },
       {
-        "id": "cd_027",
+        "id": "cd_032",
         "type": "fill",
-        "q": "I'll sign the lease ___ that the landlord fixes the leaking tap first. (Provided / Unless)",
-        "hint": "Nghĩa là \"miễn là\"",
-        "ans": [
-          "Provided",
-          "Providing"
-        ],
-        "exp": "Provided / Providing that = miễn là."
-      },
-      {
-        "id": "cd_028",
-        "type": "fill",
-        "q": "Bring a spare power bank in ___ there are no outlets on the train.",
-        "hint": "Phòng khi...",
+        "q": "Save your work frequently in ___ your computer crashes. (1 từ)",
+        "hint": "phòng khi...",
         "ans": [
           "case"
         ],
-        "exp": "in case + S + V."
+        "exp": "in case."
       },
       {
-        "id": "cd_029",
+        "id": "cd_033",
         "type": "fill",
-        "q": "He must renew his passport this week; ___, he won't be able to board the flight. (1 từ)",
-        "hint": "Nếu không thì...",
+        "q": "Sửa lỗi: \"Unless you don't wear a jacket, you'll freeze.\" → thay \"Unless\" bằng 1 từ đúng:",
+        "hint": "Bỏ lỗi phủ định kép",
+        "ans": [
+          "If"
+        ],
+        "exp": "If you don't wear a jacket..."
+      },
+      {
+        "id": "cd_034",
+        "type": "fill",
+        "q": "If she had saved more money last year, she (be) ___ able to buy a scooter now.",
+        "hint": "Hỗn hợp: quá khứ → hiện tại (\"now\")",
+        "ans": [
+          "would be"
+        ],
+        "exp": "would be able to..."
+      },
+      {
+        "id": "cd_035",
+        "type": "fill",
+        "q": "You must submit the form today; ___, your booking will be canceled. (1 từ)",
+        "hint": "nếu không thì...",
         "ans": [
           "otherwise"
         ],
         "exp": "; otherwise, ..."
       },
       {
-        "id": "cd_030",
-        "type": "fill",
-        "q": "Sửa lỗi: \"Unless you don't apologize, she won't forgive you.\" → thay \"Unless\" bằng 1 từ đúng:",
-        "hint": "Bỏ lỗi phủ định kép",
-        "ans": [
-          "If"
-        ],
-        "exp": "\"If you don't apologize\" (= Unless you apologize)."
-      },
-      {
-        "id": "cd_031",
-        "type": "mc",
-        "q": "The kitchen smells of burnt toast — Tom ___ breakfast in a rush again.",
-        "opts": [
-          "must make",
-          "must have made",
-          "should have made",
-          "can't have made"
-        ],
-        "ans": 1,
-        "exp": "Suy đoán gần như chắc chắn về việc vừa xảy ra trong quá khứ (có bằng chứng mùi bánh cháy) → must have made."
-      },
-      {
-        "id": "cd_032",
-        "type": "mc",
-        "q": "She ___ the vase — she was in Singapore with me all weekend!",
-        "opts": [
-          "mustn't have broken",
-          "can't have broken",
-          "shouldn't have broken",
-          "needn't have broken"
-        ],
-        "ans": 1,
-        "exp": "Suy đoán phủ định chắc chắn (\"không thể nào đã làm\") dùng \"can't / couldn't have V3\" (KHÔNG dùng \"mustn't have V3\")."
-      },
-      {
-        "id": "cd_033",
-        "type": "mc",
-        "q": "You ___ all those snacks — the hotel provided a huge buffet for free!",
-        "opts": [
-          "didn't need to buy",
-          "needn't have bought",
-          "mustn't have bought",
-          "couldn't have bought"
-        ],
-        "ans": 1,
-        "exp": "Đã mua rồi nhưng hóa ra không cần thiết → needn't have bought."
-      },
-      {
-        "id": "cd_034",
-        "type": "mc",
-        "q": "Because my neighbor gave me a lift, I ___ for a taxi.",
-        "opts": [
-          "needn't have paid",
-          "didn't need to pay",
-          "mustn't have paid",
-          "shouldn't have paid"
-        ],
-        "ans": 1,
-        "exp": "Không cần trả tiền taxi nên ĐÃ KHÔNG trả → didn't need to pay."
-      },
-      {
-        "id": "cd_035",
-        "type": "mc",
-        "q": "I'm freezing! I ___ a heavier coat before leaving the house.",
-        "opts": [
-          "must have worn",
-          "should have worn",
-          "might have worn",
-          "would have worn"
-        ],
-        "ans": 1,
-        "exp": "Tiếc nuối vì lẽ ra nên làm nhưng đã không làm → should have worn."
-      },
-      {
         "id": "cd_036",
-        "type": "mc",
-        "q": "Why isn't Maya answering her phone? — She ___ it on silent during the lecture.",
-        "opts": [
-          "must leave",
-          "might have left",
-          "should have left",
-          "can't have left"
+        "type": "fill",
+        "q": "I wish the bus (would / arrive) ___ soon — I've been standing in the rain for 20 minutes!",
+        "hint": "Mong chờ sốt ruột: would + V1",
+        "ans": [
+          "would arrive"
         ],
-        "ans": 1,
-        "exp": "Suy đoán khả năng có thể đã xảy ra (chưa chắc chắn 100%) → might / may / could have left."
+        "exp": "wish + S + would + V1."
       },
       {
         "id": "cd_037",
         "type": "mc",
-        "q": "You ___ him about the surprise party — now the whole secret is ruined!",
+        "q": "___ you need any assistance during your stay, please dial zero for reception.",
         "opts": [
-          "mustn't have told",
-          "shouldn't have told",
-          "needn't have told",
-          "couldn't have told"
+          "Had",
+          "Were",
+          "Should",
+          "Would"
         ],
-        "ans": 1,
-        "exp": "Trách móc vì lẽ ra không nên nói → shouldn't have told."
+        "ans": 2,
+        "exp": "Đảo ngữ Loại 1 trang trọng: Should + S + V1."
       },
       {
         "id": "cd_038",
         "type": "mc",
-        "q": "He ___ easily won the race, but he slowed down too early before the finish line.",
+        "q": "___ we checked the train schedule, we wouldn't have waited an hour on the platform.",
         "opts": [
-          "must have",
-          "could have",
-          "should have",
-          "would"
+          "If",
+          "Had",
+          "Were",
+          "Should"
         ],
         "ans": 1,
-        "exp": "Có khả năng làm được trong quá khứ nhưng thực tế đã không làm → could have + V3."
+        "exp": "Đảo ngữ Loại 3: Had + S + V3."
       },
       {
         "id": "cd_039",
         "type": "mc",
-        "q": "What does \"She needn't have printed the tickets\" mean?",
+        "q": "___ I in your shoes, I would take a short break before deciding.",
         "opts": [
-          "She didn't print the tickets because it wasn't necessary.",
-          "She printed the tickets, even though it turned out to be unnecessary.",
-          "She was forbidden from printing the tickets.",
-          "She forgot to print the tickets."
+          "Should",
+          "Had",
+          "Were",
+          "Am"
         ],
-        "ans": 1,
-        "exp": "needn't have V3 = đã làm rồi nhưng thực ra không cần."
+        "ans": 2,
+        "exp": "Đảo ngữ Loại 2 với \"be\": Were I in your shoes (= If I were in your shoes)."
       },
       {
         "id": "cd_040",
         "type": "mc",
-        "q": "Which sentence is grammatically WRONG?",
+        "q": "___ backed up my photos yesterday, I would have lost all my travel memories.",
         "opts": [
-          "He can't have forgotten — I reminded him ten minutes ago.",
-          "They mustn't have seen the warning sign.",
-          "She might have taken the earlier train.",
-          "We ought to have double-checked the address."
+          "Hadn't I",
+          "Had I not",
+          "If I didn't",
+          "Were I not"
         ],
         "ans": 1,
-        "exp": "Không dùng \"mustn't have V3\" để suy đoán phủ định → phải dùng \"can't / couldn't have seen\"."
+        "exp": "Bẫy đảo ngữ phủ định: CẤM viết tắt \"Hadn't I\" → phải viết tách \"Had I not\"."
       },
       {
         "id": "cd_041",
         "type": "mc",
-        "q": "Look at the muddy footprints by the back door; the dog ___ inside while it was raining.",
+        "q": "___ the company to relocate to Da Nang, many staff members would happily move too.",
         "opts": [
-          "must have run",
-          "should have run",
-          "can't have run",
-          "would run"
+          "Should",
+          "Had",
+          "Were",
+          "If"
         ],
-        "ans": 0,
-        "exp": "Bằng chứng rõ ràng (dấu chân bùn) → suy đoán chắc chắn: must have run."
+        "ans": 2,
+        "exp": "Đảo ngữ Loại 2 với động từ thường: Were + S + to V1."
       },
       {
         "id": "cd_042",
-        "type": "fill",
-        "q": "He (can't / steal) ___ the files — his access card was deactivated a week earlier.",
-        "hint": "Không thể nào đã làm (3 từ)",
-        "ans": [
-          "can't have stolen",
-          "cannot have stolen",
-          "couldn't have stolen"
+        "type": "mc",
+        "q": "It's high time you ___ a proper desk chair — your back will thank you!",
+        "opts": [
+          "buy",
+          "bought",
+          "will buy",
+          "have bought"
         ],
-        "exp": "can't have + V3 (steal – stole – stolen) → can't have stolen."
+        "ans": 1,
+        "exp": "Cấu trúc \"It's (high/about) time + S + V2 (Quá khứ đơn)\" → bought."
       },
       {
         "id": "cd_043",
-        "type": "fill",
-        "q": "I regret snapping at you yesterday; I (should / not / lose) ___ my temper.",
-        "hint": "Lẽ ra không nên nổi nóng (3–4 từ)",
-        "ans": [
-          "shouldn't have lost",
-          "should not have lost"
-        ],
-        "exp": "shouldn't have lost."
-      },
-      {
-        "id": "cd_044",
-        "type": "fill",
-        "q": "You (need / not / bring) ___ an umbrella — the forecast said zero rain, yet you carried it all day!",
-        "hint": "Đã mang nhưng không cần thiết",
-        "ans": [
-          "needn't have brought",
-          "need not have brought"
-        ],
-        "exp": "needn't have brought."
-      },
-      {
-        "id": "cd_045",
-        "type": "fill",
-        "q": "The streets are soaking wet; it (must / rain) ___ heavily overnight.",
-        "hint": "Chắc hẳn đã mưa",
-        "ans": [
-          "must have rained"
-        ],
-        "exp": "must have rained."
-      },
-      {
-        "id": "cd_046",
-        "type": "fill",
-        "q": "We (could / book) ___ cheaper seats if we hadn't waited until the last minute.",
-        "hint": "Đáng lẽ đã có thể đặt",
-        "ans": [
-          "could have booked"
-        ],
-        "exp": "could have booked."
-      },
-      {
-        "id": "cd_047",
         "type": "mc",
-        "q": "It's high time the company ___ its outdated payroll system.",
-        "opts": [
-          "replaces",
-          "replaced",
-          "will replace",
-          "has replaced"
-        ],
-        "ans": 1,
-        "exp": "Cấu trúc \"It's (high/about) time + S + V2 (Quá khứ đơn)\" → replaced."
-      },
-      {
-        "id": "cd_048",
-        "type": "mc",
-        "q": "I'd rather you ___ anyone about my job offer until I sign the contract.",
+        "q": "I'd rather you ___ anyone about my promotion until it's officially announced.",
         "opts": [
           "don't tell",
           "didn't tell",
@@ -7645,87 +8802,35 @@ window.KH_NP = [
         "exp": "\"S1 would rather S2 + V2\" (cho hiện tại/tương lai) → didn't tell."
       },
       {
-        "id": "cd_049",
+        "id": "cd_044",
         "type": "mc",
-        "q": "I wish my neighbors ___ playing loud music past midnight every Friday.",
+        "q": "Choose the sentence with the SAME meaning as: \"Had she not reminded me, I would have forgotten the dentist.\"",
         "opts": [
-          "stop",
-          "stopped",
-          "would stop",
-          "will stop"
-        ],
-        "ans": 2,
-        "exp": "Phàn nàn, mong muốn hành vi khó chịu của người khác thay đổi → wish + S + would + V1."
-      },
-      {
-        "id": "cd_050",
-        "type": "mc",
-        "q": "If only I ___ more attention in chemistry class — I wouldn't be struggling with this lab now.",
-        "opts": [
-          "paid",
-          "had paid",
-          "would pay",
-          "have paid"
+          "She didn't remind me, so I forgot.",
+          "She reminded me, so I didn't forget.",
+          "If she reminds me, I won't forget.",
+          "I forgot even though she reminded me."
         ],
         "ans": 1,
-        "exp": "Tiếc nuối một việc trong quá khứ → If only + S + had + V3 (had paid)."
+        "exp": "Trái với quá khứ (\"nếu cô ấy đã không nhắc\") → thực tế là cô ấy ĐÃ nhắc nên tôi không quên."
       },
       {
-        "id": "cd_051",
+        "id": "cd_045",
         "type": "mc",
-        "q": "The board recommended that every applicant ___ a portfolio prior to the interview.",
+        "q": "Supposing your flight ___ delayed overnight, where would you stay?",
         "opts": [
-          "submits",
-          "submitted",
-          "submit",
-          "is submitting"
-        ],
-        "ans": 2,
-        "exp": "Thức giả định (Subjunctive): recommend that + S + V nguyên mẫu (KHÔNG chia -s) → submit."
-      },
-      {
-        "id": "cd_052",
-        "type": "mc",
-        "q": "It is essential that the lab sample ___ contaminated during transport.",
-        "opts": [
-          "is not",
-          "not be",
-          "won't be",
-          "wasn't"
+          "is",
+          "was / were",
+          "will be",
+          "has been"
         ],
         "ans": 1,
-        "exp": "Thức giả định phủ định: It is essential that + S + NOT + V nguyên mẫu → not be."
+        "exp": "Mệnh đề chính \"would you stay\" (Loại 2) → Supposing (= If) + was/were."
       },
       {
-        "id": "cd_053",
+        "id": "cd_046",
         "type": "mc",
-        "q": "Which sentence uses natural academic HEDGING (không khẳng định cực đoan)?",
-        "opts": [
-          "Playing video games always ruins teenagers' eyesight.",
-          "Excessive gaming may contribute to eye strain in adolescents.",
-          "Every gamer suffers from severe insomnia.",
-          "Video games definitely destroy family relationships."
-        ],
-        "ans": 1,
-        "exp": "B dùng \"Excessive\" + \"may contribute to\" để diễn đạt khách quan, chính xác."
-      },
-      {
-        "id": "cd_054",
-        "type": "mc",
-        "q": "Households with solar batteries ___ less affected by peak-hour electricity tariffs.",
-        "opts": [
-          "tend to be",
-          "are tending",
-          "tend being",
-          "likely to be"
-        ],
-        "ans": 0,
-        "exp": "Cấu trúc hedging chuẩn: tend to + V1 (tend to be); nếu dùng \"likely\" phải có \"are likely to be\"."
-      },
-      {
-        "id": "cd_055",
-        "type": "mc",
-        "q": "I'd rather they ___ me about the schedule change yesterday instead of this morning.",
+        "q": "I'd rather they ___ me yesterday instead of waiting until the last minute.",
         "opts": [
           "told",
           "had told",
@@ -7733,59 +8838,694 @@ window.KH_NP = [
           "would tell"
         ],
         "ans": 1,
-        "exp": "\"would rather + S2 + had V3\" diễn đạt mong muốn trái với QUÁ KHỨ (\"yesterday\") → had told."
+        "exp": "\"would rather + S2 + had V3\" khi nói về việc trái với quá khứ (\"yesterday\") → had told."
       },
       {
-        "id": "cd_056",
+        "id": "cd_047",
         "type": "fill",
-        "q": "The doctor insisted that she (take) ___ at least ten days off work.",
-        "hint": "Thức giả định (Subjunctive) — động từ nguyên mẫu",
+        "q": "Viết lại bằng đảo ngữ: \"If they had left earlier, they would have caught the ferry.\" → ___ left earlier, they would have caught the ferry. (2 từ)",
+        "hint": "Had + chủ ngữ",
         "ans": [
-          "take",
-          "should take"
+          "Had they"
         ],
-        "exp": "insist that + S + (should) + V1 → take."
+        "exp": "Had they left earlier..."
       },
       {
-        "id": "cd_057",
+        "id": "cd_048",
         "type": "fill",
-        "q": "It's about time you (start) ___ saving for an emergency fund.",
+        "q": "Viết lại bằng đảo ngữ: \"If I hadn't set two alarms, I would have overslept.\" → ___ set two alarms, I would have overslept. (3 từ — không viết tắt)",
+        "hint": "Had + S + not",
+        "ans": [
+          "Had I not"
+        ],
+        "exp": "Had I not set..."
+      },
+      {
+        "id": "cd_049",
+        "type": "fill",
+        "q": "It's about time we (clean) ___ out the garage.",
         "hint": "It's about time + S + V2",
         "ans": [
-          "started"
+          "cleaned"
         ],
-        "exp": "It's about time + S + V2 → started."
+        "exp": "It's about time we cleaned..."
       },
       {
-        "id": "cd_058",
+        "id": "cd_050",
         "type": "fill",
-        "q": "I wish I (have) ___ enough free time to learn the cello right now.",
-        "hint": "Ước trái hiện tại (V2)",
+        "q": "___ you have any further questions, feel free to reply to this email. (Đảo ngữ Loại 1 — 1 từ)",
+        "hint": "Đảo ngữ Loại 1",
+        "ans": [
+          "Should"
+        ],
+        "exp": "Should you have..."
+      }
+    ]
+  },
+  {
+    "id": "modals",
+    "title": "Động từ khuyết thiếu (Modal Verbs)",
+    "lessons": [
+      {
+        "t": "1. Quy tắc vàng & Khả năng (Can · Could · Be able to)",
+        "tag": "Cốt lõi",
+        "html": "<p><b>Quy tắc vàng:</b> Sau mọi Modal Verb (<code>can, could, may, might, must, should, will, would</code>) luôn là <b>V1 nguyên mẫu</b> (KHÔNG <code>to</code>, KHÔNG thêm <code>-s</code>!).</p>\n        <ul>\n          <li><b><code>can</code></b> = khả năng ở hiện tại (<i>She <b>can</b> swim well</i>) · <b><code>could</code></b> = khả năng chung trong quá khứ (<i>I <b>could</b> run fast when I was ten</i>).</li>\n          <li><b>⚠️ Bẫy <code>could</code> vs. <code>was/were able to</code> (Quá khứ):</b> Khi nói về <b>1 lần cụ thể xoay xở làm được</b> (khẳng định), dùng <b><code>was/were able to</code></b> (hoặc <code>managed to</code>), KHÔNG dùng <code>could</code>!<br>\n            ✅ <i>The fire spread fast, but everyone <b>was able to</b> escape.</i> (❌ <s>everyone could escape</s>). (Phủ định <code>couldn't</code> dùng được cho cả hai!).</li>\n        </ul>"
+      },
+      {
+        "t": "2. Nghĩa vụ & Lời khuyên: Must vs. Have to · Should / Ought to / Had better",
+        "tag": "Rất hay nhầm",
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Cặp hay nhầm</th><th>Khác biệt quan trọng</th></tr></thead>\n          <tbody>\n            <tr><td><b><code>mustn't</code></b> vs.<br><b><code>don't have to</code></b></td><td>• <b><code>mustn't</code></b> = <b>CẤM</b> không được làm (<i>You <b>mustn't</b> park here.</i>)<br>• <b><code>don't have to</code></b> = <b>KHÔNG CẦN</b> làm (làm cũng được, không cũng sao: <i>You <b>don't have to</b> wear a tie.</i>)</td></tr>\n            <tr><td><b><code>should / ought to</code></b> vs.<br><b><code>had better</code></b></td><td>• <b><code>should / ought to</code></b> = khuyên nhẹ nhàng.<br>• <b><code>had better (+ not) + V1</code></b> = khuyên <b>khẩn cấp / cảnh báo</b> nếu không làm sẽ gặp rắc rối (<i>You<b>'d better</b> leave now, or you'll miss the flight.</i>)</td></tr>\n          </tbody>\n        </table>"
+      },
+      {
+        "t": "3. Xin phép lịch sự & Bẫy USED TO vs. BE USED TO",
+        "tag": "Hay sai",
+        "html": "<ul>\n          <li><b>Xin phép / Yêu cầu lịch sự:</b> <code>Could / Would you...?</code> · <code>May I...?</code> · <code>Would you mind + V-ing?</code></li>\n          <li><b>Phân biệt 2 cấu trúc cực hay nhầm:</b>\n            <ul>\n              <li><b><code>used to + V1</code></b> = đã từng làm (thói quen quá khứ, nay bỏ rồi): <i>I <b>used to live</b> in Hue.</i></li>\n              <li><b><code>be / get used to + N / V-ing</code></b> = quen / dần quen với việc gì: <i>I<b>'m used to waking</b> up at 6 AM.</i> (❌ <s>am used to wake</s>).</li>\n            </ul>\n          </li>\n        </ul>"
+      },
+      {
+        "t": "4. Suy đoán ở Hiện tại (Must be · Might be · Can't be)",
+        "tag": "Hay thi",
+        "html": "<ul>\n          <li><b><code>must + V1 / be</code></b> (chắc hẳn là — tin ~95% có bằng chứng): <i>You've been driving all day — you <b>must be</b> exhausted!</i></li>\n          <li><b><code>may / might / could + V1 / be</code></b> (có lẽ là — chưa chắc, ~50%): <i>He isn't answering; he <b>might be</b> in a meeting.</i></li>\n          <li><b><code>can't + V1 / be</code></b> (chắc chắn KHÔNG thể là — phủ định của <i>must</i>!): <i>That <b>can't be</b> Lan — she's in Japan right now!</i> (❌ <b>CẤM</b> dùng <s>That mustn't be Lan</s>!).</li>\n        </ul>"
+      },
+      {
+        "t": "5. Suy đoán & Tiếc nuối ở Quá khứ (Modal + Have + V3)",
+        "tag": "Quan trọng",
+        "html": "<table class=\"np-tbl\">\n          <thead><tr><th>Công thức</th><th>Nghĩa</th><th>Ví dụ</th></tr></thead>\n          <tbody>\n            <tr><td><code>must have + V3</code></td><td>Chắc hẳn đã</td><td><i>The road is wet — it <b>must have rained</b> last night.</i></td></tr>\n            <tr><td><code>can't / couldn't have + V3</code></td><td>Không thể nào đã</td><td><i>He <b>can't have taken</b> your keys — he wasn't here!</i></td></tr>\n            <tr><td><code>may / might / could have + V3</code></td><td>Có lẽ đã / lẽ ra có thể</td><td><i>She <b>might have left</b> her phone on the bus.</i></td></tr>\n            <tr><td><code>should (not) have + V3</code></td><td>Lẽ ra nên / không nên (tiếc)</td><td><i>I <b>should have brought</b> a jacket!</i></td></tr>\n          </tbody>\n        </table>"
+      },
+      {
+        "t": "6. Bẫy nâng cao: Needn't have V3 vs. Didn't need to V1 & Ngôn ngữ khách quan",
+        "tag": "Nâng cao",
+        "html": "<ul>\n          <li><b><code>needn't have + V3</code></b> = <b>ĐÃ làm rồi</b> nhưng hóa ra không cần thiết (<i>You <b>needn't have bought</b> milk — we still have two cartons!</i>).</li>\n          <li><b><code>didn't need to + V1</code></b> = không cần thiết nên (thường) <b>đã không làm</b> (<i>It was free, so I <b>didn't need to pay</b>.</i>).</li>\n          <li><b>Nói giảm nhẹ / khách quan (Hedging):</b> dùng <code>may, might, could, tend to, be likely to</code> thay vì khẳng định tuyệt đối (<i>Drinking coffee late <b>may</b> affect your sleep.</i>).</li>\n        </ul>"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "md_001",
+        "type": "mc",
+        "q": "You ___ bring any food to the party — I've already cooked plenty for everyone!",
+        "opts": [
+          "mustn't",
+          "don't have to",
+          "can't",
+          "shouldn't"
+        ],
+        "ans": 1,
+        "exp": "\"không cần phải mang (mang cũng được, không cũng sao)\" → don't have to (KHÔNG dùng mustn't = cấm)."
+      },
+      {
+        "id": "md_002",
+        "type": "mc",
+        "q": "Visitors ___ feed the animals at the zoo; it is strictly forbidden.",
+        "opts": [
+          "don't have to",
+          "mustn't",
+          "needn't",
+          "doesn't have to"
+        ],
+        "ans": 1,
+        "exp": "Cấm tuyệt đối (\"strictly forbidden\") → mustn't."
+      },
+      {
+        "id": "md_003",
+        "type": "mc",
+        "q": "You ___ hurry up, or we will miss the last ferry back to the mainland!",
+        "opts": [
+          "had better",
+          "had better to",
+          "ought",
+          "would better"
+        ],
+        "ans": 0,
+        "exp": "Cảnh báo khẩn cấp: had better + V1 (KHÔNG có \"to\")."
+      },
+      {
+        "id": "md_004",
+        "type": "mc",
+        "q": "She ___ speak three languages fluently, including French and Japanese.",
+        "opts": [
+          "cans",
+          "can",
+          "can to",
+          "is can"
+        ],
+        "ans": 1,
+        "exp": "Modal verb không thêm -s và đi thẳng với V1 → can speak."
+      },
+      {
+        "id": "md_005",
+        "type": "mc",
+        "q": "Excuse me, ___ I open the window a little? It's quite stuffy in here.",
+        "opts": [
+          "Will",
+          "May",
+          "Must",
+          "Have"
+        ],
+        "ans": 1,
+        "exp": "Xin phép lịch sự → May I / Could I...?"
+      },
+      {
+        "id": "md_006",
+        "type": "mc",
+        "q": "You look really pale — you ___ see a doctor just to be safe.",
+        "opts": [
+          "should",
+          "mustn't",
+          "have",
+          "ought"
+        ],
+        "ans": 0,
+        "exp": "Đưa lời khuyên nhẹ nhàng → should + V1 (nếu dùng \"ought\" phải có \"to\")."
+      },
+      {
+        "id": "md_007",
+        "type": "mc",
+        "q": "When I was a teenager, I ___ stay up until 2 AM without feeling tired.",
+        "opts": [
+          "can",
+          "could",
+          "must",
+          "should"
+        ],
+        "ans": 1,
+        "exp": "Khả năng chung trong quá khứ → could."
+      },
+      {
+        "id": "md_008",
+        "type": "mc",
+        "q": "Would you mind ___ the volume down a bit? I'm on a phone call.",
+        "opts": [
+          "turn",
+          "to turn",
+          "turning",
+          "turned"
+        ],
+        "ans": 2,
+        "exp": "Cấu trúc lịch sự: Would you mind + V-ing → turning."
+      },
+      {
+        "id": "md_009",
+        "type": "mc",
+        "q": "You'd better ___ forget your passport when we leave for the airport!",
+        "opts": [
+          "not to",
+          "not",
+          "don't",
+          "no"
+        ],
+        "ans": 1,
+        "exp": "Phủ định của \"had better\": had better NOT + V1 → You'd better not forget."
+      },
+      {
+        "id": "md_010",
+        "type": "mc",
+        "q": "Tomorrow is a public holiday, so we ___ wake up at 6 AM.",
+        "opts": [
+          "mustn't",
+          "don't have to",
+          "can't",
+          "had better not"
+        ],
+        "ans": 1,
+        "exp": "Ngày lễ nên không cần dậy sớm → don't have to."
+      },
+      {
+        "id": "md_011",
+        "type": "mc",
+        "q": "You ___ wear a helmet whenever you ride a motorbike in Vietnam — it's the law.",
+        "opts": [
+          "might",
+          "have to",
+          "could",
+          "would"
+        ],
+        "ans": 1,
+        "exp": "Nghĩa vụ bắt buộc theo luật pháp bên ngoài → have to / must."
+      },
+      {
+        "id": "md_012",
+        "type": "mc",
+        "q": "He ___ be at home right now — his lights are on and his bike is parked outside.",
+        "opts": [
+          "can't",
+          "must",
+          "shouldn't",
+          "needn't"
+        ],
+        "ans": 1,
+        "exp": "Suy đoán chắc chắn ở hiện tại dựa trên bằng chứng → must be."
+      },
+      {
+        "id": "md_013",
+        "type": "fill",
+        "q": "You (must / not) ___ touch those electrical wires — it's extremely dangerous!",
+        "hint": "Cấm làm gì",
+        "ans": [
+          "mustn't",
+          "must not"
+        ],
+        "exp": "mustn't."
+      },
+      {
+        "id": "cd_md_014",
+        "type": "fill",
+        "q": "Admission to the gallery is free on Sundays, so you (not / have) ___ to pay.",
+        "hint": "Không cần phải (Hiện tại đơn)",
+        "ans": [
+          "don't have",
+          "do not have"
+        ],
+        "exp": "don't have to pay."
+      },
+      {
+        "id": "md_015",
+        "type": "fill",
+        "q": "We'd better (leave) ___ now before the evening rush hour starts.",
+        "hint": "Sau \"had better\" dùng V1 không \"to\"",
+        "ans": [
+          "leave"
+        ],
+        "exp": "had better + V1 → leave."
+      },
+      {
+        "id": "md_016",
+        "type": "fill",
+        "q": "That (can / not) ___ be the right bill — we only ordered two coffees, not ten!",
+        "hint": "Suy đoán phủ định chắc chắn ở hiện tại",
+        "ans": [
+          "can't",
+          "cannot"
+        ],
+        "exp": "can't be (KHÔNG dùng mustn't be)."
+      },
+      {
+        "id": "md_017",
+        "type": "fill",
+        "q": "She ought (check) ___ the tire pressure before driving up the mountain.",
+        "hint": "ought + ___ + V1",
+        "ans": [
+          "to check"
+        ],
+        "exp": "ought to + V1 → to check."
+      },
+      {
+        "id": "md_018",
+        "type": "fill",
+        "q": "Would you mind (close) ___ the curtain? The sun is shining right on my screen.",
+        "hint": "Would you mind + V-ing",
+        "ans": [
+          "closing"
+        ],
+        "exp": "closing."
+      },
+      {
+        "id": "md_019",
+        "type": "mc",
+        "q": "At first I hated waking up at 5:30 AM, but now I'm completely used to ___ early.",
+        "opts": [
+          "get up",
+          "getting up",
+          "got up",
+          "have got up"
+        ],
+        "ans": 1,
+        "exp": "\"be used to + V-ing\" (quen với việc gì) → getting up."
+      },
+      {
+        "id": "md_020",
+        "type": "mc",
+        "q": "My grandfather ___ walk five kilometers to school every morning when he was a boy.",
+        "opts": [
+          "is used to",
+          "used to",
+          "was used to",
+          "uses to"
+        ],
+        "ans": 1,
+        "exp": "Thói quen trong quá khứ (không còn nữa) → used to + V1."
+      },
+      {
+        "id": "md_021",
+        "type": "mc",
+        "q": "The traffic was terrible, yet we ___ reach the airport ten minutes before boarding closed.",
+        "opts": [
+          "could",
+          "were able to",
+          "can",
+          "might"
+        ],
+        "ans": 1,
+        "exp": "1 lần cụ thể xoay xở làm được trong quá khứ (khẳng định) → dùng \"were able to\" (KHÔNG dùng \"could\")."
+      },
+      {
+        "id": "md_022",
+        "type": "mc",
+        "q": "Look at all the puddles on the street — it ___ heavily overnight.",
+        "opts": [
+          "must rain",
+          "must have rained",
+          "should have rained",
+          "can't have rained"
+        ],
+        "ans": 1,
+        "exp": "Suy đoán chắc chắn về việc đã xảy ra trong quá khứ → must have rained."
+      },
+      {
+        "id": "md_023",
+        "type": "mc",
+        "q": "Tom ___ broken the vase — he was in Da Nang with his family all weekend!",
+        "opts": [
+          "mustn't have",
+          "can't have",
+          "shouldn't have",
+          "needn't have"
+        ],
+        "ans": 1,
+        "exp": "Suy đoán phủ định chắc chắn ở quá khứ (\"không thể nào đã\") → can't / couldn't have V3 (KHÔNG dùng mustn't have)."
+      },
+      {
+        "id": "md_024",
+        "type": "mc",
+        "q": "I'm freezing! I ___ a warmer jacket before leaving the apartment.",
+        "opts": [
+          "must have worn",
+          "should have worn",
+          "can't have worn",
+          "might wear"
+        ],
+        "ans": 1,
+        "exp": "Tiếc nuối vì lẽ ra nên làm trong quá khứ → should have worn."
+      },
+      {
+        "id": "md_025",
+        "type": "mc",
+        "q": "Why isn't Linh answering her phone? — She ___ it on silent during her piano lesson.",
+        "opts": [
+          "must leave",
+          "might have left",
+          "should have left",
+          "can't have left"
+        ],
+        "ans": 1,
+        "exp": "Suy đoán khả năng có thể đã xảy ra (~50%) → might / may / could have left."
+      },
+      {
+        "id": "md_026",
+        "type": "mc",
+        "q": "You ___ him about the surprise party — now he knows everything!",
+        "opts": [
+          "mustn't have told",
+          "shouldn't have told",
+          "needn't have told",
+          "couldn't have told"
+        ],
+        "ans": 1,
+        "exp": "Trách móc vì lẽ ra không nên làm trong quá khứ → shouldn't have told."
+      },
+      {
+        "id": "md_027",
+        "type": "mc",
+        "q": "That ___ be Nam across the street — he's much taller than that guy.",
+        "opts": [
+          "mustn't",
+          "can't",
+          "needn't",
+          "shouldn't"
+        ],
+        "ans": 1,
+        "exp": "Suy đoán phủ định chắc chắn ở hiện tại → can't be."
+      },
+      {
+        "id": "md_028",
+        "type": "mc",
+        "q": "She took a few weeks to ___ driving on the left side of the road in London.",
+        "opts": [
+          "used to",
+          "get used to",
+          "be use to",
+          "use to"
+        ],
+        "ans": 1,
+        "exp": "\"get used to + V-ing\" = dần quen với việc gì."
+      },
+      {
+        "id": "md_029",
+        "type": "mc",
+        "q": "Even though the puzzle was tough, I ___ solve it before the timer ran out.",
+        "opts": [
+          "could",
+          "managed to",
+          "can",
+          "must"
+        ],
+        "ans": 1,
+        "exp": "1 thành công cụ thể trong quá khứ → managed to / was able to."
+      },
+      {
+        "id": "md_030",
+        "type": "mc",
+        "q": "We ___ take the bus yesterday because my car wouldn't start.",
+        "opts": [
+          "must",
+          "had to",
+          "have to",
+          "musted"
+        ],
+        "ans": 1,
+        "exp": "\"must\" không có dạng quá khứ → bắt buộc dùng \"had to\"."
+      },
+      {
+        "id": "md_031",
+        "type": "fill",
+        "q": "She isn't used to (drink) ___ black coffee without sugar.",
+        "hint": "be used to + V-ing",
+        "ans": [
+          "drinking"
+        ],
+        "exp": "be used to drinking."
+      },
+      {
+        "id": "md_032",
+        "type": "fill",
+        "q": "I regret snapping at my brother; I (should / not / shout) ___ at him.",
+        "hint": "Lẽ ra không nên (quá khứ)",
+        "ans": [
+          "shouldn't have shouted",
+          "should not have shouted"
+        ],
+        "exp": "shouldn't have shouted."
+      },
+      {
+        "id": "md_033",
+        "type": "fill",
+        "q": "The kitchen smells of fresh bread — Mom (must / bake) ___ early this morning!",
+        "hint": "Chắc hẳn đã nướng (quá khứ)",
+        "ans": [
+          "must have baked"
+        ],
+        "exp": "must have baked."
+      },
+      {
+        "id": "md_034",
+        "type": "fill",
+        "q": "He (can't / forget) ___ the meeting — I texted him five minutes ago!",
+        "hint": "Không thể nào đã quên (V3 của forget)",
+        "ans": [
+          "can't have forgotten",
+          "cannot have forgotten",
+          "couldn't have forgotten"
+        ],
+        "exp": "can't have forgotten."
+      },
+      {
+        "id": "md_035",
+        "type": "fill",
+        "q": "Because the elevator broke down, we (have) ___ to walk up eight flights of stairs yesterday.",
+        "hint": "Quá khứ của \"must / have to\"",
         "ans": [
           "had"
         ],
-        "exp": "wish + V2 → had."
+        "exp": "had to."
       },
       {
-        "id": "cd_059",
+        "id": "md_036",
         "type": "fill",
-        "q": "Remote workers are (like) ___ to report higher job satisfaction when given autonomy.",
-        "hint": "Tính từ hedging: be ___ to V1",
+        "q": "Wait — where are my keys? I (might / leave) ___ them in the café.",
+        "hint": "Có lẽ đã để quên (might have + V3)",
+        "ans": [
+          "might have left"
+        ],
+        "exp": "might have left."
+      },
+      {
+        "id": "md_037",
+        "type": "mc",
+        "q": "You ___ all these bottled drinks — the hotel provides unlimited free water!",
+        "opts": [
+          "didn't need to buy",
+          "needn't have bought",
+          "mustn't have bought",
+          "couldn't have bought"
+        ],
+        "ans": 1,
+        "exp": "Đã mua rồi nhưng hóa ra không cần thiết → needn't have bought."
+      },
+      {
+        "id": "md_038",
+        "type": "mc",
+        "q": "My friend gave me a ride to the airport, so I ___ for a taxi.",
+        "opts": [
+          "needn't have paid",
+          "didn't need to pay",
+          "mustn't have paid",
+          "shouldn't have paid"
+        ],
+        "ans": 1,
+        "exp": "Không cần trả tiền nên ĐÃ KHÔNG trả → didn't need to pay."
+      },
+      {
+        "id": "md_039",
+        "type": "mc",
+        "q": "He ___ easily won the chess match, but he made a careless mistake at the very end.",
+        "opts": [
+          "must have",
+          "could have",
+          "should have",
+          "would"
+        ],
+        "ans": 1,
+        "exp": "Đáng lẽ có khả năng thắng nhưng thực tế đã không thắng → could have + V3."
+      },
+      {
+        "id": "md_040",
+        "type": "mc",
+        "q": "What does \"She needn't have printed the boarding pass\" mean?",
+        "opts": [
+          "She didn't print it because she knew it wasn't needed.",
+          "She printed it, even though it turned out to be unnecessary.",
+          "She was not allowed to print it.",
+          "She forgot to print it."
+        ],
+        "ans": 1,
+        "exp": "needn't have V3 = đã làm nhưng hóa ra không cần."
+      },
+      {
+        "id": "md_041",
+        "type": "mc",
+        "q": "Which sentence is grammatically WRONG?",
+        "opts": [
+          "They mustn't have seen the detour sign.",
+          "They can't have seen the detour sign.",
+          "She might have taken the earlier ferry.",
+          "You shouldn't have stayed up so late."
+        ],
+        "ans": 0,
+        "exp": "KHÔNG dùng \"mustn't have V3\" để suy đoán phủ định → phải dùng \"can't / couldn't have V3\"."
+      },
+      {
+        "id": "md_042",
+        "type": "mc",
+        "q": "You ___ have been terrified when the lights went out in the elevator!",
+        "opts": [
+          "can",
+          "must",
+          "should",
+          "had to"
+        ],
+        "ans": 1,
+        "exp": "Cảm thông / suy đoán chắc chắn về cảm xúc quá khứ → must have been."
+      },
+      {
+        "id": "md_043",
+        "type": "mc",
+        "q": "People who drink coffee after 6 PM ___ have trouble falling asleep.",
+        "opts": [
+          "tend to",
+          "are tending",
+          "likely to",
+          "must to"
+        ],
+        "ans": 0,
+        "exp": "Cấu trúc nói khách quan (hedging): tend to + V1."
+      },
+      {
+        "id": "md_044",
+        "type": "mc",
+        "q": "Which sentence expresses a balanced, objective idea (không khẳng định quá cực đoan)?",
+        "opts": [
+          "Social media always ruins teenagers' friendships.",
+          "Excessive screen time may affect sleep quality in teenagers.",
+          "Every teenager is addicted to short videos.",
+          "Phones definitely destroy family dinners."
+        ],
+        "ans": 1,
+        "exp": "B dùng \"Excessive\" và modal \"may\" để nhận định khách quan, chuẩn xác."
+      },
+      {
+        "id": "md_045",
+        "type": "mc",
+        "q": "She ___ have been waiting long — her coffee is still piping hot.",
+        "opts": [
+          "mustn't",
+          "can't",
+          "needn't",
+          "shouldn't"
+        ],
+        "ans": 1,
+        "exp": "Suy đoán phủ định tiếp diễn quá khứ (\"không thể nào đã chờ lâu\") → can't have been waiting."
+      },
+      {
+        "id": "md_046",
+        "type": "mc",
+        "q": "Find the ERROR: \"He must went home early because his coat isn't on the rack.\"",
+        "opts": [
+          "He must",
+          "went",
+          "early because",
+          "isn't on the rack"
+        ],
+        "ans": 1,
+        "exp": "Suy đoán quá khứ phải dùng \"must have gone\" (không bao giờ viết \"must + V2\")."
+      },
+      {
+        "id": "md_047",
+        "type": "fill",
+        "q": "You (need / not / rush) ___ to the station — the train was delayed by an hour anyway!",
+        "hint": "Đã vội nhưng hóa ra không cần (needn't have + V3)",
+        "ans": [
+          "needn't have rushed",
+          "need not have rushed"
+        ],
+        "exp": "needn't have rushed."
+      },
+      {
+        "id": "md_048",
+        "type": "fill",
+        "q": "Sửa lỗi: \"I am used to wake up early for yoga.\" → gõ dạng đúng của động từ \"wake\":",
+        "hint": "be used to + V-ing",
+        "ans": [
+          "waking"
+        ],
+        "exp": "be used to waking up."
+      },
+      {
+        "id": "md_049",
+        "type": "fill",
+        "q": "We (could / save) ___ a lot of money if we had booked the flights in April.",
+        "hint": "Đáng lẽ đã có thể tiết kiệm (could have + V3)",
+        "ans": [
+          "could have saved"
+        ],
+        "exp": "could have saved."
+      },
+      {
+        "id": "md_050",
+        "type": "fill",
+        "q": "Students who review notes weekly are (like) ___ to retain information much longer.",
+        "hint": "be ___ to + V1",
         "ans": [
           "likely"
         ],
         "exp": "be likely to + V1."
-      },
-      {
-        "id": "cd_060",
-        "type": "fill",
-        "q": "I'd rather you (not / smoke) ___ near the open window.",
-        "hint": "would rather + S2 + Quá khứ đơn phủ định",
-        "ans": [
-          "didn't smoke",
-          "did not smoke"
-        ],
-        "exp": "would rather + S2 + didn't + V1."
       }
     ]
   }

@@ -191,6 +191,8 @@ dialog .tick[aria-pressed=true]{background:var(--gpale);color:var(--ink);border-
 .np-fb{margin-top:10px;padding:9px 12px;border-radius:12px;font-size:14px;line-height:1.45;background:var(--panel)}
 .np-fb.ok{background:color-mix(in srgb,var(--ok) 14%,var(--card));border:1.5px solid var(--ok)}
 .np-fb.no{background:var(--tpale);border:1.5px solid var(--t)}
+.np-ref{display:inline-flex;align-items:center;gap:4px;margin-top:7px;padding:3px 10px;border-radius:999px;border:1.5px solid var(--rule);background:var(--card);color:var(--n);font-size:12.5px;font-weight:700;min-height:28px;line-height:1.2}
+.np-ref:hover{border-color:var(--n);background:var(--npale)}
 .np-inp{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
 .np-inp input{flex:1 1 220px;min-height:42px;padding:8px 12px;font-size:15px}
 .np-chk{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 12px;font-size:13.5px}
@@ -514,7 +516,7 @@ function loadIv(){
 function loadNp(){
   if(window.KH_NP||KT.npWait) return;
   KT.npWait=true;
-  const s=document.createElement('script'); s.src='cong-cu/ngu-phap.js?v=4';
+  const s=document.createElement('script'); s.src='cong-cu/ngu-phap.js?v=5';
   s.onload=()=>{ KT.npWait=false; if(view==='kien-thuc'&&KT.tab==='np') vKT() };
   s.onerror=()=>{ KT.npWait=false; s.remove(); if(view==='kien-thuc'&&KT.tab==='np') put('kt-body',`<div class="band"><div class="w"><p>Chưa tải được bài ngữ pháp. Bạn kiểm tra mạng rồi thử lại nhé.</p><button class="btn" data-act="npretry">Thử lại</button></div></div>`) };
   document.head.append(s);
@@ -554,10 +556,10 @@ function ivExercises(){
   return ivCache=out;
 }
 function npPool(scope){
-  const list=window.KH_NP||[], ivEx=ivExercises();
+  const list=window.KH_NP||[], ivEx=ivExercises().map(e=>({...e,_u:'iv'}));
   if(scope==='iv') return ivEx;
   const units=scope==='all'?list:list.filter(u=>u.id===scope);
-  const base=units.flatMap(u=>(u.exercises||[]).filter(e=>e.type==='mc'||e.type==='fill'));
+  const base=units.flatMap(u=>(u.exercises||[]).filter(e=>e.type==='mc'||e.type==='fill').map(e=>({...e,_u:u.id})));
   return scope==='all'?[...base,...ivEx]:base;
 }
 function npBuildQuiz(){
@@ -583,20 +585,37 @@ function npName(id){
   if(id==='iv') return '86 Động từ bất quy tắc (V1–V3)';
   return (window.KH_NP||[]).find(x=>x.id===id)?.title||'Ngữ pháp';
 }
+function npShort(id){
+  if(id==='iv') return '86 Động từ bất quy tắc';
+  return npName(id).replace(/\s*\([^)]*\)\s*$/,'');
+}
+function npRefDlg(id){
+  $('dlg').classList.add('wide');
+  const head=`<div class="head"><h2 id="dlgt" style="font-size:18px;line-height:1.3">${esc(npName(id))}</h2><button class="btn" data-act="shut">Đóng</button></div>`;
+  if(id==='iv'){
+    const list=window.KH_IV||[];
+    const rows=list.map(r=>`<tr><td class="iv-v1">${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td class="iv-vi">${esc(r[3])}</td></tr>`).join('');
+    dlg(`${head}<table class="iv-tbl" style="margin-top:8px"><thead><tr><th>V1</th><th>V2</th><th>V3</th><th>Nghĩa</th></tr></thead><tbody>${rows}</tbody></table>`);
+    return;
+  }
+  const u=(window.KH_NP||[]).find(x=>x.id===id); if(!u) return;
+  dlg(`${head}<div style="margin-top:6px">${u.lessons.map((l,i)=>`<details class="np-sec"${i===0?' open':''}><summary><span>${esc(l.t)}</span><span class="chip">${esc(l.tag)}</span></summary><div>${l.html}</div></details>`).join('')}</div>`);
+}
 function npCard(e,idx,sub){
   const val=NPQ.ans[idx], ok=sub?npIsOk(e,val):false;
+  const ref=sub&&e._u?`<div><button class="np-ref" data-act="npref" data-k="${esc(e._u)}">📖 Tra cứu: ${esc(npShort(e._u))}</button></div>`:'';
   if(e.type==='mc'){
     return `<article class="np-q${sub?(ok?' ok':' no'):''}"><div class="np-qt">${idx+1}. ${esc(e.q)}</div>
     <div class="np-opts">${e.opts.map((o,oi)=>{
       const cls=sub?(oi===e.ans?' ok':oi===val?' no':''):(oi===val?' sel':'');
       return `<button class="np-opt${cls}" data-act="npmc" data-i="${idx}" data-k="${oi}"${sub?' disabled':''}>${String.fromCharCode(65+oi)}. ${esc(o)}</button>`;
     }).join('')}</div>
-    ${sub?`<div class="np-fb ${ok?'ok':'no'}"><b>${ok?'✅ Đúng!':'❌ Sai.'}</b> ${esc(e.exp)}</div>`:''}</article>`;
+    ${sub?`<div class="np-fb ${ok?'ok':'no'}"><b>${ok?'✅ Đúng!':'❌ Sai.'}</b> ${esc(e.exp)}${ref}</div>`:''}</article>`;
   }
   return `<article class="np-q${sub?(ok?' ok':' no'):''}"><div class="np-qt">${idx+1}. ${esc(e.q)}</div>
   ${e.hint?`<p class="soft sm">💡 ${esc(e.hint)}</p>`:''}
   <div class="np-inp"><input id="npi-${idx}" data-npi="${idx}" value="${esc(val??'')}" placeholder="Gõ 1–3 từ…" autocomplete="off"${sub?' disabled':''}></div>
-  ${sub?`<div class="np-fb ${ok?'ok':'no'}"><b>${ok?'✅ Đúng!':'❌ Đáp án: '+esc(e.ans[0])}</b> · ${esc(e.exp)}</div>`:''}</article>`;
+  ${sub?`<div class="np-fb ${ok?'ok':'no'}"><b>${ok?'✅ Đúng!':'❌ Đáp án: '+esc(e.ans[0])}</b> · ${esc(e.exp)}${ref}</div>`:''}</article>`;
 }
 function npRender(){
   const units=window.KH_NP||[], lastMap=doc('np').last||{};
@@ -733,6 +752,7 @@ const ACT={
   npgo(b){NPQ.idx=+b.dataset.i||0;vKT()},
   npstep(b){NPQ.idx=Math.max(0,Math.min(NPQ.items.length-1,NPQ.idx+(+b.dataset.k||0)));vKT()},
   nprev(b){NPQ.rev=b.dataset.k;vKT()},
+  npref(b){npRefDlg(b.dataset.k)},
   npmc(b){if(NPQ.submitted) return; NPQ.ans[+b.dataset.i]=+b.dataset.k; vKT()},
   npsubmit(){if(NPQ.submitted) return; NPQ.submitted=true; const ok=NPQ.items.filter((e,i)=>npIsOk(e,NPQ.ans[i])).length; NPQ.rev=ok<NPQ.items.length?'wrong':'all'; const prev=doc('np'); patch('np',{ok:(prev.ok||0)+ok,last:{...(prev.last||{}),[NPQ.scope]:`${ok}/${NPQ.items.length}`}},true); vKT(); scrollTo(0,0)},
   ivf(b){IV.f=b.dataset.k;vKT()}, ivhide(){IV.hide=!IV.hide;vKT()}, ivrev(b){b.closest('tr')?.classList.toggle('rev')}, ivsay(b){ivSay(b.dataset.say)}, ivstar(b){const k=b.dataset.k,on=!doc('iv')[k];patch('iv',{[k]:on?1:null},true);vKT()},
