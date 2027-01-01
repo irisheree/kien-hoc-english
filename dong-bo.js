@@ -108,7 +108,7 @@
   hop.className = 'dong-bo';
   hop.id = 'dongBo';
   hop.innerHTML = '<button type="button" class="db-nut" title="Đồng bộ tiến độ" aria-label="Đồng bộ tiến độ">☁️</button><div class="db-hop" id="dbHop"></div>';
-  var navW = document.querySelector('nav .w');
+  var navW = document.querySelector('#headActs') || document.querySelector('nav .w');
   if (navW) navW.appendChild(hop);
 
   function veNut() {

@@ -31,9 +31,13 @@ a{color:var(--n);font-weight:600}
 :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .w{max-width:1120px;margin:0 auto;padding-inline:max(16px,4vw)}
 .soft{color:var(--soft)}.sm{font-size:14px}
-nav{position:sticky;top:0;z-index:9;background:var(--card);border-bottom:2px solid var(--rule)}
-nav .w{display:flex;align-items:center;gap:8px;padding-block:0}
-nav h1{font-size:20px;font-weight:800;margin-right:auto;white-space:nowrap}
+.app-head{position:sticky;top:0;z-index:12;background:var(--card);border-bottom:2px solid var(--rule)}
+.app-head .w{display:flex;align-items:center;gap:8px;min-height:52px}
+.brand{display:flex;align-items:center;gap:8px;font-size:19px;font-weight:800;margin-right:auto;white-space:nowrap}
+.brand img{border-radius:8px;flex:none}
+.head-acts{display:flex;align-items:center;gap:6px;flex:none}
+.hd-ic,.dong-bo .db-nut{flex:none;width:40px;height:40px;min-height:40px;padding:0;border:2px solid var(--rule);border-radius:50%;background:var(--panel);font-size:17px;display:grid;place-items:center;position:relative}
+nav{display:flex;align-items:center;gap:2px}
 nav button{min-height:52px;border:0;border-bottom:4px solid transparent;background:none;padding:4px 12px;font:700 17px/1.2 "Baloo 2",sans-serif;color:var(--soft);white-space:nowrap}
 nav button[aria-current=page]{color:var(--ink);border-color:var(--gold)}
 .tick{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;margin-top:12px;padding:10px 16px;border:2px solid var(--rule);border-radius:18px;background:none;color:inherit;text-align:left}
@@ -202,10 +206,9 @@ nav .ni{display:none}
 #toast{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:20;display:flex;gap:12px;align-items:center;width:max-content;max-width:calc(100vw - 24px);background:#241c15;color:#fff;border-radius:16px;padding:10px 16px;font-weight:500}
 #toast button{border:0;background:none;color:#ffd27a;font-weight:700;min-height:44px;padding:4px 8px}
 footer{padding-block:24px 40px;font-size:14px;color:var(--soft);border-top:2px solid var(--rule)}
-.dong-bo{position:relative;flex:none;margin-left:4px}
-nav .dong-bo .db-nut{flex:none;width:42px;min-height:42px;padding:0;border:2px solid var(--rule);border-radius:50%;background:var(--panel);font-size:18px;display:grid;place-items:center;position:relative}
-nav .dong-bo .db-nut.chua{opacity:.65}
-nav .dong-bo .db-nut.doi::after{content:"";position:absolute;right:2px;top:2px;width:9px;height:9px;border-radius:50%;background:var(--t);border:2px solid var(--card)}
+.dong-bo{position:relative;flex:none}
+.dong-bo .db-nut.chua{opacity:.65}
+.dong-bo .db-nut.doi::after{content:"";position:absolute;right:2px;top:2px;width:9px;height:9px;border-radius:50%;background:var(--t);border:2px solid var(--card)}
 .db-hop{display:none;position:absolute;right:0;top:calc(100% + 8px);z-index:30;width:min(330px,calc(100vw - 24px));background:var(--card);border:2px solid var(--rule);border-radius:20px;padding:16px;box-shadow:0 12px 28px rgba(0,0,0,.18);text-align:left}
 .dong-bo.mo .db-hop{display:block}
 .db-hop>b{display:block;font-size:15px;color:var(--n);margin-bottom:6px}
@@ -220,15 +223,13 @@ nav .dong-bo .db-nut.doi::after{content:"";position:absolute;right:2px;top:2px;w
 @media(max-width:940px){.lt{grid-template-columns:minmax(0,1fr)}.chs{display:flex;overflow-x:auto;padding-bottom:4px}.chs button{flex:none;max-width:230px}}
 @media(max-width:760px){
   body{padding-bottom:calc(68px + env(safe-area-inset-bottom,0px))}
-  nav{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:25;border-bottom:0;border-top:2px solid var(--rule);padding-bottom:env(safe-area-inset-bottom,0px);box-shadow:0 -4px 16px rgba(0,0,0,.06)}
-  nav .w{padding-inline:6px;gap:2px}
-  nav h1{display:none}
+  .app-head .w{padding-inline:12px;min-height:48px}
+  .brand{font-size:17px}
+  .hd-ic,.dong-bo .db-nut{width:36px;height:36px;min-height:36px;font-size:16px}
+  nav{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:25;background:var(--card);border-top:2px solid var(--rule);padding:0 6px env(safe-area-inset-bottom,0px);gap:2px;box-shadow:0 -4px 16px rgba(0,0,0,.06)}
   nav button[data-go]{flex:1 1 0;min-height:56px;border-bottom:0;border-top:3px solid transparent;padding:5px 2px 6px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:11.5px;line-height:1.15}
   nav button[aria-current=page]{border-top-color:var(--gold);color:var(--ink)}
   nav .ni{display:block;font-style:normal;font-size:18px;line-height:1}
-  nav .dong-bo{margin-left:2px}
-  nav .dong-bo .db-nut{width:38px;min-height:38px;font-size:16px}
-  .db-hop{top:auto;bottom:calc(100% + 10px)}
   #toast{bottom:calc(74px + env(safe-area-inset-bottom,0px))}
   footer{padding-block:18px 24px}
   .band{padding-block:16px 24px}
@@ -243,10 +244,11 @@ nav .dong-bo .db-nut.doi::after{content:"";position:absolute;right:2px;top:2px;w
 </head>
 <body>
 <script src="/kien-hoc-tap/kht-nav.js?v=5"></script>
-<nav aria-label="Các phần"><div class="w">
-<h1 style="display:flex;align-items:center;gap:8px"><img src="/kien-hoc-tap/logo-kien.png" alt="" width="28" height="28" style="border-radius:8px;flex:none">Kiến Học Tập · Anh</h1>
-<button data-go="hom-nay"><i class="ni" aria-hidden="true">☀️</i>Hôm nay</button><button data-go="lo-trinh"><i class="ni" aria-hidden="true">🗺️</i>Lộ trình</button><button data-go="kien-thuc"><i class="ni" aria-hidden="true">📘</i>Kiến thức</button><button data-go="luyen-noi"><i class="ni" aria-hidden="true">🎙️</i>Luyện nói</button>
-</div></nav>
+<header class="app-head"><div class="w">
+<h1 class="brand"><img src="/kien-hoc-tap/logo-kien.png" alt="" width="28" height="28">Kiến Học Tập · Anh</h1>
+<nav aria-label="Các phần"><button data-go="hom-nay"><i class="ni" aria-hidden="true">☀️</i>Hôm nay</button><button data-go="lo-trinh"><i class="ni" aria-hidden="true">🗺️</i>Lộ trình</button><button data-go="kien-thuc"><i class="ni" aria-hidden="true">📘</i>Kiến thức</button><button data-go="luyen-noi"><i class="ni" aria-hidden="true">🎙️</i>Luyện nói</button></nav>
+<div class="head-acts" id="headActs"><button type="button" class="hd-ic" id="btnTheme" title="Đổi giao diện Sáng / Tối" aria-label="Đổi giao diện Sáng / Tối">☀️</button></div>
+</div></header>
 <main>
 <section id="v-hom-nay"><p class="w band soft">Đang mở kế hoạch…</p></section>
 <section id="v-lo-trinh" hidden></section>
@@ -516,7 +518,7 @@ function loadIv(){
 function loadNp(){
   if(window.KH_NP||KT.npWait) return;
   KT.npWait=true;
-  const s=document.createElement('script'); s.src='cong-cu/ngu-phap.js?v=5';
+  const s=document.createElement('script'); s.src='cong-cu/ngu-phap.js?v=6';
   s.onload=()=>{ KT.npWait=false; if(view==='kien-thuc'&&KT.tab==='np') vKT() };
   s.onerror=()=>{ KT.npWait=false; s.remove(); if(view==='kien-thuc'&&KT.tab==='np') put('kt-body',`<div class="band"><div class="w"><p>Chưa tải được bài ngữ pháp. Bạn kiểm tra mạng rồi thử lại nhé.</p><button class="btn" data-act="npretry">Thử lại</button></div></div>`) };
   document.head.append(s);
@@ -776,10 +778,13 @@ $('dlg').addEventListener('close',()=>{open1=null;render()});
 addEventListener('hashchange',()=>go(location.hash.slice(1)));
 let last=today(); document.addEventListener('visibilitychange',()=>{ if(!document.hidden&&last!==today()){last=today();render()} });
 
+const syncThemeBtn=()=>{ const b=$('btnTheme'); if(!b) return; const dk=(document.documentElement.dataset.theme==='dark'); b.textContent=dk?'🌙':'☀️' };
+$('btnTheme')?.addEventListener('click',()=>{ if(window.KHT_THEME?.toggle) window.KHT_THEME.toggle(); else { const dk=document.documentElement.dataset.theme==='dark'; document.documentElement.dataset.theme=dk?'light':'dark' } syncThemeBtn() });
+addEventListener('kht-theme-change',syncThemeBtn); syncThemeBtn();
 go(location.hash.slice(1));
 }
 </script>
 <script src="cau-hinh.js"></script>
-<script src="dong-bo.js?v=2"></script>
+<script src="dong-bo.js?v=3"></script>
 </body>
 </html>

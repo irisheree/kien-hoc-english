@@ -1117,7 +1117,7 @@ window.KH_NP = [
       {
         "id": "art_037",
         "type": "fill",
-        "q": "He has very (few / a few) ___ patience left after waiting in line for two hours? (chọn từ đúng: little / few)",
+        "q": "He has very (little / few) ___ patience left after waiting in line for two hours.",
         "hint": "\"patience\" không đếm được + nghĩa tiêu cực",
         "ans": [
           "little"
@@ -9086,7 +9086,7 @@ window.KH_NP = [
         "exp": "mustn't."
       },
       {
-        "id": "cd_md_014",
+        "id": "md_014",
         "type": "fill",
         "q": "Admission to the gallery is free on Sundays, so you (not / have) ___ to pay.",
         "hint": "Không cần phải (Hiện tại đơn)",
