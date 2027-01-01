@@ -2,17 +2,17 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<title>Kiến Học English — Lộ trình &amp; Học tiếng Anh</title>
+<title>Kiến Học Tập · Tiếng Anh</title>
 <meta name="description" content="Lộ trình học tiếng Anh hằng ngày: Ngọng &amp; Thiểu, Ngữ pháp Coursera (2 ngày/mô-đun), Đếm số phản xạ và Quay là nói tiếng Anh.">
-<link rel="icon" href="assets/logo-kien.jpg" type="image/jpeg">
-<link rel="apple-touch-icon" href="assets/logo-kien.jpg">
+<link rel="icon" href="/kien-hoc-tap/logo-kien.png" type="image/png">
+<link rel="apple-touch-icon" href="/kien-hoc-tap/logo-kien.png">
+<link rel="manifest" href="/kien-hoc-tap/manifest.json">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
-<meta name="apple-mobile-web-app-title" content="Kiến Học English">
-<meta name="theme-color" content="#fffcf5" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#17130f" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-title" content="Kiến Học Tập">
+<meta name="theme-color" content="#0b3b49">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <style>
 :root{color-scheme:light;--bg:#fffcf5;--card:#fff;--panel:#f6efe1;--ink:#241c15;--soft:#665747;--rule:#e6d8c1;--n:#1666a5;--npale:#e2eff9;--t:#c23a1a;--tpale:#fce7df;--gold:#f2b33d;--gpale:#fdf0cf;--off:#f9dfe5;--offink:#8c2f4b;--ok:#1f7a4d}
@@ -237,11 +237,12 @@ nav .dong-bo .db-nut.doi::after{content:"";position:absolute;right:2px;top:2px;w
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
+<link rel="stylesheet" href="/kien-hoc-tap/kht-theme.css?v=1">
 </head>
 <body>
-<script src="/kien-hoc-tap/kht-nav.js?v=4"></script>
+<script src="/kien-hoc-tap/kht-nav.js?v=5"></script>
 <nav aria-label="Các phần"><div class="w">
-<h1>Kiến Học English</h1>
+<h1 style="display:flex;align-items:center;gap:8px"><img src="/kien-hoc-tap/logo-kien.png" alt="" width="28" height="28" style="border-radius:8px;flex:none">Kiến Học Tập · Anh</h1>
 <button data-go="hom-nay"><i class="ni" aria-hidden="true">☀️</i>Hôm nay</button><button data-go="lo-trinh"><i class="ni" aria-hidden="true">🗺️</i>Lộ trình</button><button data-go="kien-thuc"><i class="ni" aria-hidden="true">📘</i>Kiến thức</button><button data-go="luyen-noi"><i class="ni" aria-hidden="true">🎙️</i>Luyện nói</button>
 </div></nav>
 <main>
@@ -250,7 +251,7 @@ nav .dong-bo .db-nut.doi::after{content:"";position:absolute;right:2px;top:2px;w
 <section id="v-kien-thuc" hidden><div id="kt-head"></div><div id="kt-body"></div><div id="tool-so" hidden></div></section>
 <section id="v-luyen-noi" hidden><div id="tool-noi"></div></section>
 </main>
-<footer><div class="w"><p class="soft">Tiến độ tự lưu trên thiết bị này · Bấm ☁️ trên thanh điều hướng để đồng bộ sang máy khác.</p></div></footer>
+<footer><div class="w"><p class="soft">Kiến Học Tập · Tiếng Anh · Tiến độ tự lưu và đồng bộ qua Google Drive</p></div></footer>
 <dialog id="dlg" aria-labelledby="dlgt"></dialog>
 <div id="toast" role="status" hidden></div>
 <script>
@@ -759,6 +760,6 @@ go(location.hash.slice(1));
 }
 </script>
 <script src="cau-hinh.js"></script>
-<script src="dong-bo.js"></script>
+<script src="dong-bo.js?v=2"></script>
 </body>
 </html>
